@@ -2,7 +2,7 @@
 
 A daily snapshot of open roles on [YC Work at a Startup](https://www.workatastartup.com), for personal job-tracking.
 
-**2947 open roles** as of 2026-11-30 (1208 engineering, 1079 remote, 799 without a US-only visa wall). Updated daily.
+**2949 open roles** as of 2026-12-01 (1208 engineering, 1075 remote, 800 without a US-only visa wall). Updated daily.
 
 - **[NEW-TODAY.md](NEW-TODAY.md)** - what changed since yesterday (start here).
 - [jobs.md](jobs.md) - the full table (company, role, tags, link).
