@@ -1,9 +1,30 @@
-# YC Work at a Startup - job radar (2026-12-05)
+# YC Work at a Startup - job radar (2026-12-06)
 
-2953 open roles. Metadata and a short snippet only; full descriptions live on the linked source page. Unofficial, links back to each posting.
+2952 open roles. Metadata and a short snippet only; full descriptions live on the linked source page. Unofficial, links back to each posting.
 
 | company | role | eng | remote | visa | exp | team | sector | link |
 |--|--|--|--|--|--|--|--|--|
+| Rudus | Founding Sales & Operations Lead |  | yes | yes | 1 | 2 | Real Estate and Construction | [link](https://www.ycombinator.com/companies/rudus/jobs/c4RdyET-founding-sales-operations-lead) |
+| Locke | Member of Operations Staff |  | no | yes | 1 | 4 | B2B Software and Services | [link](https://www.ycombinator.com/companies/locke/jobs/3IKYJJQ-member-of-operations-staff) |
+| Freebuff | Design Engineer |  | no | yes | 0 | 12 | B2B Software and Services | [link](https://www.ycombinator.com/companies/freebuff/jobs/vDcfwJe-design-engineer) |
+| Praxis Robotics | Founding Member of Technical Staff, Product Engineer | fs | no | yes | 1 | 3 | Industrials | [link](https://www.ycombinator.com/companies/praxis-robotics/jobs/b1ELX8p-founding-member-of-technical-staff-product-engineer) |
+| Praxis Robotics | Founding Operations Lead |  | no | yes | 1 | 3 | Industrials | [link](https://www.ycombinator.com/companies/praxis-robotics/jobs/w7m1gRs-founding-operations-lead) |
+| Blissway | Software Engineer, Machine Learning Operations | fs | no | yes | 0 | 22 | Government | [link](https://www.ycombinator.com/companies/blissway/jobs/LIJ1zMM-software-engineer-machine-learning-operations) |
+| Blissway | Finance and Operations Specialist |  | no | yes | 0 | 22 | Government | [link](https://www.ycombinator.com/companies/blissway/jobs/72Gt9mw-finance-and-operations-specialist) |
+| Whatnot | Leadership Recruiter, Product |  | only | yes | 0 | 1500 | Consumer | [link](https://www.ycombinator.com/companies/whatnot/jobs/XtlEziE-leadership-recruiter-product) |
+| Whatnot | Creator Marketing Manager, UK |  | no | yes | 5 | 1500 | Consumer | [link](https://www.ycombinator.com/companies/whatnot/jobs/8sXHzR5-creator-marketing-manager-uk) |
+| Astranis | Harness Manufacturing Engineer | fs | no | yes | 0 | 500 | Industrials | [link](https://www.ycombinator.com/companies/astranis/jobs/4h6ZSc6-harness-manufacturing-engineer) |
+| Curri | Paralegal, Corporate & Compliance |  | only | yes | 0 | 104 | Real Estate and Construction | [link](https://www.ycombinator.com/companies/curri/jobs/EP0ek1R-paralegal-corporate-compliance) |
+| Quindar | Senior Mission Integration Engineer, Solutions | fs | no | yes | 5 | 91 | B2B Software and Services | [link](https://www.ycombinator.com/companies/quindar/jobs/E97CYcc-senior-mission-integration-engineer-solutions) |
+| David AI | Staff Product Designer |  | no | yes | 8 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/david-ai/jobs/lQ7QPv2-staff-product-designer) |
+| David AI | Senior IT Systems Engineer | fs | no | yes | 5 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/david-ai/jobs/5YFjmlC-senior-it-systems-engineer) |
+| FirstWork | Product Manager, Communications |  | only | yes | 5 | 9 | B2B Software and Services | [link](https://www.ycombinator.com/companies/firstwork/jobs/BL0JX0C-product-manager-communications) |
+| Numeral | Director, Implementation |  | no | yes | 5 | 130 | B2B Software and Services | [link](https://www.ycombinator.com/companies/numeral/jobs/ROTz4uY-director-implementation) |
+| Numeral | Customer Success Manager |  | no | yes | 5 | 130 | B2B Software and Services | [link](https://www.ycombinator.com/companies/numeral/jobs/MzZxaj8-customer-success-manager) |
+| Solo | Head of Engineering | fs | only | yes | 6 | 25 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/solo/jobs/K5Myxc7-head-of-engineering) |
+| AccioJob | Senior AI Engineer | ai | no | yes | 1 | 120 | Education | [link](https://www.ycombinator.com/companies/acciojob/jobs/gC0gwwc-senior-ai-engineer) |
+| LightSprint | Founding Product Marketer |  | yes | possible | 3 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/lightsprint/jobs/3LTiuqE-founding-product-marketer) |
+| Material Depot | Content Strategist  |  | no | yes | 1 | 50 | Real Estate and Construction | [link](https://www.ycombinator.com/companies/material-depot/jobs/R7DLY1G-content-strategist) |
 | Paragon | Account Executive  |  | only | yes | 3 | 48 | B2B Software and Services | [link](https://www.ycombinator.com/companies/paragon/jobs/AKF0CAY-account-executive) |
 | Asha Health | Former Founder, AI | be | no | possible | 3 | 9 | Healthcare | [link](https://www.ycombinator.com/companies/asha-health/jobs/sUsR0P6-former-founder-ai) |
 | Mytos | Business Development Manager |  | only | yes | 5 | 26 | Healthcare | [link](https://www.ycombinator.com/companies/cytera-cellworks/jobs/upgleLm-business-development-manager) |
@@ -16,7 +37,6 @@
 | Experiential Labs | Founding Research Engineer | ai | no | yes | 3 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/experiential-labs/jobs/4iDSdBb-founding-research-engineer) |
 | Experiential Labs | Founding GTM |  | no | yes | 3 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/experiential-labs/jobs/I5dzqFn-founding-gtm) |
 | Astranis | Supplier Quality Inspector |  | no | yes | 0 | 500 | Industrials | [link](https://www.ycombinator.com/companies/astranis/jobs/gNV3R23-supplier-quality-inspector) |
-| Astranis | Harness Design Engineer | fs | no | yes | 0 | 500 | Industrials | [link](https://www.ycombinator.com/companies/astranis/jobs/iPFnKsC-harness-design-engineer) |
 | Whatnot | Interim Senior Communications Manager, Germany (Fixed-Term) |  | only | yes | 5 | 1500 | Consumer | [link](https://www.ycombinator.com/companies/whatnot/jobs/6yAYkAs-interim-senior-communications-manager-germany-fixed-term) |
 | Zip | Manager, Commercial Sales - UK |  | no | yes | 5 | 500 | B2B Software and Services | [link](https://www.ycombinator.com/companies/zip/jobs/GTWWFhW-manager-commercial-sales-uk) |
 | Zip | Payment Operations Specialist |  | no | yes | 0 | 500 | B2B Software and Services | [link](https://www.ycombinator.com/companies/zip/jobs/UyYW8es-payment-operations-specialist) |
@@ -29,7 +49,7 @@
 | Kombo | Enterprise Account Executive, German-Speaking |  | no | yes | 0 | 77 | B2B Software and Services | [link](https://www.ycombinator.com/companies/kombo/jobs/1TTVd6A-enterprise-account-executive-german-speaking) |
 | Greptile | Founding Product Marketing Manager |  | no | yes | 5 | 35 | B2B Software and Services | [link](https://www.ycombinator.com/companies/greptile/jobs/0RfNpFS-founding-product-marketing-manager) |
 | Kobalt Labs | Engagement Manager |  | no | yes | 5 | 15 | B2B Software and Services | [link](https://www.ycombinator.com/companies/kobalt-labs/jobs/JuBDr4S-engagement-manager) |
-| PostHog | Talent Partner |  | only | yes | 0 | 150 | B2B Software and Services | [link](https://www.ycombinator.com/companies/posthog/jobs/0HSQw9n-talent-partner) |
+| PostHog | Talent Partner - North America |  | only | yes | 0 | 150 | B2B Software and Services | [link](https://www.ycombinator.com/companies/posthog/jobs/0HSQw9n-talent-partner-north-america) |
 | Kobalt Labs | Account Executive |  | only | yes | 0 | 15 | B2B Software and Services | [link](https://www.ycombinator.com/companies/kobalt-labs/jobs/pFAX17s-account-executive) |
 | Topline Pro | Sales Manager - Nashville |  | no | yes | 5 | 28 | B2B Software and Services | [link](https://www.ycombinator.com/companies/topline-pro/jobs/yKNaRVs-sales-manager-nashville) |
 | Kobalt Labs | Head of Sales |  | only | yes | 5 | 15 | B2B Software and Services | [link](https://www.ycombinator.com/companies/kobalt-labs/jobs/h3qcKDQ-head-of-sales) |
@@ -109,7 +129,6 @@
 | Topline Pro | Content Marketing Manager |  | no | yes | 5 | 28 | B2B Software and Services | [link](https://www.ycombinator.com/companies/topline-pro/jobs/qzMyJUt-content-marketing-manager) |
 | Topline Pro | Senior AI Engineer | fs | no | yes | 5 | 28 | B2B Software and Services | [link](https://www.ycombinator.com/companies/topline-pro/jobs/NqrIa5P-senior-ai-engineer) |
 | Whatnot | Strategic Partnerships Manager |  | no | yes | 5 | 1500 | Consumer | [link](https://www.ycombinator.com/companies/whatnot/jobs/rLaUw83-strategic-partnerships-manager) |
-| Whatnot | Senior Marketing Manager |  | no | yes | 5 | 1500 | Consumer | [link](https://www.ycombinator.com/companies/whatnot/jobs/WwcY5rU-senior-marketing-manager) |
 | Curri | Outside Sales Representative (New York, NY)  |  | yes | yes | 0 | 104 | Real Estate and Construction | [link](https://www.ycombinator.com/companies/curri/jobs/Ytrb8Ju-outside-sales-representative-new-york-ny) |
 | Curri | Outside Sales Representative (Atlanta, GA)  |  | no | yes | 0 | 104 | Real Estate and Construction | [link](https://www.ycombinator.com/companies/curri/jobs/iY01Ueb-outside-sales-representative-atlanta-ga) |
 | FirstWork | Senior Webflow Developer |  | only | yes | 5 | 9 | B2B Software and Services | [link](https://www.ycombinator.com/companies/firstwork/jobs/OqlXZhl-senior-webflow-developer) |
@@ -145,7 +164,6 @@
 | telli | Internship - GTM |  | no | yes | None | 45 | B2B Software and Services | [link](https://www.ycombinator.com/companies/telli/jobs/ZBxPtxG-internship-gtm) |
 | Abacum | SDR Enablement Manager |  | no | yes | 5 | 125 | B2B Software and Services | [link](https://www.ycombinator.com/companies/abacum/jobs/9kHxIYk-sdr-enablement-manager) |
 | Numeral | Software Engineer, Platform | fs | no | yes | 0 | 130 | B2B Software and Services | [link](https://www.ycombinator.com/companies/numeral/jobs/hLaaTO2-software-engineer-platform) |
-| Numeral | Onboarding Manager |  | no | yes | 5 | 130 | B2B Software and Services | [link](https://www.ycombinator.com/companies/numeral/jobs/trecwR5-onboarding-manager) |
 | FleetWorks | Director of Freight Brokerage Outcomes |  | only | yes | 5 | 20 | B2B Software and Services | [link](https://www.ycombinator.com/companies/fleetworks/jobs/LwP05ip-director-of-freight-brokerage-outcomes) |
 | CharacterQuilt | Office Assistant |  | no | yes | 0 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/characterquilt/jobs/DStqZv9-office-assistant) |
 | Dataleap | Lead Deployment Strategist (Munich Office) |  | no | none | 3 | 7 | B2B Software and Services | [link](https://www.ycombinator.com/companies/dataleap/jobs/xWhgGSb-lead-deployment-strategist-munich-office) |
@@ -157,7 +175,6 @@
 | Tinfoil | Applied AI Security Engineer | fs | no | yes | 0 | 5 | B2B Software and Services | [link](https://www.ycombinator.com/companies/tinfoil/jobs/SyCGRZS-applied-ai-security-engineer) |
 | BioStack Platforms | Chief of Staff, Founder’s Office |  | no | yes | 3 | 14 | Healthcare | [link](https://www.ycombinator.com/companies/biostack-platforms/jobs/jbmCP9p-chief-of-staff-founder-s-office) |
 | Numeral | Account Executive, Wholesale & Distribution |  | only | yes | 3 | 130 | B2B Software and Services | [link](https://www.ycombinator.com/companies/numeral/jobs/SUURnVe-account-executive-wholesale-distribution) |
-| Numeral | Priority Support Specialist |  | no | yes | 3 | 130 | B2B Software and Services | [link](https://www.ycombinator.com/companies/numeral/jobs/r4pp9ZE-priority-support-specialist) |
 | Verdun | Founding Computer Vision Engineer | ml | no | yes | 3 | 11 | B2B Software and Services | [link](https://www.ycombinator.com/companies/verdun/jobs/arg2Fj8-founding-computer-vision-engineer) |
 | Cactus | Founding Customer Success Associate |  | no | yes | 2 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/oncactus/jobs/avQBs5C-founding-customer-success-associate) |
 | Infisical | Recruiter |  | yes | yes | 3 | 70 | B2B Software and Services | [link](https://www.ycombinator.com/companies/infisical/jobs/HaYacT7-recruiter) |
@@ -212,7 +229,6 @@
 | GatherHQ | Senior Customer Success Manager |  | only | yes | 3 | 9 | B2B Software and Services | [link](https://www.ycombinator.com/companies/gatherhq/jobs/jdFaWdu-senior-customer-success-manager) |
 | Cyble | Customer Success Manager - KSA | be | only | yes | 3 | 197 | B2B Software and Services | [link](https://www.ycombinator.com/companies/cyble/jobs/CHJNKPy-customer-success-manager-ksa) |
 | Maritime Fusion | Remote Handling Engineer | hw | yes | yes | 6 | 6 | Industrials | [link](https://www.ycombinator.com/companies/maritime-fusion/jobs/ElWg2rK-remote-handling-engineer) |
-| Quindar | Staff Software Engineer, Rapid Development | fs | no | yes | 8 | 91 | B2B Software and Services | [link](https://www.ycombinator.com/companies/quindar/jobs/oF86RHq-staff-software-engineer-rapid-development) |
 | Taiv | Senior Office Manager |  | no | yes | 5 | 40 | B2B Software and Services | [link](https://www.ycombinator.com/companies/taiv/jobs/3qqSYnk-senior-office-manager) |
 | Taiv | Senior Product Manager, Internal Systems |  | yes | yes | 5 | 40 | B2B Software and Services | [link](https://www.ycombinator.com/companies/taiv/jobs/zXJP3AA-senior-product-manager-internal-systems) |
 | Postscript | Lead Product Counsel (AI, Data & Privacy) |  | yes | yes | 5 | 180 | B2B Software and Services | [link](https://www.ycombinator.com/companies/postscript/jobs/2xQjUAW-lead-product-counsel-ai-data-privacy) |
@@ -224,7 +240,6 @@
 | Yuma AI | Account Executive - E-commerce (New York or Boston) |  | yes | yes | 6 | 26 | B2B Software and Services | [link](https://www.ycombinator.com/companies/yuma-ai/jobs/bn86VCe-account-executive-e-commerce-new-york-or-boston) |
 | Zip | AI Forward Deployed Engineer - Procurement | fs | no | yes | 0 | 500 | B2B Software and Services | [link](https://www.ycombinator.com/companies/zip/jobs/xIQpq48-ai-forward-deployed-engineer-procurement) |
 | Retell AI | Sales Development Representative (Outbound) |  | no | yes | 0 | 50 | B2B Software and Services | [link](https://www.ycombinator.com/companies/retell-ai/jobs/vAsg7kP-sales-development-representative-outbound) |
-| David AI | Forward Deployed Engineer, Evals | fs | no | yes | 0 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/david-ai/jobs/BM7mXdz-forward-deployed-engineer-evals) |
 | AIOS | Video Editor at AIOS - Remote, $3,000-$4,000/month (contract) |  | only | none | 0 | 100 | Healthcare | [link](https://www.ycombinator.com/companies/aios/jobs/pEdcYi0-video-editor-at-aios-remote-3-000-4-000-month-contract) |
 | Kombo | Enterprise Customer Success Manager |  | no | yes | 5 | 77 | B2B Software and Services | [link](https://www.ycombinator.com/companies/kombo/jobs/5xBeKzD-enterprise-customer-success-manager) |
 | Kastle | Founding Enterprise Sales Engineer | fs | no | yes | 0 | 17 | B2B Software and Services | [link](https://www.ycombinator.com/companies/kastle/jobs/ntn3kZM-founding-enterprise-sales-engineer) |
@@ -247,7 +262,6 @@
 | Juicebox | Manager, Customer Success |  | no | yes | 6 | 130 | B2B Software and Services | [link](https://www.ycombinator.com/companies/juicebox/jobs/sc4tAwB-manager-customer-success) |
 | Trayd | Business Development Representative - Sales |  | no | yes | 1 | 34 | B2B Software and Services | [link](https://www.ycombinator.com/companies/trayd/jobs/1RrarKX-business-development-representative-sales) |
 | Zip | Support Operations Lead |  | only | yes | 5 | 500 | B2B Software and Services | [link](https://www.ycombinator.com/companies/zip/jobs/mppnBKv-support-operations-lead) |
-| Retell AI | GTM operations, Pricing |  | no | yes | 0 | 50 | B2B Software and Services | [link](https://www.ycombinator.com/companies/retell-ai/jobs/ShLdTnX-gtm-operations-pricing) |
 | Retell AI | Senior Product Marketing Manager |  | no | yes | 5 | 50 | B2B Software and Services | [link](https://www.ycombinator.com/companies/retell-ai/jobs/MeqQ5pQ-senior-product-marketing-manager) |
 | Apolink | Chief Engineer (Optical Comms) | fs | no | yes | 5 | 7 | Industrials | [link](https://www.ycombinator.com/companies/apolink/jobs/6o3ub5i-chief-engineer-optical-comms) |
 | Charge Robotics | Head of Construction Operations |  | no | yes | 5 | 25 | Industrials | [link](https://www.ycombinator.com/companies/charge-robotics/jobs/yZGdpss-head-of-construction-operations) |
@@ -262,7 +276,7 @@
 | NetworkOcean | Senior Offshore Engineer | mechanical | no | yes | 6 | 4 | Industrials | [link](https://www.ycombinator.com/companies/networkocean/jobs/9xCzA1J-senior-offshore-engineer) |
 | Lance | VoIP Engineer | be | no | yes | 3 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/lance/jobs/RIZF1V2-voip-engineer) |
 | Nessie | Founding GTM |  | no | yes | 0 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/nessie/jobs/ipJxcMl-founding-gtm) |
-| Limrun | Founding Designer |  | yes | yes | 3 | 1 | B2B Software and Services | [link](https://www.ycombinator.com/companies/limrun/jobs/8jHLB71-founding-designer) |
+| Limrun | Founding Designer |  | yes | yes | 3 | 8 | B2B Software and Services | [link](https://www.ycombinator.com/companies/limrun/jobs/8jHLB71-founding-designer) |
 | Junction | Customer Success Manager |  | only | yes | 3 | 19 | Healthcare | [link](https://www.ycombinator.com/companies/junction/jobs/WER8E9L-customer-success-manager) |
 | OpenSpec | Founding Engineer, Openspec | ai | no | yes | 3 | None | B2B Software and Services | [link](https://www.ycombinator.com/companies/openspec/jobs/LMrta2y-founding-engineer-openspec) |
 | Solo | Head of Product |  | only | yes | 6 | 25 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/solo/jobs/PbgLt6Y-head-of-product) |
@@ -286,7 +300,6 @@
 | Elip AI | Software Engineer Intern (6 months, PPO opportunity) | be | yes | none | None | 4 | B2B Software and Services | [link](https://www.ycombinator.com/companies/elip-ai/jobs/Z3IDeCh-software-engineer-intern-6-months-ppo-opportunity) |
 | Whatnot | Threat Detection and Response Engineer | fs | yes | yes | 0 | 1500 | Consumer | [link](https://www.ycombinator.com/companies/whatnot/jobs/5MiQakb-threat-detection-and-response-engineer) |
 | Astranis | Senior Brand Designer |  | no | yes | 5 | 500 | Industrials | [link](https://www.ycombinator.com/companies/astranis/jobs/f8iKzGC-senior-brand-designer) |
-| Curri | Director, Health and Medical  |  | only | yes | 5 | 104 | Real Estate and Construction | [link](https://www.ycombinator.com/companies/curri/jobs/soWI0DJ-director-health-and-medical) |
 | Curri | Engineering Manager  | fs | only | yes | 5 | 104 | Real Estate and Construction | [link](https://www.ycombinator.com/companies/curri/jobs/H2W25K2-engineering-manager) |
 | Apolink | Astrodynamics Lead (Founding Role) |  | no | yes | 5 | 7 | Industrials | [link](https://www.ycombinator.com/companies/apolink/jobs/XfzlE0l-astrodynamics-lead-founding-role) |
 | Postscript | Senior Product Marketing Manager |  | yes | yes | 5 | 180 | B2B Software and Services | [link](https://www.ycombinator.com/companies/postscript/jobs/PumLXPP-senior-product-marketing-manager) |
@@ -427,6 +440,7 @@
 | AgentPhone | Founding GTM Engineer |  | no | possible | 0 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/agentphone/jobs/u7rMAaC-founding-gtm-engineer) |
 | Emergent | Partner Marketing Lead |  | no | yes | 5 | None | Consumer | [link](https://www.ycombinator.com/companies/emergent/jobs/dxu35XM-partner-marketing-lead) |
 | Encord | Chief Information Security Officer |  | no | yes | 5 | 150 | B2B Software and Services | [link](https://www.ycombinator.com/companies/encord/jobs/h55NP72-chief-information-security-officer) |
+| Retell AI | FP&A Manager |  | no | yes | 5 | 50 | B2B Software and Services | [link](https://www.ycombinator.com/companies/retell-ai/jobs/lrd8Yzk-fp-a-manager) |
 | FrontPage | Engineering Intern: Testing, Automation & Development | qa | no | none | None | 5 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/frontpage/jobs/0vuyaqX-engineering-intern-testing-automation-development) |
 | b12 Labs | Lab Intern, Chemistry & Lab Automation |  | no | yes | 0 | 3 | Healthcare | [link](https://www.ycombinator.com/companies/b12-labs/jobs/hlWSitv-lab-intern-chemistry-lab-automation) |
 | Weave | Technical Customer Success Manager |  | no | yes | 1 | 20 | B2B Software and Services | [link](https://www.ycombinator.com/companies/weave-3/jobs/2P7HAns-technical-customer-success-manager) |
@@ -435,7 +449,6 @@
 | LiveFlow | Forward Deployed Accountant |  | no | yes | 3 | 51 | B2B Software and Services | [link](https://www.ycombinator.com/companies/liveflow/jobs/jgVXTiI-forward-deployed-accountant) |
 | Verse Medical | Software Engineer, Full Stack | fs | no | yes | 1 | 250 | Healthcare | [link](https://www.ycombinator.com/companies/jetlenses/jobs/HZbza8y-software-engineer-full-stack) |
 | Zip | Product Manager, GTM AI Systems |  | no | yes | 5 | 500 | B2B Software and Services | [link](https://www.ycombinator.com/companies/zip/jobs/mTKiTH4-product-manager-gtm-ai-systems) |
-| Whatnot | Senior Technical Recruiter |  | only | yes | 5 | 1500 | Consumer | [link](https://www.ycombinator.com/companies/whatnot/jobs/aaOqGS4-senior-technical-recruiter) |
 | Whatnot | Product Counsel |  | no | yes | 0 | 1500 | Consumer | [link](https://www.ycombinator.com/companies/whatnot/jobs/RwZF76H-product-counsel) |
 | FirstWork | AI Deployment Specialist (EMEA & LATAM) |  | yes | yes | 0 | 9 | B2B Software and Services | [link](https://www.ycombinator.com/companies/firstwork/jobs/bixPJNK-ai-deployment-specialist-emea-latam) |
 | Retell AI | Senior Software Engineer, Frontend (React) | fs | no | yes | 5 | 50 | B2B Software and Services | [link](https://www.ycombinator.com/companies/retell-ai/jobs/smXbCji-senior-software-engineer-frontend-react) |
@@ -621,7 +634,6 @@
 | Decisional AI | Sales Development Representative |  | yes | yes | 0 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/decisional-ai/jobs/2leRbSL-sales-development-representative) |
 | Novig | Design Engineer | fs | no | yes | 0 | 55 | Consumer | [link](https://www.ycombinator.com/companies/novig/jobs/BH1KDxX-design-engineer) |
 | Novig | Product Designer |  | no | yes | 0 | 55 | Consumer | [link](https://www.ycombinator.com/companies/novig/jobs/oMMZC2Z-product-designer) |
-| InLoop Robotics | Research Engineer (Robot Learning) | ml | no | none | 3 | 10 | Industrials | [link](https://www.ycombinator.com/companies/inloop-robotics/jobs/cY5XXka-research-engineer-robot-learning) |
 | Magic Patterns | Applied AI Engineer | ai | no | yes | 1 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/magic-patterns/jobs/6ZfXM2D-applied-ai-engineer) |
 | Stacksync | AI Engineer | be | yes | possible | 3 | 34 | B2B Software and Services | [link](https://www.ycombinator.com/companies/stacksync/jobs/d6CSn3w-ai-engineer) |
 | Polymath Robotics | Applications Engineer - San Francisco | robotics | no | possible | 1 | 25 | Industrials | [link](https://www.ycombinator.com/companies/polymath-robotics/jobs/47JyPFG-applications-engineer-san-francisco) |
@@ -707,8 +719,6 @@
 | Tenor | Founding Engineer, Agent and Data Systems | fs | no | possible | 0 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/tenor/jobs/GsfaYQE-founding-engineer-agent-and-data-systems) |
 | Mochi | Founding Product Engineer | fs | no | yes | 0 | 5 | Consumer | [link](https://www.ycombinator.com/companies/mochi/jobs/BeGodLa-founding-product-engineer) |
 | Knowtex | ML Engineer, LLM's | fs | no | yes | 0 | None | Healthcare | [link](https://www.ycombinator.com/companies/knowtex/jobs/X6FqYCv-ml-engineer-llm-s) |
-| InLoop Robotics | Field and Assembly Technician |  | yes | none | 0 | 10 | Industrials | [link](https://www.ycombinator.com/companies/inloop-robotics/jobs/26r2ICw-field-and-assembly-technician) |
-| InLoop Robotics | Deployment Engineer  |  | no | none | 1 | 10 | Industrials | [link](https://www.ycombinator.com/companies/inloop-robotics/jobs/s2Q6lXH-deployment-engineer) |
 | Nori | Social Media & Content Marketer |  | no | yes | 0 | 5 | Industrials | [link](https://www.ycombinator.com/companies/noril1/jobs/jVWzI5j-social-media-content-marketer) |
 | Nori | Design Engineer |  | no | possible | 0 | 5 | Industrials | [link](https://www.ycombinator.com/companies/noril1/jobs/XrKBJq1-design-engineer) |
 | Bolto | Senior AE -> Sales Lead & Future Head of Sales |  | no | possible | 1 | 20 | B2B Software and Services | [link](https://www.ycombinator.com/companies/bolto/jobs/vqxEQj4-senior-ae-sales-lead-future-head-of-sales) |
@@ -751,7 +761,7 @@
 | Legora | Software Engineer (Mid-level, Senior, or Staff) | fs | no | yes | 3 | 900 | B2B Software and Services | [link](https://www.ycombinator.com/companies/legora/jobs/IdPRNK9-software-engineer-mid-level-senior-or-staff) |
 | Thera | Product Manager (Remote) |  | only | none | 3 | 15 | B2B Software and Services | [link](https://www.ycombinator.com/companies/thera/jobs/Hl9JVDR-product-manager-remote) |
 | Durate | Founding Full Stack Engineer | fs | no | yes | 0 | 3 | Healthcare | [link](https://www.ycombinator.com/companies/durate/jobs/IxpQj2P-founding-full-stack-engineer) |
-| Limrun | Developer Relations Engineer | fs | no | possible | 3 | 1 | B2B Software and Services | [link](https://www.ycombinator.com/companies/limrun/jobs/j8ucUHG-developer-relations-engineer) |
+| Limrun | Developer Relations Engineer | fs | no | possible | 3 | 8 | B2B Software and Services | [link](https://www.ycombinator.com/companies/limrun/jobs/j8ucUHG-developer-relations-engineer) |
 | TrainLoop | UX / Product Designer |  | no | yes | 3 | 12 | B2B Software and Services | [link](https://www.ycombinator.com/companies/trainloop/jobs/OtdpMKl-ux-product-designer) |
 | TrainLoop | Research Scientist |  | no | yes | 3 | 12 | B2B Software and Services | [link](https://www.ycombinator.com/companies/trainloop/jobs/1ni2P0Y-research-scientist) |
 | TrainLoop | Research Engineer | ml | no | yes | 3 | 12 | B2B Software and Services | [link](https://www.ycombinator.com/companies/trainloop/jobs/WABE7WW-research-engineer) |
@@ -951,7 +961,7 @@
 | Topkey | Senior Sales Development Representative |  | no | yes | 0 | 17 | B2B Software and Services | [link](https://www.ycombinator.com/companies/topkey/jobs/UFO8e70-senior-sales-development-representative) |
 | SiPhox Health | System Integration & Test Engineer | hw | no | yes | 1 | 63 | Healthcare | [link](https://www.ycombinator.com/companies/siphox-health/jobs/cKtyUtt-system-integration-test-engineer) |
 | GroundControl | Account Executive |  | no | yes | 0 | 8 | Industrials | [link](https://www.ycombinator.com/companies/groundcontrol/jobs/AbIZrUo-account-executive) |
-| Limrun | Account Executive |  | no | possible | 3 | 1 | B2B Software and Services | [link](https://www.ycombinator.com/companies/limrun/jobs/Bgetg6K-account-executive) |
+| Limrun | Account Executive |  | no | possible | 3 | 8 | B2B Software and Services | [link](https://www.ycombinator.com/companies/limrun/jobs/Bgetg6K-account-executive) |
 | Inlet | Founding Engineer | fs | yes | yes | 0 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/inlet-2/jobs/5vq9L5e-founding-engineer) |
 | Dalus | Senior Software Engineer - PLM/CAD Integrations | be | yes | none | 4 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/dalus/jobs/sZ6myaQ-senior-software-engineer-plm-cad-integrations) |
 | elbic (formerly KugelAudio) | Founding Sales (Outbound) |  | no | none | 1 | 5 | B2B Software and Services | [link](https://www.ycombinator.com/companies/elbic/jobs/OujwnhC-founding-sales-outbound) |
@@ -1045,12 +1055,11 @@
 | LemonLime | Growth |  | no | yes | 0 | 5 | B2B Software and Services | [link](https://www.ycombinator.com/companies/lemonlime/jobs/qeSCOOz-growth) |
 | SiPhox Health | Head of Consumer Experience; Home blood testing |  | yes | yes | 6 | 63 | Healthcare | [link](https://www.ycombinator.com/companies/siphox-health/jobs/N05WFT7-head-of-consumer-experience-home-blood-testing) |
 | Phonely | QA Engineer | qa | only | yes | 1 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/phonely/jobs/EMM562h-qa-engineer) |
-| Amboras | AI Engineer | ml | no | yes | 1 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/amboras/jobs/8aAlnji-ai-engineer) |
 | Voltair | Electrical Engineering Intern | electrical | no | yes | None | 5 | Industrials | [link](https://www.ycombinator.com/companies/voltair/jobs/tuE1IRN-electrical-engineering-intern) |
-| LightSprint | Motion Graphics Designer & Videographer |  | yes | yes | 3 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/lightsprint/jobs/oYNUzBU-motion-graphics-designer-videographer) |
 | Workers IO | Systems Engineer, Hypervisor and Kernel | be | yes | yes | 0 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/workers-io/jobs/UV8iE3b-systems-engineer-hypervisor-and-kernel) |
 | Terra API | Commercial Lead |  | no | yes | 3 | 25 | B2B Software and Services | [link](https://www.ycombinator.com/companies/terra-api/jobs/TvgdSp9-commercial-lead) |
 | Elayne | Founding Operations Lead |  | no | yes | 3 | 8 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/elayne/jobs/brdrVdJ-founding-operations-lead) |
+| Amboras | Founding AI Engineer | ml | no | yes | 3 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/amboras/jobs/t5Yd39L-founding-ai-engineer) |
 | Hypercubic | Founding Enteprise Sales |  | no | yes | 0 | 7 | B2B Software and Services | [link](https://www.ycombinator.com/companies/hypercubic/jobs/cUrnOWp-founding-enteprise-sales) |
 | Relling | Marketing Lead Generation Specialist (Paid & Search) |  | no | possible | 1 | None | B2B Software and Services | [link](https://www.ycombinator.com/companies/relling/jobs/ipBV0cN-marketing-lead-generation-specialist-paid-search) |
 | RADAR | Lead, Field Maintenance Support |  | yes | yes | 5 | 120 | B2B Software and Services | [link](https://www.ycombinator.com/companies/radar/jobs/DOtbHVF-lead-field-maintenance-support) |
@@ -1089,7 +1098,6 @@
 | Alder | Technical GTM / Founders Office Intern |  | only | none | None | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/alder/jobs/rPtK6G4-technical-gtm-founders-office-intern) |
 | Andromeda Surgical | Machine Learning Engineer | ml | no | possible | 3 | 12 | Healthcare | [link](https://www.ycombinator.com/companies/andromeda-surgical/jobs/l9lWEvX-machine-learning-engineer) |
 | FirstWork | EMEA Sales Lead |  | only | yes | 5 | 9 | B2B Software and Services | [link](https://www.ycombinator.com/companies/firstwork/jobs/lBAMr0I-emea-sales-lead) |
-| FirstWork | Product Manager |  | only | yes | 5 | 9 | B2B Software and Services | [link](https://www.ycombinator.com/companies/firstwork/jobs/9RCMhSt-product-manager) |
 | Bree | Software Engineer, Product (Co-op) | fs | yes | yes | None | 2 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/bree/jobs/kn8POMT-software-engineer-product-co-op) |
 | Tab | Growth Marketing Lead |  | no | none | 6 | 9 | Consumer | [link](https://www.ycombinator.com/companies/tab/jobs/MwKltMw-growth-marketing-lead) |
 | Brickanta | Account Executive |  | no | none | 3 | 20 | B2B Software and Services | [link](https://www.ycombinator.com/companies/brickanta/jobs/s9Efs6z-account-executive) |
@@ -1098,7 +1106,6 @@
 | cmux | Founding Chromium Engineer | fs | no | possible | 0 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/cmux/jobs/T4rJNKX-founding-chromium-engineer) |
 | Ooak Data | Product Manager  |  | no | none | 6 | 27 | B2B Software and Services | [link](https://www.ycombinator.com/companies/ooak-data/jobs/GqbqtyS-product-manager) |
 | Kinro | Content & Brand Intern |  | no | yes | None | 6 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/kinro/jobs/TZ7vUM1-content-brand-intern) |
-| LightSprint | Founding AE |  | yes | yes | 3 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/lightsprint/jobs/rP7UsD7-founding-ae) |
 | Wordware | Content Producer |  | yes | yes | 0 | 15 | Consumer | [link](https://www.ycombinator.com/companies/wordware/jobs/O2FEogq-content-producer) |
 | Subimage | Founding Engineer | be | no | yes | 3 | 4 | B2B Software and Services | [link](https://www.ycombinator.com/companies/subimage/jobs/NCTFgKK-founding-engineer) |
 | Camber | Senior Platform Software Engineer | fs | no | yes | 5 | 101 | Healthcare | [link](https://www.ycombinator.com/companies/camber-2/jobs/eoWTYnU-senior-platform-software-engineer) |
@@ -1410,7 +1417,7 @@
 | Claim Health | Clinical QA Nurse (RN) |  | no | yes | 3 | 6 | Healthcare | [link](https://www.ycombinator.com/companies/claim-health/jobs/LgUU2nS-clinical-qa-nurse-rn) |
 | Legion Health | Founding People and Talent Leader (backed by Y Combinator, $5M+ ARR, $23M+ raised) |  | no | possible | 3 | 11 | Healthcare | [link](https://www.ycombinator.com/companies/legion-health/jobs/BzIIJNH-founding-people-and-talent-leader-backed-by-y-combinator-5m-arr-23m-raised) |
 | Ember | Growth Marketer |  | yes | yes | 3 | 25 | Healthcare | [link](https://www.ycombinator.com/companies/ember/jobs/BjTdbX1-growth-marketer) |
-| LightSprint | Product Marketing / GTM Engineer |  | only | possible | 0 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/lightsprint/jobs/f42QPiX-product-marketing-gtm-engineer) |
+| LightSprint | GTM Engineer |  | only | possible | 0 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/lightsprint/jobs/f42QPiX-gtm-engineer) |
 | SiPhox Health | Full-Stack Software Development Lead | eng_mgmt | only | none | 6 | 63 | Healthcare | [link](https://www.ycombinator.com/companies/siphox-health/jobs/JJWtH1J-full-stack-software-development-lead) |
 | Relling | Software Engineer, Perception  | robotics | no | yes | 0 | None | B2B Software and Services | [link](https://www.ycombinator.com/companies/relling/jobs/nX7Gp7O-software-engineer-perception) |
 | HillStar | Chief of Staff-Part Time |  | yes | yes | 3 | 2 | Industrials | [link](https://www.ycombinator.com/companies/hillstar/jobs/VxmdyNU-chief-of-staff-part-time) |
@@ -1479,7 +1486,6 @@
 | Nitrode | Full-Stack Engineer | fs | no | yes | 0 | 8 | B2B Software and Services | [link](https://www.ycombinator.com/companies/nitrode/jobs/Hpc1xDj-full-stack-engineer) |
 | Scout | Founding Customer Operations Lead |  | no | yes | 3 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/cpgscout/jobs/xJbcqnF-founding-customer-operations-lead) |
 | Locke | Member of Technical Staff | fs | no | yes | 0 | 4 | B2B Software and Services | [link](https://www.ycombinator.com/companies/locke/jobs/5HkDZIN-member-of-technical-staff) |
-| Locke | Member of Policy Staff |  | no | yes | 0 | 4 | B2B Software and Services | [link](https://www.ycombinator.com/companies/locke/jobs/rTsMRcS-member-of-policy-staff) |
 | Simantic | Lead Simulation Researcher (Electronics / Firmware) | electrical | no | possible | 6 | 4 | B2B Software and Services | [link](https://www.ycombinator.com/companies/simantic/jobs/UKriFvb-lead-simulation-researcher-electronics-firmware) |
 | Parasma | Founding Scientist |  | yes | possible | 11 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/parasma/jobs/Vg7GVVl-founding-scientist) |
 | REVER | Founding SDR Internship - German speaking |  | no | none | None | 35 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/rever/jobs/pzQ6oqJ-founding-sdr-internship-german-speaking) |
@@ -1741,7 +1747,7 @@
 | ARQ | Product Designer |  | yes | yes | 0 | 100 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/arq/jobs/debD8pr-product-designer) |
 | ARQ | Customer Support Agent |  | yes | yes | 0 | 100 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/arq/jobs/KPGmcW6-customer-support-agent) |
 | Fresco | Customer Success Manager |  | no | yes | 3 | 2 | Real Estate and Construction | [link](https://www.ycombinator.com/companies/fresco/jobs/NKgDEy3-customer-success-manager) |
-| Terrakotta | Full Cycle AE |  | no | yes | 0 | 5 | B2B Software and Services | [link](https://www.ycombinator.com/companies/terrakotta/jobs/bJuTBEu-full-cycle-ae) |
+| Terrakotta | Full Cycle AE |  | no | yes | 0 | 15 | B2B Software and Services | [link](https://www.ycombinator.com/companies/terrakotta/jobs/bJuTBEu-full-cycle-ae) |
 | Nova Credit | Staff Software Engineer | fs | yes | yes | 11 | 100 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/nova-credit/jobs/5XazHPT-staff-software-engineer) |
 | Coverage Cat | [PAUSED] Growth Engineer (Contract) | fs | only | none | 0 | 4 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/coverage-cat/jobs/NJXH199-paused-growth-engineer-contract) |
 | Lance | Product Engineer |  | no | yes | 0 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/lance/jobs/pSYc4XT-product-engineer) |
@@ -1979,7 +1985,6 @@
 | Star | Content & Game Builder Intern |  | only | none | None | 1 | Consumer | [link](https://www.ycombinator.com/companies/star/jobs/S0eyAOW-content-game-builder-intern) |
 | Stardex | Forward Deploy Engineer (FDE) | data_sci | only | yes | 0 | 9 | B2B Software and Services | [link](https://www.ycombinator.com/companies/stardex/jobs/MHHdoC9-forward-deploy-engineer-fde) |
 | Hapi | Senior SEO - Fintech / Inversiones  |  | only | none | 6 | 45 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/hapi/jobs/JJC3Zq9-senior-seo-fintech-inversiones) |
-| Mage Legal | Founding Design Engineer | fe | no | yes | 3 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/mage-legal/jobs/tw6C54W-founding-design-engineer) |
 | Candle | Core Product Designer |  | no | yes | 1 | 2 | Consumer | [link](https://www.ycombinator.com/companies/candle/jobs/kln3UF3-core-product-designer) |
 | Promise | Software Engineer | fs | no | yes | 3 | 80 | Government | [link](https://www.ycombinator.com/companies/promise/jobs/EDBrmPM-software-engineer) |
 | Invopop | Staff Product Engineer | fs | no | none | 11 | 7 | B2B Software and Services | [link](https://www.ycombinator.com/companies/invopop/jobs/fc0Rc19-staff-product-engineer) |
@@ -2192,7 +2197,7 @@
 | Verne Robotics | Robotics Operator  |  | no | yes | 0 | 8 | Industrials | [link](https://www.ycombinator.com/companies/verne-robotics/jobs/7LFahea-robotics-operator) |
 | BoldVoice | Senior Product Manager (NYC) |  | no | yes | 6 | 12 | Consumer | [link](https://www.ycombinator.com/companies/boldvoice/jobs/BGIPF3u-senior-product-manager-nyc) |
 | Paces | Enterprise Account Executive |  | no | yes | 1 | 48 | Industrials | [link](https://www.ycombinator.com/companies/paces/jobs/pNHUkbx-enterprise-account-executive) |
-| Terrakotta | Software Engineer (Product, New Grad) | fs | no | possible | 0 | 5 | B2B Software and Services | [link](https://www.ycombinator.com/companies/terrakotta/jobs/xl27Ohw-software-engineer-product-new-grad) |
+| Terrakotta | Software Engineer (Product, New Grad) | fs | no | possible | 0 | 15 | B2B Software and Services | [link](https://www.ycombinator.com/companies/terrakotta/jobs/xl27Ohw-software-engineer-product-new-grad) |
 | Soraban | Enrolled Agent or Tax Preparer |  | no | yes | 3 | 50 | B2B Software and Services | [link](https://www.ycombinator.com/companies/soraban/jobs/pJ0mF8y-enrolled-agent-or-tax-preparer) |
 | yhangry | Senior Performance Marketer (FT, remote European timezone) |  | yes | none | 6 | 12 | Consumer | [link](https://www.ycombinator.com/companies/yhangry/jobs/B9NBMby-senior-performance-marketer-ft-remote-european-timezone) |
 | Diligent | Founding ML engineer | ml | no | yes | 1 | 10 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/diligent/jobs/qq2XJ61-founding-ml-engineer) |
@@ -2223,12 +2228,10 @@
 | Diode Computers, Inc. | Staff Electrical Engineer | electrical | no | possible | 3 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/diode-computers-inc/jobs/UAUsCJS-staff-electrical-engineer) |
 | Twenty | Product Designer |  | yes | none | 3 | 11 | B2B Software and Services | [link](https://www.ycombinator.com/companies/twenty/jobs/jQaeiD0-product-designer) |
 | Titan | Wealth Advisor, Associate  |  | no | yes | 3 | 40 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/titan/jobs/9uZbZGH-wealth-advisor-associate) |
-| Mage Legal | Founding Marketer/Head of Growth |  | no | yes | 3 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/mage-legal/jobs/vo0P8dR-founding-marketer-head-of-growth) |
 | kapa.ai | Marketing Lead |  | no | none | 3 | 22 | B2B Software and Services | [link](https://www.ycombinator.com/companies/kapa-ai/jobs/TZzJDh1-marketing-lead) |
 | Duffel | Lead Engineer | be | yes | none | 11 | 55 | Consumer | [link](https://www.ycombinator.com/companies/duffel/jobs/fgMHmV5-lead-engineer) |
 | Finn | Chief of Staff |  | no | yes | 1 | 5 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/finn/jobs/Nfeg5mX-chief-of-staff) |
 | Dench.com | Chief Growth Strat |  | only | yes | 1 | 6 | B2B Software and Services | [link](https://www.ycombinator.com/companies/dench-com/jobs/cVcSPlW-chief-growth-strat) |
-| Mage Legal | Founding Front End Engineer | fe | no | yes | 0 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/mage-legal/jobs/oQEAawK-founding-front-end-engineer) |
 | Cogram | Customer Support Engineer (Product / Technical Support) |  | yes | yes | 6 | 15 | B2B Software and Services | [link](https://www.ycombinator.com/companies/cogram/jobs/sl2m7q2-customer-support-engineer-product-technical-support) |
 | Reform | Recruiting Lead | fs | no | yes | 3 | 13 | B2B Software and Services | [link](https://www.ycombinator.com/companies/reform/jobs/ei44CKT-recruiting-lead) |
 | Tennr | Product Manager |  | no | yes | 3 | 205 | B2B Software and Services | [link](https://www.ycombinator.com/companies/tennr/jobs/WMjOkbL-product-manager) |
@@ -2613,7 +2616,6 @@
 | Varos | Senior Analytics Engineer | data_sci | only | yes | 6 | 9 | B2B Software and Services | [link](https://www.ycombinator.com/companies/varos/jobs/iv8SZ4m-senior-analytics-engineer) |
 | Moonvalley | Member of Technical Staff, Research Engineer  | fs | yes | yes | 0 | 95 | Consumer | [link](https://www.ycombinator.com/companies/moonvalley/jobs/4FH5Q4r-member-of-technical-staff-research-engineer) |
 | Formance | Senior Software Engineer  | be | yes | none | 3 | 33 | B2B Software and Services | [link](https://www.ycombinator.com/companies/formance/jobs/C2HMJfN-senior-software-engineer) |
-| Rutter | Software Engineer (Integrations) | be | only | none | 3 | 24 | B2B Software and Services | [link](https://www.ycombinator.com/companies/rutter/jobs/3IdFKnB-software-engineer-integrations) |
 | HOKALI |  EdTech Sales Executive |  | only | yes | 3 | 12 | B2B Software and Services | [link](https://www.ycombinator.com/companies/hokali/jobs/J4U1J72-edtech-sales-executive) |
 | Coba | Coba.ai Hiring / Marketing/G2M for US-MX cross-border fintech (remote US or MX) |  | only | yes | 6 | 9 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/coba/jobs/9hV6Nxz-coba-ai-hiring-marketing-g2m-for-us-mx-cross-border-fintech-remote-us-or-mx) |
 | Coba | Coba.ai Hiring / Full-stack developers for US-MX cross-border fintech (remote US or MX) | fs | only | yes | 6 | 9 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/coba/jobs/9wju4KE-coba-ai-hiring-full-stack-developers-for-us-mx-cross-border-fintech-remote-us-or-mx) |
@@ -2623,8 +2625,6 @@
 | Poly | Platform Engineer - Generalist | fs | no | possible | 0 | 3 | Consumer | [link](https://www.ycombinator.com/companies/poly/jobs/cbKLaWT-platform-engineer-generalist) |
 | Mineflow | Founding Machine Learning Engineer | ml | no | yes | 0 | 2 | Industrials | [link](https://www.ycombinator.com/companies/mineflow/jobs/sJbXTyi-founding-machine-learning-engineer) |
 | Bland AI | Support Engineer |  | yes | yes | 0 | 65 | B2B Software and Services | [link](https://www.ycombinator.com/companies/bland-ai/jobs/AInt422-support-engineer) |
-| Solo | Software Engineer | fs | only | yes | 0 | 25 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/solo/jobs/sT3t6VQ-software-engineer) |
-| Rutter | Senior Software Engineer (Backend) | be | no | possible | 3 | 24 | B2B Software and Services | [link](https://www.ycombinator.com/companies/rutter/jobs/IEalyfm-senior-software-engineer-backend) |
 | Chima | Senior Account Executive  |  | no | yes | 0 | 7 | B2B Software and Services | [link](https://www.ycombinator.com/companies/chima/jobs/xGY8yI0-senior-account-executive) |
 | AstroForge | Senior Embedded Software Engineer | embedded | no | yes | 6 | 10 | Industrials | [link](https://www.ycombinator.com/companies/astroforge/jobs/kepoYGl-senior-embedded-software-engineer) |
 | Alpaca | Senior Analytics Engineer | data_sci | only | yes | 3 | 150 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/alpaca/jobs/0UHKXgW-senior-analytics-engineer) |
@@ -2712,7 +2712,6 @@
 | Eze | Social Media Content Creator & Community Builder |  | no | yes | 1 | 32 | B2B Software and Services | [link](https://www.ycombinator.com/companies/eze/jobs/lh0xzZ4-social-media-content-creator-community-builder) |
 | Tennr | Sales Development Representative |  | no | yes | 1 | 205 | B2B Software and Services | [link](https://www.ycombinator.com/companies/tennr/jobs/qutajEy-sales-development-representative) |
 | AlgoUniversity | Visual Communication Designer |  | yes | none | 1 | 40 | Education | [link](https://www.ycombinator.com/companies/algouniversity/jobs/isWWKrR-visual-communication-designer) |
-| Material Depot | Performance Marketing Associate |  | no | none | 1 | 50 | Real Estate and Construction | [link](https://www.ycombinator.com/companies/material-depot/jobs/xtGGo2v-performance-marketing-associate) |
 | Delfino AI | Founding AI Engineer | fs | only | yes | 6 | 2 | Healthcare | [link](https://www.ycombinator.com/companies/delfino-ai/jobs/3OuXift-founding-ai-engineer) |
 | JABU | Software Engineer Lead at Jabu - Pioneering B2B Payments in Africa | be | yes | none | 3 | 40 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/jabu/jobs/9Rd2GJN-software-engineer-lead-at-jabu-pioneering-b2b-payments-in-africa) |
 | Pillar | Customer Success Manager |  | yes | yes | 3 | 5 | Consumer | [link](https://www.ycombinator.com/companies/pillar-2/jobs/ecOEVRF-customer-success-manager) |
