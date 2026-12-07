@@ -1,5 +1,65 @@
 [
  {
+  "id": 128386,
+  "company": "SyntheticFi",
+  "title": "Head of Strategic Initiatives",
+  "role": "product",
+  "eng_type": "",
+  "remote": "yes",
+  "visa": "yes",
+  "exp": 3,
+  "team": 25,
+  "sector": "Financial Technology and Services",
+  "created": "2026-12-07T02:10:20.412Z",
+  "link": "https://www.ycombinator.com/companies/syntheticfi/jobs/YnfNRJU-head-of-strategic-initiatives",
+  "snippet": "**Location:** San Francisco or Remote within the United States\\ **Employment Type:** Full-time\\ **Eligibility:** Candidates must currently reside in the United ..."
+ },
+ {
+  "id": 128385,
+  "company": "Onlook",
+  "title": "Founding Operations",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 4,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-07T01:45:31.552Z",
+  "link": "https://www.ycombinator.com/companies/onlook/jobs/w04EujO-founding-operations",
+  "snippet": "Since launching, Onlook hit #1 on Hacker News, was the #1 trending repo on GitHub - above DeepSeek + Anthropic - and has earned over 28,000 GitHub stars. We're ..."
+ },
+ {
+  "id": 128384,
+  "company": "Opalite Health",
+  "title": "Forward Deployed Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 1,
+  "team": 3,
+  "sector": "Healthcare",
+  "created": "2026-12-07T01:11:33.680Z",
+  "link": "https://www.ycombinator.com/companies/opalite-health/jobs/ri10n0z-forward-deployed-engineer",
+  "snippet": "Opalite is rebuilding how healthcare communicates, starting with real-time medical interpretation.  We’re a physician-led team with backgrounds from Apple, Meta..."
+ },
+ {
+  "id": 128351,
+  "company": "Radical",
+  "title": "Flight Test & Ops Engineer",
+  "role": "eng",
+  "eng_type": "mechanical",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 6,
+  "sector": "Industrials",
+  "created": "2026-12-06T20:01:12.077Z",
+  "link": "https://www.ycombinator.com/companies/radical/jobs/ZqVTpAF-flight-test-ops-engineer",
+  "snippet": "_Next stop: The stratosphere_  At Radical, we’re embarking on a mission to revolutionize how we connect and observe our planet. Our focus is on taking aerospace..."
+ },
+ {
   "id": 128319,
   "company": "Rudus",
   "title": "Founding Sales & Operations Lead",
@@ -1463,7 +1523,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 3,
-  "team": 73,
+  "team": 85,
   "sector": "Industrials",
   "created": "2026-12-03T13:42:44.066Z",
   "link": "https://www.ycombinator.com/companies/nox-metals/jobs/3umFxT7-product-manager",
@@ -1478,7 +1538,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 0,
-  "team": 73,
+  "team": 85,
   "sector": "Industrials",
   "created": "2026-12-03T13:36:19.597Z",
   "link": "https://www.ycombinator.com/companies/nox-metals/jobs/7nDOYHM-production-supervisor-weekend-second-shift",
@@ -1493,7 +1553,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 0,
-  "team": 73,
+  "team": 85,
   "sector": "Industrials",
   "created": "2026-12-03T13:36:18.704Z",
   "link": "https://www.ycombinator.com/companies/nox-metals/jobs/FByGpqU-recruiter",
@@ -1508,7 +1568,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 0,
-  "team": 73,
+  "team": 85,
   "sector": "Industrials",
   "created": "2026-12-03T13:36:07.015Z",
   "link": "https://www.ycombinator.com/companies/nox-metals/jobs/BGo6QJj-gtm-engineer",
@@ -1558,6 +1618,21 @@
   "created": "2026-12-03T08:33:15.658Z",
   "link": "https://www.ycombinator.com/companies/clinikally/jobs/mxDZKBV-consultant-dermatologist",
   "snippet": "**Position:** Consultant Dermatologist\\ **Location:** Summit Plaza - Experience Centre\\ **Work Mode:** On-site\\ **Engagement:** Part-time / Flexible, based on a..."
+ },
+ {
+  "id": 127364,
+  "company": "Tsenta",
+  "title": "Design Engineer",
+  "role": "design",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "none",
+  "exp": 1,
+  "team": 2,
+  "sector": "Consumer",
+  "created": "2026-12-03T06:13:23.863Z",
+  "link": "https://www.ycombinator.com/companies/tsenta/jobs/Lz0KZMk-design-engineer",
+  "snippet": "**TLDR:** Applying to jobs sucks. Reading a job description isn't much better. We're building Tsenta, the first hiring platform that works for the candidate ins..."
  },
  {
   "id": 127363,
@@ -1772,16 +1847,16 @@
  {
   "id": 127130,
   "company": "Fleek",
-  "title": "Head of Data",
+  "title": "Principal Data Scientist",
   "role": "eng",
   "eng_type": "data_sci",
   "remote": "no",
   "visa": "none",
-  "exp": 6,
+  "exp": 3,
   "team": 100,
   "sector": "B2B Software and Services",
   "created": "2026-12-02T18:49:59.852Z",
-  "link": "https://www.ycombinator.com/companies/fleek/jobs/GtWLBuc-head-of-data",
+  "link": "https://www.ycombinator.com/companies/fleek/jobs/GtWLBuc-principal-data-scientist",
   "snippet": "London, in person · Full-time  ## About Fleek  Fleek is a B2B marketplace for secondhand fashion. We connect clothing suppliers around the world with resellers ..."
  },
  {
@@ -2760,21 +2835,6 @@
   "snippet": "## About Epsilab  Epsilab (YC F26) is an applied AI research lab building high-fidelity long-horizon reinforcement learning environments for enterprise knowledg..."
  },
  {
-  "id": 126053,
-  "company": "Robby",
-  "title": "Founding GTM",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 3,
-  "sector": "B2B Software and Services",
-  "created": "2026-11-30T01:47:53.290Z",
-  "link": "https://www.ycombinator.com/companies/robby/jobs/61S9zkU-founding-gtm",
-  "snippet": "# **Founding SDR - Robby**  ## **About Robby (YC W26)**  Robby is building the AI sales platform for home service technicians.  Technicians are the foundation o..."
- },
- {
   "id": 126052,
   "company": "Arden",
   "title": "Founding Operator (GTM & Deployment)",
@@ -2893,6 +2953,21 @@
   "created": "2026-11-29T13:28:34.451Z",
   "link": "https://www.ycombinator.com/companies/discovered-materials/jobs/NmvMEyg-founding-research-engineer-evals",
   "snippet": "**The role**  As a Founding Research Engineer at Discovered Materials, you will design evals to measure frontier model ability to make research progress on mate..."
+ },
+ {
+  "id": 125876,
+  "company": "Discovered Materials",
+  "title": "Founding Organic Chemist",
+  "role": "science",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "possible",
+  "exp": 0,
+  "team": 4,
+  "sector": "Industrials",
+  "created": "2026-11-29T12:50:11.198Z",
+  "link": "https://www.ycombinator.com/companies/discovered-materials/jobs/wbpPnFw-founding-organic-chemist",
+  "snippet": "**The role**  As a Founding Organic Chemist at Discovered Materials, you will:  * Help us standup our Bangalore organic lab * Synthesize materials across multip..."
  },
  {
   "id": 125810,
@@ -5175,21 +5250,6 @@
   "snippet": "AgentMail is building the identity and communication infrastructure for AI agents, starting with email. We're a category-defining company and are looking for a ..."
  },
  {
-  "id": 123766,
-  "company": "Verdant",
-  "title": "Founding Engineer, Product",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 2,
-  "sector": "Government",
-  "created": "2026-11-19T05:10:51.140Z",
-  "link": "https://www.ycombinator.com/companies/verdant/jobs/LxDV9Op-founding-engineer-product",
-  "snippet": "### **About Verdant**  **Verdant is building the intelligence layer for local government decision making.** We're starting by tackling permitting and planning, ..."
- },
- {
   "id": 123764,
   "company": "Wayline",
   "title": "AI Engineer",
@@ -5685,21 +5745,6 @@
   "snippet": "**Location:** Atlanta, GA (On-site)\\ **Type:** Full-time  **About the Role**\\ Reditus Space is seeking a Propulsion Engineer to support the design, integration,..."
  },
  {
-  "id": 123368,
-  "company": "Harbor",
-  "title": "Founding GTM",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 0,
-  "team": 5,
-  "sector": "Healthcare",
-  "created": "2026-11-17T20:56:37.288Z",
-  "link": "https://www.ycombinator.com/companies/runharbor/jobs/N0rNuQ1-founding-gtm",
-  "snippet": "We're now hiring our first GTM lead to grow the EDC business, the foundation of our broader vision. You'll work directly with the founders to reach prospective ..."
- },
- {
   "id": 123337,
   "company": "Treasury Prime",
   "title": "Senior Executive Assistant",
@@ -6083,7 +6128,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 5,
-  "team": 73,
+  "team": 85,
   "sector": "Industrials",
   "created": "2026-11-16T16:40:50.969Z",
   "link": "https://www.ycombinator.com/companies/nox-metals/jobs/PX4TbFy-vp-of-finance",
@@ -6977,7 +7022,7 @@
  {
   "id": 122054,
   "company": "AIOS",
-  "title": "Senior Security Engineer",
+  "title": "Senior Security Engineer at AIOS - Remote, $150k-$250k/yr inc equity",
   "role": "eng",
   "eng_type": "fs",
   "remote": "only",
@@ -6986,7 +7031,7 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-11T15:16:36.638Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer-at-aios-remote-150k-250k-yr-inc-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving 200k..."
  },
  {
@@ -7622,7 +7667,7 @@
  {
   "id": 121155,
   "company": "AIOS",
-  "title": "Software Engineer at AIOS - Hybrid, €60k-€120k /yr inc equity",
+  "title": "Software Engineer at AIOS - Hybrid, €60k-€120k /yr + equity",
   "role": "eng",
   "eng_type": "fs",
   "remote": "no",
@@ -7631,7 +7676,7 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-07T15:16:32.606Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-inc-equity",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving \\>20..."
  },
  {
@@ -8068,21 +8113,6 @@
   "created": "2026-11-05T15:16:28.550Z",
   "link": "https://www.ycombinator.com/companies/solve-intelligence/jobs/rGKlfPe-us-infrastructure-engineer",
   "snippet": "**Founding Infrastructure Engineer (New York)**  At Solve Intelligence, we’re building AI for the global IP industry. We’re now building our first engineering t..."
- },
- {
-  "id": 120728,
-  "company": "Discovered Materials",
-  "title": "Founding Organic Chemist",
-  "role": "science",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "possible",
-  "exp": 0,
-  "team": 4,
-  "sector": "Industrials",
-  "created": "2026-11-05T14:45:11.981Z",
-  "link": "https://www.ycombinator.com/companies/discovered-materials/jobs/rYjAAUt-founding-organic-chemist",
-  "snippet": "**The role**  As a Founding Organic Chemist at Discovered Materials, you will:  * Synthesize materials across multiple classes in our organic lab in Mountain Vi..."
  },
  {
   "id": 120662,
@@ -13230,21 +13260,6 @@
   "snippet": "Bloom is the brand layer for agents. It turns a brand’s identity, guidance, and assets into shared context that agents and products can use. That context evolve..."
  },
  {
-  "id": 113864,
-  "company": "GloGlo",
-  "title": "Founding E-commerce Lead",
-  "role": "marketing",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "possible",
-  "exp": 0,
-  "team": 3,
-  "sector": "Healthcare",
-  "created": "2026-10-03T00:40:57.333Z",
-  "link": "https://www.ycombinator.com/companies/gloglo/jobs/iCUgvgY-founding-e-commerce-lead",
-  "snippet": "GloGlo’s mission is to **cure diabetes and help everyone living with it stay healthy until we get there.**  We’re building consumer products today (including **..."
- },
- {
   "id": 113831,
   "company": "Uplane",
   "title": "Growth Operations",
@@ -13950,36 +13965,6 @@
   "snippet": "## About Vera Health  Vera is the fastest-growing clinical app for healthcare professionals in the world. We’re a team of just over ten.  We’re already operatin..."
  },
  {
-  "id": 112216,
-  "company": "Fernstone",
-  "title": "Growth & Operations Analyst",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 5,
-  "sector": "Financial Technology and Services",
-  "created": "2026-09-27T05:10:02.642Z",
-  "link": "https://www.ycombinator.com/companies/fernstone/jobs/1YekzVV-growth-operations-analyst",
-  "snippet": "**Fernstone is building a new kind of insurance company: we combine AI with expert advisors to place insurance faster and at better terms.**  Insurance is a $1T..."
- },
- {
-  "id": 112215,
-  "company": "Fernstone",
-  "title": "Founding Engineer",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 5,
-  "sector": "Financial Technology and Services",
-  "created": "2026-09-27T05:00:15.895Z",
-  "link": "https://www.ycombinator.com/companies/fernstone/jobs/AUE2Y7y-founding-engineer",
-  "snippet": "**About Fernstone:**  Fernstone is building a new kind of insurance company: we combine AI with expert advisors to place insurance faster and at better terms.  ..."
- },
- {
   "id": 112124,
   "company": "Splash Inc.",
   "title": "Maritime Logistics Specialist ",
@@ -14533,21 +14518,6 @@
   "created": "2026-09-22T15:10:04.866Z",
   "link": "https://www.ycombinator.com/companies/popl/jobs/Rxav0Tr-senior-digital-marketing-manager",
   "snippet": "# **Who We Are**  Popl is defining a new category we call In-Person Go-To-Market.  We help revenue teams turn real-world interactions - trade shows, conferences..."
- },
- {
-  "id": 111398,
-  "company": "Fernstone",
-  "title": "Founding Sales Development Representative",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 5,
-  "sector": "Financial Technology and Services",
-  "created": "2026-09-22T14:54:10.282Z",
-  "link": "https://www.ycombinator.com/companies/fernstone/jobs/HNZMqpH-founding-sales-development-representative",
-  "snippet": "**About Fernstone:**  Fernstone is building a new kind of insurance company: we combine AI with expert advisors to place insurance faster and at better terms. I..."
  },
  {
   "id": 111393,
@@ -19920,21 +19890,6 @@
   "snippet": "**About the Company:**  Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines..."
  },
  {
-  "id": 102611,
-  "company": "Robby",
-  "title": "Founding Engineer",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 3,
-  "team": 3,
-  "sector": "B2B Software and Services",
-  "created": "2026-08-03T16:56:41.501Z",
-  "link": "https://www.ycombinator.com/companies/robby/jobs/tpzTfLy-founding-engineer",
-  "snippet": "**About Robby (YC W26)**  Robby is building the AI sales platform for home service technicians.   Technicians are the foundation of this $650B industry, but use..."
- },
- {
   "id": 102481,
   "company": "ProSights",
   "title": "Deployment Lead",
@@ -21045,18 +21000,18 @@
   "snippet": "## About [Sully.ai](http://Sully.ai)  [Sully.ai](http://Sully.ai) is building the AI operating system for healthcare. Our mission is to make doctors superhuman ..."
  },
  {
-  "id": 100472,
+  "id": 100470,
   "company": "CharacterQuilt",
-  "title": "Go-to-Market Engineer",
+  "title": "Member of Technical Staff, Agent Systems",
   "role": "eng",
   "eng_type": "fs",
   "remote": "no",
-  "visa": "yes",
-  "exp": 3,
+  "visa": "none",
+  "exp": 0,
   "team": 10,
   "sector": "B2B Software and Services",
-  "created": "2026-07-21T14:18:16.980Z",
-  "link": "https://www.ycombinator.com/companies/characterquilt/jobs/NkPK05W-go-to-market-engineer",
+  "created": "2026-07-21T14:16:56.042Z",
+  "link": "https://www.ycombinator.com/companies/characterquilt/jobs/aRdMlOz-member-of-technical-staff-agent-systems",
   "snippet": "## What we're building  Enterprise marketing still runs through agencies because launching one campaign means coordinating specialists across Marketo, HubSpot, ..."
  },
  {
@@ -26747,7 +26702,7 @@
  {
   "id": 93459,
   "company": "Intryc",
-  "title": "Senior Fullstack Software Engineer",
+  "title": "Senior Fullstack AI Software Engineer",
   "role": "eng",
   "eng_type": "fs",
   "remote": "no",
@@ -26756,7 +26711,7 @@
   "team": 12,
   "sector": "B2B Software and Services",
   "created": "2026-04-23T06:49:49.993Z",
-  "link": "https://www.ycombinator.com/companies/intryc/jobs/hJO8Wet-senior-fullstack-software-engineer",
+  "link": "https://www.ycombinator.com/companies/intryc/jobs/hJO8Wet-senior-fullstack-ai-software-engineer",
   "snippet": "### **Our Mission**  Our mission is to build the performance layer for the blended workforce: one standard, one system, where every human and AI agent is evalua..."
  },
  {
@@ -36120,21 +36075,6 @@
   "snippet": "**Company Overview:**\r \r Model ML is an AI-native workspace built for investment banks, private equity firms, consultancies, and asset managers. You’ll be joini..."
  },
  {
-  "id": 78510,
-  "company": "Bemlo",
-  "title": "Forward Deployed Engineer at Bemlo (W22)",
-  "role": "product",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "none",
-  "exp": 0,
-  "team": 13,
-  "sector": "Healthcare",
-  "created": "2025-07-09T09:01:50.212Z",
-  "link": "https://www.ycombinator.com/companies/bemlo/jobs/iu2fXpd-forward-deployed-engineer-at-bemlo-w22",
-  "snippet": "### **About Bemlo**\r \r Bemlo is a comprehensive AI-powered workforce management platform, purpose-built for healthcare and social care. At its core is automated..."
- },
- {
   "id": 78506,
   "company": "Partcl",
   "title": "Founding Engineer (Systems + ML)",
@@ -36703,21 +36643,6 @@
   "created": "2025-06-11T23:42:48.760Z",
   "link": "https://www.ycombinator.com/companies/firstbase-io/jobs/CU4bxwN-content-strategy-lead",
   "snippet": "# **About Firstbase**  Tens of thousands of businesses - from newly incorporated startups to public enterprises - rely on Firstbase to streamline compliance, fi..."
- },
- {
-  "id": 77373,
-  "company": "cubic",
-  "title": "Founding Product Engineer @ cubic (YC X25) ",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "none",
-  "exp": 6,
-  "team": 6,
-  "sector": "B2B Software and Services",
-  "created": "2025-06-10T22:36:49.360Z",
-  "link": "https://www.ycombinator.com/companies/cubic/jobs/ZmenJR0-founding-product-engineer-cubic-yc-x25",
-  "snippet": "## Our mission  Every aspect of the modern world-from finance and agriculture to manufacturing and healthcare-runs on software. Yet as software teams grow, they..."
  },
  {
   "id": 77291,
@@ -37708,21 +37633,6 @@
   "created": "2025-03-20T15:33:55.872Z",
   "link": "https://www.ycombinator.com/companies/ramani/jobs/7VhiJqa-cfo",
   "snippet": "**Job Title:** Chief Financial Officer (CFO)\r \r **Reports to:** Chief Executive Officer (CEO)\r \r **Location:** New York, NY (Hybrid with remote work flexibility..."
- },
- {
-  "id": 74411,
-  "company": "Woz",
-  "title": "Senior Software Engineer",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 6,
-  "team": 8,
-  "sector": "B2B Software and Services",
-  "created": "2025-03-19T21:04:13.050Z",
-  "link": "https://www.ycombinator.com/companies/woz/jobs/E7Uj7bi-senior-software-engineer",
-  "snippet": "## Senior Software Engineer\r \r **About Woz**\r \r Woz is on a mission to empower non-technical founders by providing a seamless platform to turn their ideas into ..."
  },
  {
   "id": 74334,
@@ -41983,21 +41893,6 @@
   "created": "2022-12-09T19:15:49.941Z",
   "link": "https://www.ycombinator.com/companies/fractional/jobs/MLCu9xi-staff-backend-engineer",
   "snippet": "### **What We Are Building**\r \r Getting started with real estate is an expensive and arduous task, we make it easy. Options are very limited and expensive for m..."
- },
- {
-  "id": 56643,
-  "company": "AlgoTest",
-  "title": "Founding Full Stack Engineer",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "none",
-  "exp": 1,
-  "team": 40,
-  "sector": "Financial Technology and Services",
-  "created": "2022-11-11T09:44:32.322Z",
-  "link": "https://www.ycombinator.com/companies/algotest/jobs/8WmJHTX-founding-full-stack-engineer",
-  "snippet": "We are looking for a Founding Full-Stack Engineer to join [**AlgoTest (S22)**](https://algotest.in/). We're a dynamic, fast-growing startup revolutionizing the ..."
  },
  {
   "id": 56582,
