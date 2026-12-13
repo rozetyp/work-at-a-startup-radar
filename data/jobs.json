@@ -1,5 +1,185 @@
 [
  {
+  "id": 130101,
+  "company": "Radical",
+  "title": "Software Development Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 3,
+  "team": 6,
+  "sector": "Industrials",
+  "created": "2026-12-12T21:49:48.326Z",
+  "link": "https://www.ycombinator.com/companies/radical/jobs/nSOa9z2-software-development-engineer",
+  "snippet": "**Next stop: The stratosphere**  At Radical, we’re embarking on a mission to revolutionize how we connect and observe our planet. Our focus is on taking aerospa..."
+ },
+ {
+  "id": 130067,
+  "company": "Miracle",
+  "title": "Customer Engineer",
+  "role": "eng",
+  "eng_type": "data_sci",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 1,
+  "team": 7,
+  "sector": "Healthcare",
+  "created": "2026-12-12T19:16:39.431Z",
+  "link": "https://www.ycombinator.com/companies/miracle/jobs/d1eb9SO-customer-engineer",
+  "snippet": "At Miracle, our mission is to improve healthcare through technology by accelerating clinical trials and helping bring new therapies to patients faster.  Clinica..."
+ },
+ {
+  "id": 130043,
+  "company": "Whatnot",
+  "title": "Category Lead",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "yes",
+  "visa": "yes",
+  "exp": 5,
+  "team": 1500,
+  "sector": "Consumer",
+  "created": "2026-12-12T15:20:08.358Z",
+  "link": "https://www.ycombinator.com/companies/whatnot/jobs/KH704fH-category-lead",
+  "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
+ },
+ {
+  "id": 130042,
+  "company": "Whatnot",
+  "title": "Category Associate",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 1,
+  "team": 1500,
+  "sector": "Consumer",
+  "created": "2026-12-12T15:20:07.301Z",
+  "link": "https://www.ycombinator.com/companies/whatnot/jobs/x2KswrV-category-associate",
+  "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
+ },
+ {
+  "id": 130041,
+  "company": "Zip",
+  "title": "Global Benefits Manager",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 5,
+  "team": 500,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-12T15:19:41.541Z",
+  "link": "https://www.ycombinator.com/companies/zip/jobs/FhgYJhZ-global-benefits-manager",
+  "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
+ },
+ {
+  "id": 130040,
+  "company": "Zip",
+  "title": "Senior Solution Engineer (Pre-Sales)",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 5,
+  "team": 500,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-12T15:19:40.434Z",
+  "link": "https://www.ycombinator.com/companies/zip/jobs/NhriMcm-senior-solution-engineer-pre-sales",
+  "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
+ },
+ {
+  "id": 130039,
+  "company": "Zip",
+  "title": "Senior Manager, GTM Strategy & Operations",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 500,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-12T15:19:39.322Z",
+  "link": "https://www.ycombinator.com/companies/zip/jobs/EeQ5slk-senior-manager-gtm-strategy-operations",
+  "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
+ },
+ {
+  "id": 130038,
+  "company": "AIOS",
+  "title": "Head of Lifecycle at AIOS - Remote, $175k-$275k/yr + bonus + equity",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 5,
+  "team": 100,
+  "sector": "Healthcare",
+  "created": "2026-12-12T15:18:28.875Z",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/1Bwe2Xz-head-of-lifecycle-at-aios-remote-175k-275k-yr-bonus-equity",
+  "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving 200k..."
+ },
+ {
+  "id": 130037,
+  "company": "Numeral",
+  "title": "Indirect Tax Manager, Incubation Team",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 5,
+  "team": 130,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-12T15:18:24.830Z",
+  "link": "https://www.ycombinator.com/companies/numeral/jobs/B8B5qmq-indirect-tax-manager-incubation-team",
+  "snippet": "## **About Numeral:**  At Numeral, we're building the future of tax by bringing together AI agents, human expertise, and global compliance.  We’re the largest a..."
+ },
+ {
+  "id": 130036,
+  "company": "Cosmic Robotics",
+  "title": "Sr.  Mechanical Engineering Technician",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 8,
+  "sector": "Industrials",
+  "created": "2026-12-12T15:18:18.084Z",
+  "link": "https://www.ycombinator.com/companies/cosmic-robotics/jobs/C7IhKUH-sr-mechanical-engineering-technician",
+  "snippet": "**Robotics Technician - Manufacturing**  Location: San Francisco, CA  Full time, in person. Up to 25% Travel.  &nbsp;  **Company Overview**  Our mission is to a..."
+ },
+ {
+  "id": 130035,
+  "company": "Nash",
+  "title": "HEAD OF REVENUE OPERATIONS",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 5,
+  "team": 40,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-12T15:18:14.115Z",
+  "link": "https://www.ycombinator.com/companies/nash/jobs/IYlrxHb-head-of-revenue-operations",
+  "snippet": "# **The role**  Our revenue engine has three moving parts: Finance, Sales, and Growth & Marketing. Each moves quickly, each sees part of the picture, and today ..."
+ },
+ {
+  "id": 130034,
+  "company": "Invopop",
+  "title": "Product Designer",
+  "role": "design",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 7,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-12T15:18:06.968Z",
+  "link": "https://www.ycombinator.com/companies/invopop/jobs/ZhBvlNK-product-designer",
+  "snippet": "## TL;DR  - 🧠 **eInvoicing and eReporting engine platform for global companies** used by Fever, DeepL, SumUp and Payhawk  - 🚀 10×'ed ARR in 2025, on track for 3..."
+ },
+ {
   "id": 129973,
   "company": "Flagright",
   "title": "Senior Account Executive - Santa Clara, US",
@@ -300,21 +480,6 @@
   "snippet": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help..."
  },
  {
-  "id": 129838,
-  "company": "Invopop",
-  "title": "Product Designer",
-  "role": "design",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "none",
-  "exp": 6,
-  "team": 7,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-11T17:47:08.530Z",
-  "link": "https://www.ycombinator.com/companies/invopop/jobs/0RcN3o3-product-designer",
-  "snippet": "## TL;DR  * 🧠 **eInvoicing  and eReporting engine platform for global companies** used by Fever, DeepL, SumUp and Payhawk * 🚀 10×'ed ARR in 2025, on track for 3..."
- },
- {
   "id": 129837,
   "company": "Stepful",
   "title": "Senior Engagement Manager, Solution Architecture",
@@ -403,21 +568,6 @@
   "created": "2026-12-11T15:17:17.106Z",
   "link": "https://www.ycombinator.com/companies/encord/jobs/7jWH97V-revenue-associate-revops",
   "snippet": "## **About us**  We're solving AI's hardest problem: alignment.  &nbsp;  Encord is the data layer for Physical AI and enterprise, serving as core infrastructure..."
- },
- {
-  "id": 129775,
-  "company": "Topline Pro",
-  "title": "Software Engineer (Associate)",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 28,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-11T15:17:16.564Z",
-  "link": "https://www.ycombinator.com/companies/topline-pro/jobs/DQa5NjB-software-engineer-associate",
-  "snippet": "## The role  We're hiring an early-career Software Engineer for our Win Work & Engagement team in Boston. You'll ship real features to thousands of service pros..."
  },
  {
   "id": 129774,
@@ -1110,36 +1260,6 @@
   "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
  },
  {
-  "id": 129063,
-  "company": "Zip",
-  "title": "Enterprise Account Executive",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 0,
-  "team": 500,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-09T15:19:54.584Z",
-  "link": "https://www.ycombinator.com/companies/zip/jobs/y4qBOgh-enterprise-account-executive",
-  "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
- },
- {
-  "id": 129062,
-  "company": "Whatnot",
-  "title": "Senior Analyst, Indirect Tax",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 5,
-  "team": 1500,
-  "sector": "Consumer",
-  "created": "2026-12-09T15:18:49.799Z",
-  "link": "https://www.ycombinator.com/companies/whatnot/jobs/TQ3dVTr-senior-analyst-indirect-tax",
-  "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
- },
- {
   "id": 129061,
   "company": "Whatnot",
   "title": "Engineering Manager, Applied AI",
@@ -1172,7 +1292,7 @@
  {
   "id": 129058,
   "company": "Quindar",
-  "title": "Senior Backend Engineer",
+  "title": "Senior Software Engineer, Flight + Plan",
   "role": "eng",
   "eng_type": "fs",
   "remote": "no",
@@ -1181,7 +1301,7 @@
   "team": 91,
   "sector": "B2B Software and Services",
   "created": "2026-12-09T15:17:01.953Z",
-  "link": "https://www.ycombinator.com/companies/quindar/jobs/d3lJ6xr-senior-backend-engineer",
+  "link": "https://www.ycombinator.com/companies/quindar/jobs/d3lJ6xr-senior-software-engineer-flight-plan",
   "snippet": "# **Quindar**  Quindar builds modern, cloud-native satellite mission operations software with a simple mission: to operate satellites like servers. Our platform..."
  },
  {
@@ -1438,21 +1558,6 @@
   "created": "2026-12-08T17:02:14.171Z",
   "link": "https://www.ycombinator.com/companies/centaur/jobs/dlG3zSu-expert-network-recruiter",
   "snippet": "# **Centaur Overview:**  Centaur AI is the modern data labeling solution driving AI innovation across the healthcare and life sciences industry. From agile star..."
- },
- {
-  "id": 128727,
-  "company": "Zip",
-  "title": "Global Benefits Manager",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 5,
-  "team": 500,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-08T15:19:16.407Z",
-  "link": "https://www.ycombinator.com/companies/zip/jobs/zYfDN6S-global-benefits-manager",
-  "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
  },
  {
   "id": 128725,
@@ -1903,21 +2008,6 @@
   "created": "2026-12-07T01:11:33.680Z",
   "link": "https://www.ycombinator.com/companies/opalite-health/jobs/ri10n0z-forward-deployed-engineer",
   "snippet": "Opalite is rebuilding how healthcare communicates, starting with real-time medical interpretation.  We’re a physician-led team with backgrounds from Apple, Meta..."
- },
- {
-  "id": 128351,
-  "company": "Radical",
-  "title": "Flight Test & Ops Engineer",
-  "role": "eng",
-  "eng_type": "mechanical",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 6,
-  "sector": "Industrials",
-  "created": "2026-12-06T20:01:12.077Z",
-  "link": "https://www.ycombinator.com/companies/radical/jobs/ZqVTpAF-flight-test-ops-engineer",
-  "snippet": "_Next stop: The stratosphere_  At Radical, we’re embarking on a mission to revolutionize how we connect and observe our planet. Our focus is on taking aerospace..."
  },
  {
   "id": 128319,
@@ -2700,21 +2790,6 @@
   "snippet": "**Robotics Technician - Manufacturing**  Location: San Francisco, CA  Full time, in person. Up to 25% Travel.  **Company Overview**  Our mission is to accelerat..."
  },
  {
-  "id": 127663,
-  "company": "Cosmic Robotics",
-  "title": "Robotics Software Engineer - Core/System",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 8,
-  "sector": "Industrials",
-  "created": "2026-12-04T01:04:59.413Z",
-  "link": "https://www.ycombinator.com/companies/cosmic-robotics/jobs/PLs5htw-robotics-software-engineer-core-system",
-  "snippet": "## Robotics Software Engineer - Core/System  Location: San Francisco, CA (full time, in-person)  **Company Overview**  Our mission is to accelerate the construc..."
- },
- {
   "id": 127626,
   "company": "Truewind",
   "title": "Sales Development Representative ",
@@ -3495,6 +3570,21 @@
   "snippet": "## 📣 Role Summary  We're looking for a strategic, creative Content Marketing Manager who knows how to build content that builds community. This isn't a role for..."
  },
  {
+  "id": 127042,
+  "company": "Topline Pro",
+  "title": "Senior AI Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 28,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-02T15:44:54.989Z",
+  "link": "https://www.ycombinator.com/companies/topline-pro/jobs/NqrIa5P-senior-ai-engineer",
+  "snippet": "## About the Role  We're hiring a Senior AI Engineer to join the team here in Boston. This is an opportunity to have a significant impact on the product. Come h..."
+ },
+ {
   "id": 127041,
   "company": "Whatnot",
   "title": "Strategic Partnerships Manager",
@@ -4093,21 +4183,6 @@
   "created": "2026-11-30T23:10:31.406Z",
   "link": "https://www.ycombinator.com/companies/biostack-platforms/jobs/jbmCP9p-chief-of-staff-founder-s-office",
   "snippet": "I’m Sanat, co-founder and CEO of BioStack. I’m hiring a Chief of Staff I can bring into a first conversation with a hospital or an AI lab and trust to run the s..."
- },
- {
-  "id": 126281,
-  "company": "Numeral",
-  "title": "Account Executive, Wholesale & Distribution",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 3,
-  "team": 130,
-  "sector": "B2B Software and Services",
-  "created": "2026-11-30T22:54:06.418Z",
-  "link": "https://www.ycombinator.com/companies/numeral/jobs/SUURnVe-account-executive-wholesale-distribution",
-  "snippet": "## **About Numeral:**  At Numeral, we're building the future of tax by bringing together AI agents, human expertise, and global compliance.  We’re the largest a..."
  },
  {
   "id": 126239,
@@ -5068,21 +5143,6 @@
   "created": "2026-11-25T15:16:35.408Z",
   "link": "https://www.ycombinator.com/companies/retell-ai/jobs/vAsg7kP-sales-development-representative-outbound",
   "snippet": "# **ABOUT RETELL AI**  Retell AI is using first-principles thinking to reimagine the call center with cutting-edge voice AI. Thousands of companies now use Rete..."
- },
- {
-  "id": 125260,
-  "company": "AIOS",
-  "title": "Video Editor at AIOS - Remote, $3,000-$4,000/month (contract)",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "none",
-  "exp": 0,
-  "team": 100,
-  "sector": "Healthcare",
-  "created": "2026-11-25T15:16:33.945Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/pEdcYi0-video-editor-at-aios-remote-3-000-4-000-month-contract",
-  "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving 200k..."
  },
  {
   "id": 125258,
@@ -6060,21 +6120,6 @@
   "snippet": "**About the role**\\ As a Robot Operator, you’ll play a crucial role in training and improving our robotic systems. You’ll control robots using teleoperation sys..."
  },
  {
-  "id": 123974,
-  "company": "AIOS",
-  "title": "Web Designer, Growth at AIOS - Remote, $100k-$200k/yr inc equity",
-  "role": "design",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "none",
-  "exp": 0,
-  "team": 100,
-  "sector": "Healthcare",
-  "created": "2026-11-20T15:18:50.856Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/bgItuA3-web-designer-growth-at-aios-remote-100k-200k-yr-inc-equity",
-  "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving 200k..."
- },
- {
   "id": 123970,
   "company": "Nash",
   "title": "Account Development Representative",
@@ -6188,7 +6233,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 0,
-  "team": 4,
+  "team": 5,
   "sector": "Industrials",
   "created": "2026-11-20T05:24:02.966Z",
   "link": "https://www.ycombinator.com/companies/darwin-robotics/jobs/25tCCkz-member-of-technical-staff-robotics-controls-software",
@@ -6448,21 +6493,6 @@
   "created": "2026-11-19T16:07:41.274Z",
   "link": "https://www.ycombinator.com/companies/quindar/jobs/eTs41rp-contracts-subcontracts-administrator",
   "snippet": "## **Quindar**  Quindar builds modern, cloud-native satellite mission operations software with a simple mission: to operate satellites like servers. Our platfor..."
- },
- {
-  "id": 123852,
-  "company": "Whatnot",
-  "title": "Seller Education Associate ",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 1,
-  "team": 1500,
-  "sector": "Consumer",
-  "created": "2026-11-19T15:21:03.113Z",
-  "link": "https://www.ycombinator.com/companies/whatnot/jobs/oaHUSED-seller-education-associate",
-  "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
  },
  {
   "id": 123845,
@@ -6793,21 +6823,6 @@
   "created": "2026-11-18T15:16:44.647Z",
   "link": "https://www.ycombinator.com/companies/abacum/jobs/lQU7Bxc-forward-deployed-engineer",
   "snippet": "**About Abacum**  Abacum is the **AI-native business planning platform for scaling enterprises.** We bring an organization's data, business logic, and business ..."
- },
- {
-  "id": 123570,
-  "company": "Nash",
-  "title": "AI Brand Design Lead",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 5,
-  "team": 40,
-  "sector": "B2B Software and Services",
-  "created": "2026-11-18T15:16:36.552Z",
-  "link": "https://www.ycombinator.com/companies/nash/jobs/jr9QB5A-ai-brand-design-lead",
-  "snippet": "**Location:** Remote, on US working hours · **Reports to:** Chief Growth Officer  ## Background  Nash is the platform that powers modern logistics for brands li..."
  },
  {
   "id": 123567,
@@ -7438,21 +7453,6 @@
   "created": "2026-11-16T15:16:23.732Z",
   "link": "https://www.ycombinator.com/companies/ultra/jobs/wOax1Dq-head-of-customer-success",
   "snippet": "# About Ultra  Ultra builds industrial AI robots that are working in the real world today. Our robots automate mission-critical warehouse labor end-to-end, star..."
- },
- {
-  "id": 122982,
-  "company": "Laurence",
-  "title": "Founder’s Associate",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 12,
-  "sector": "B2B Software and Services",
-  "created": "2026-11-16T09:34:55.706Z",
-  "link": "https://www.ycombinator.com/companies/laurence/jobs/sDnHOVX-founder-s-associate",
-  "snippet": "Laurence (YC W26) is the frontier operating system for marketers. We run brands’ advertising with quantitative models and AI, with profit at the center. Brands ..."
  },
  {
   "id": 122981,
@@ -8192,7 +8192,7 @@
  {
   "id": 122054,
   "company": "AIOS",
-  "title": "Senior Security Engineer",
+  "title": "Senior Security Engineer at AIOS - Remote, $150k-$250k/yr inc equity",
   "role": "eng",
   "eng_type": "fs",
   "remote": "only",
@@ -8201,8 +8201,23 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-11T15:16:36.638Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer-at-aios-remote-150k-250k-yr-inc-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving 200k..."
+ },
+ {
+  "id": 122053,
+  "company": "AIOS",
+  "title": "Web Designer at AIOS - Remote, $100k-$200k/yr (including equity)",
+  "role": "design",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "none",
+  "exp": 0,
+  "team": 100,
+  "sector": "Healthcare",
+  "created": "2026-11-11T15:16:35.036Z",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/FaOuc14-web-designer-at-aios-remote-100k-200k-yr-including-equity",
+  "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving \\>20..."
  },
  {
   "id": 122050,
@@ -8792,7 +8807,7 @@
  {
   "id": 121155,
   "company": "AIOS",
-  "title": "Software Engineer at AIOS - Hybrid, €60k-€120k /yr inc equity",
+  "title": "Software Engineer at AIOS - Hybrid, €60k-€120k /yr + equity",
   "role": "eng",
   "eng_type": "fs",
   "remote": "no",
@@ -8801,7 +8816,7 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-07T15:16:32.606Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-inc-equity",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving \\>20..."
  },
  {
@@ -9968,7 +9983,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 0,
-  "team": 4,
+  "team": 5,
   "sector": "Industrials",
   "created": "2026-10-31T03:33:22.946Z",
   "link": "https://www.ycombinator.com/companies/darwin-robotics/jobs/agnBdfi-chief-of-staff",
@@ -11370,21 +11385,6 @@
   "snippet": "### **🚀 Who we are &amp; What we’re building**  [**Peakflo**](https://peakflo.co/) is a rapidly growing Agentic AI company. We are revolutionizing the way globa..."
  },
  {
-  "id": 118094,
-  "company": "Method Financial",
-  "title": "Director, People",
-  "role": "recruiting",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 6,
-  "team": 50,
-  "sector": "Financial Technology and Services",
-  "created": "2026-10-21T23:57:21.677Z",
-  "link": "https://www.ycombinator.com/companies/method-financial/jobs/ScVJg0C-director-people",
-  "snippet": "## **Meet Method**  Method has built the most modern way to connect to consumer financial accounts. Combining real-time liability connectivity with instant paym..."
- },
- {
   "id": 118089,
   "company": "Array Labs",
   "title": "Executive Assistant",
@@ -12765,18 +12765,18 @@
   "snippet": "Emergent is reimagining how software gets built. Our vision is to democratize development, enabling anyone with an idea to become a creator and making software ..."
  },
  {
-  "id": 116024,
+  "id": 116022,
   "company": "Method Financial",
-  "title": "Enterprise Account Executive, Commerce",
-  "role": "sales",
+  "title": "Senior Technical Recruiter",
+  "role": "recruiting",
   "eng_type": "",
   "remote": "no",
   "visa": "yes",
-  "exp": 3,
+  "exp": 5,
   "team": 50,
   "sector": "Financial Technology and Services",
-  "created": "2026-10-12T14:02:35.287Z",
-  "link": "https://www.ycombinator.com/companies/method-financial/jobs/1oALVWR-enterprise-account-executive-commerce",
+  "created": "2026-10-12T13:27:16.936Z",
+  "link": "https://www.ycombinator.com/companies/method-financial/jobs/WhOOndj-senior-technical-recruiter",
   "snippet": "## **Meet Method**  Method has built the most modern way to connect to consumer financial accounts. Combining real-time liability connectivity with instant paym..."
  },
  {
@@ -13347,21 +13347,6 @@
   "sector": "B2B Software and Services",
   "created": "2026-10-07T22:35:35.437Z",
   "link": "https://www.ycombinator.com/companies/zip/jobs/HnfwJWS-enterprise-account-executive",
-  "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
- },
- {
-  "id": 115066,
-  "company": "Zip",
-  "title": "Senior Solution Engineer (Pre-Sales)",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 5,
-  "team": 500,
-  "sector": "B2B Software and Services",
-  "created": "2026-10-07T22:35:01.718Z",
-  "link": "https://www.ycombinator.com/companies/zip/jobs/Xm4czJM-senior-solution-engineer-pre-sales",
   "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
  },
  {
@@ -14327,7 +14312,7 @@
  {
   "id": 113073,
   "company": "Abacum",
-  "title": "Enterprise Account Executive - EMEA",
+  "title": "Senior Account Executive - EMEA",
   "role": "operations",
   "eng_type": "",
   "remote": "only",
@@ -14336,7 +14321,7 @@
   "team": 125,
   "sector": "B2B Software and Services",
   "created": "2026-09-30T14:16:24.112Z",
-  "link": "https://www.ycombinator.com/companies/abacum/jobs/z9KSItj-enterprise-account-executive-emea",
+  "link": "https://www.ycombinator.com/companies/abacum/jobs/z9KSItj-senior-account-executive-emea",
   "snippet": "**About Abacum**  Abacum is the **AI-native business planning platform for scaling enterprises.** We bring an organization's data, business logic, and business ..."
  },
  {
@@ -16663,6 +16648,21 @@
   "created": "2026-09-08T18:37:22.329Z",
   "link": "https://www.ycombinator.com/companies/proof-of-human/jobs/WOKXDgC-founding-gtm",
   "snippet": "### **About Proof of Human**  Proof of Human is building the global standard for human verification across the internet. As the line between human and machine b..."
+ },
+ {
+  "id": 108692,
+  "company": "Laurence",
+  "title": "Deployment Strategist",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 1,
+  "team": 12,
+  "sector": "B2B Software and Services",
+  "created": "2026-09-08T17:17:44.063Z",
+  "link": "https://www.ycombinator.com/companies/laurence/jobs/VcERdCh-deployment-strategist",
+  "snippet": "The biggest brands in the world still don’t know exactly where to put their marketing spend.  Laurence (YC W26) is the frontier operating system for marketers. ..."
  },
  {
   "id": 108691,
@@ -19433,7 +19433,7 @@
   "remote": "yes",
   "visa": "yes",
   "exp": 5,
-  "team": 250,
+  "team": 400,
   "sector": "Healthcare",
   "created": "2026-08-14T13:14:15.134Z",
   "link": "https://www.ycombinator.com/companies/nourish/jobs/mjeXMfJ-senior-full-stack-engineer",
