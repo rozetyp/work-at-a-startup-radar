@@ -1,20 +1,7 @@
-# New today (2026-12-13)
+# New today (2026-12-14)
 
-**+16 new**, **-16 gone** since last run.
+**+3 new**, **-10 gone** since last run.
 
-- **Radical** - Software Development Engineer (fs, remote:no, visa:yes, team:6) [link](https://www.ycombinator.com/companies/radical/jobs/nSOa9z2-software-development-engineer)
-- **Miracle** - Customer Engineer (data_sci, remote:no, visa:yes, team:7) [link](https://www.ycombinator.com/companies/miracle/jobs/d1eb9SO-customer-engineer)
-- **Whatnot** - Category Lead (operations, remote:yes, visa:yes, team:1500) [link](https://www.ycombinator.com/companies/whatnot/jobs/KH704fH-category-lead)
-- **Whatnot** - Category Associate (operations, remote:no, visa:yes, team:1500) [link](https://www.ycombinator.com/companies/whatnot/jobs/x2KswrV-category-associate)
-- **Zip** - Global Benefits Manager (operations, remote:only, visa:yes, team:500) [link](https://www.ycombinator.com/companies/zip/jobs/FhgYJhZ-global-benefits-manager)
-- **Zip** - Senior Solution Engineer (Pre-Sales) (fs, remote:only, visa:yes, team:500) [link](https://www.ycombinator.com/companies/zip/jobs/NhriMcm-senior-solution-engineer-pre-sales)
-- **Zip** - Senior Manager, GTM Strategy & Operations (operations, remote:no, visa:yes, team:500) [link](https://www.ycombinator.com/companies/zip/jobs/EeQ5slk-senior-manager-gtm-strategy-operations)
-- **AIOS** - Head of Lifecycle at AIOS - Remote, $175k-$275k/yr + bonus + equity (operations, remote:only, visa:yes, team:100) [link](https://www.ycombinator.com/companies/aios/jobs/1Bwe2Xz-head-of-lifecycle-at-aios-remote-175k-275k-yr-bonus-equity)
-- **Numeral** - Indirect Tax Manager, Incubation Team (operations, remote:only, visa:yes, team:130) [link](https://www.ycombinator.com/companies/numeral/jobs/B8B5qmq-indirect-tax-manager-incubation-team)
-- **Cosmic Robotics** - Sr.  Mechanical Engineering Technician (fs, remote:no, visa:yes, team:8) [link](https://www.ycombinator.com/companies/cosmic-robotics/jobs/C7IhKUH-sr-mechanical-engineering-technician)
-- **Nash** - HEAD OF REVENUE OPERATIONS (operations, remote:only, visa:yes, team:40) [link](https://www.ycombinator.com/companies/nash/jobs/IYlrxHb-head-of-revenue-operations)
-- **Invopop** - Product Designer (design, remote:no, visa:yes, team:7) [link](https://www.ycombinator.com/companies/invopop/jobs/ZhBvlNK-product-designer)
-- **Topline Pro** - Senior AI Engineer (fs, remote:no, visa:yes, team:28) [link](https://www.ycombinator.com/companies/topline-pro/jobs/NqrIa5P-senior-ai-engineer)
-- **AIOS** - Web Designer at AIOS - Remote, $100k-$200k/yr (including equity) (design, remote:only, visa:none, team:100) [link](https://www.ycombinator.com/companies/aios/jobs/FaOuc14-web-designer-at-aios-remote-100k-200k-yr-including-equity)
-- **Method Financial** - Senior Technical Recruiter (recruiting, remote:no, visa:yes, team:50) [link](https://www.ycombinator.com/companies/method-financial/jobs/WhOOndj-senior-technical-recruiter)
-- **Laurence** - Deployment Strategist (operations, remote:no, visa:yes, team:12) [link](https://www.ycombinator.com/companies/laurence/jobs/VcERdCh-deployment-strategist)
+- **Lance** - GTM (marketing, remote:no, visa:yes, team:10) [link](https://www.ycombinator.com/companies/lance/jobs/pRynh67-gtm)
+- **Axal** - Manufacturing Engineer  (hw, remote:no, visa:yes, team:3) [link](https://www.ycombinator.com/companies/axal/jobs/5ZkxiWf-manufacturing-engineer)
+- **Miracle** - Business Operations Manager (operations, remote:no, visa:yes, team:7) [link](https://www.ycombinator.com/companies/miracle/jobs/na02MTh-business-operations-manager)
