@@ -1,5 +1,245 @@
 [
  {
+  "id": 131882,
+  "company": "Topkey",
+  "title": "Accounting Manager",
+  "role": "finance",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 3,
+  "team": 17,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-18T23:02:56.471Z",
+  "link": "https://www.ycombinator.com/companies/topkey/jobs/M1q3mkE-accounting-manager",
+  "snippet": "## About Topkey  Topkey is building the AI-native ERP for property management and hospitality companies. Our mission is to automate the entire financial lifecyc..."
+ },
+ {
+  "id": 131849,
+  "company": "Trayd",
+  "title": "Product Specialist",
+  "role": "product",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 3,
+  "team": 34,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-18T22:27:43.394Z",
+  "link": "https://www.ycombinator.com/companies/trayd/jobs/VImXZNB-product-specialist",
+  "snippet": "**About Trayd**  Trayd is building the operating system for commercial construction - payroll, compliance, and back-office workflows that actually work in the r..."
+ },
+ {
+  "id": 131816,
+  "company": "Brickwise",
+  "title": "Sales Development Representative (SDR) - £40k-£50k Base (£70k+ Uncapped OTE)",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "none",
+  "exp": 1,
+  "team": 12,
+  "sector": "Real Estate and Construction",
+  "created": "2026-12-18T21:07:40.303Z",
+  "link": "https://www.ycombinator.com/companies/brickwise/jobs/JUCQdCT-sales-development-representative-sdr-40k-50k-base-70k-uncapped-ote",
+  "snippet": "Join Brickwise as our Sales Development Representative (SDR) and help us bring \"Alice\" to property managers across the UK and beyond. Target earnings (OTE) rang..."
+ },
+ {
+  "id": 131762,
+  "company": "Astranis",
+  "title": "PCBA Associate Manufacturing Engineer (Winter 2027)",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 1,
+  "team": 500,
+  "sector": "Industrials",
+  "created": "2026-12-18T15:22:22.521Z",
+  "link": "https://www.ycombinator.com/companies/astranis/jobs/HqydHNT-pcba-associate-manufacturing-engineer-winter-2027",
+  "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
+ },
+ {
+  "id": 131761,
+  "company": "Whatnot",
+  "title": "Trust and Safety Team Lead, Fraud",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "yes",
+  "visa": "yes",
+  "exp": 5,
+  "team": 1500,
+  "sector": "Consumer",
+  "created": "2026-12-18T15:22:20.603Z",
+  "link": "https://www.ycombinator.com/companies/whatnot/jobs/efzFmEa-trust-and-safety-team-lead-fraud",
+  "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
+ },
+ {
+  "id": 131760,
+  "company": "Whatnot",
+  "title": "Senior IOS Engineer, Video",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "yes",
+  "visa": "yes",
+  "exp": 5,
+  "team": 1500,
+  "sector": "Consumer",
+  "created": "2026-12-18T15:22:19.498Z",
+  "link": "https://www.ycombinator.com/companies/whatnot/jobs/qoZ4vet-senior-ios-engineer-video",
+  "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
+ },
+ {
+  "id": 131758,
+  "company": "Encord",
+  "title": "Head of Strategic Projects",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 150,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-18T15:21:09.047Z",
+  "link": "https://www.ycombinator.com/companies/encord/jobs/SbVnVye-head-of-strategic-projects",
+  "snippet": "## **About Encord**  Encord is the data platform for physical AI and enterprise AI. More than 300 AI teams use it to turn real-world data into production models..."
+ },
+ {
+  "id": 131757,
+  "company": "Clipboard",
+  "title": "Workforce Management - Real Time Analyst",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 0,
+  "team": 1000,
+  "sector": "Consumer",
+  "created": "2026-12-18T15:21:01.797Z",
+  "link": "https://www.ycombinator.com/companies/clipboard/jobs/BythcBB-workforce-management-real-time-analyst",
+  "snippet": "# About Clipboard  Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals..."
+ },
+ {
+  "id": 131754,
+  "company": "Nash",
+  "title": "Director of Sales",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 5,
+  "team": 40,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-18T15:20:58.622Z",
+  "link": "https://www.ycombinator.com/companies/nash/jobs/numMTiS-director-of-sales",
+  "snippet": "**Location:** Remote   **Employment Type:** Full time   **Location Type:** Remote   **Department:** Sales  ### **About This Role**  As Director of Sales, you wi..."
+ },
+ {
+  "id": 131753,
+  "company": "Kastle",
+  "title": "Founding Customer Success Manager",
+  "role": "support",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 17,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-18T15:20:58.002Z",
+  "link": "https://www.ycombinator.com/companies/kastle/jobs/dZfSj2G-founding-customer-success-manager",
+  "snippet": "## **About Kastle**  Kastle is building the AI employee for financial services. We work with some of America's largest banks, helping them scale their contact c..."
+ },
+ {
+  "id": 131752,
+  "company": "AssemblyAI",
+  "title": "Senior Research Engineer, Evaluations",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 65,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-18T15:20:56.147Z",
+  "link": "https://www.ycombinator.com/companies/assemblyai/jobs/9uc2lKq-senior-research-engineer-evaluations",
+  "snippet": "### **Why AssemblyAI**  AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power..."
+ },
+ {
+  "id": 131751,
+  "company": "Halluminate",
+  "title": "Member of Technical Staff - IT Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 8,
+  "team": 5,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-18T15:20:38.418Z",
+  "link": "https://www.ycombinator.com/companies/halluminate/jobs/GNwPmBj-member-of-technical-staff-it-engineer",
+  "snippet": "🚀 **Company Description:**  &nbsp;  Halluminate is a data research lab building benchmarks and RL environments to push the frontier of AI in knowledge work.  &n..."
+ },
+ {
+  "id": 131717,
+  "company": "Bravi",
+  "title": "Founding AI Engineer",
+  "role": "eng",
+  "eng_type": "ai",
+  "remote": "no",
+  "visa": "none",
+  "exp": 3,
+  "team": 8,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-18T12:51:18.011Z",
+  "link": "https://www.ycombinator.com/companies/bravi/jobs/WzIpJbQ-founding-ai-engineer",
+  "snippet": "You'll work at the intersection of **software engineering, AI, and product design** at [Bravi](https://bravi.app/), building the AI operating system for home se..."
+ },
+ {
+  "id": 131685,
+  "company": "Clinikally",
+  "title": "Brand & Organic Growth Specialist",
+  "role": "marketing",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 3,
+  "team": 125,
+  "sector": "Healthcare",
+  "created": "2026-12-18T10:56:07.374Z",
+  "link": "https://www.ycombinator.com/companies/clinikally/jobs/aSePUVT-brand-organic-growth-specialist",
+  "snippet": "We are looking for a creative and analytical **Digital Marketing Specialist** to drive organic growth and strengthen Clinikally's brand presence across digital ..."
+ },
+ {
+  "id": 131684,
+  "company": "Brickwise",
+  "title": "Customer Success Manager",
+  "role": "support",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "none",
+  "exp": 1,
+  "team": 12,
+  "sector": "Real Estate and Construction",
+  "created": "2026-12-18T10:52:56.314Z",
+  "link": "https://www.ycombinator.com/companies/brickwise/jobs/SKzkhRp-customer-success-manager",
+  "snippet": "**Location:** London · Office-based   **Type:** Full-time   **Base salary:** £42,000-£60,000 per year   **Equity:** To discuss  ### About Brickwise  We’re a Y C..."
+ },
+ {
+  "id": 131651,
+  "company": "Codingal",
+  "title": "Student Success Advisor, US Families (Night Shift)",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "none",
+  "exp": 1,
+  "team": 100,
+  "sector": "Education",
+  "created": "2026-12-18T06:44:07.854Z",
+  "link": "https://www.ycombinator.com/companies/codingal/jobs/BX9sS9Y-student-success-advisor-us-families-night-shift",
+  "snippet": "**About Codingal :**  Codingal teaches coding and AI to school students (K-12) through live online 1:1 and small-group classes. Our coding curriculum is accredi..."
+ },
+ {
   "id": 131618,
   "company": "Rhem Labs",
   "title": "Member of Technical Staff, Humanoid Autonomy",
@@ -12,7 +252,7 @@
   "sector": "Healthcare",
   "created": "2026-12-18T05:58:21.372Z",
   "link": "https://www.ycombinator.com/companies/rhem-labs/jobs/IZhiSE0-member-of-technical-staff-humanoid-autonomy",
-  "snippet": "## **About Rhem Labs**  We're building humanoid robots to take care of people.  Rhem was founded by a father and son after nearly two decades of  caring for mem..."
+  "snippet": "Rhem Labs is building robots that care for humans. Rhem was founded by Jacob and Huey after nearly two decades of caring for members of our own family. We'd lik..."
  },
  {
   "id": 131586,
@@ -335,7 +575,7 @@
   "title": "Software Engineer, Infrastructure",
   "role": "eng",
   "eng_type": "fs",
-  "remote": "yes",
+  "remote": "no",
   "visa": "yes",
   "exp": 6,
   "team": 130,
@@ -388,21 +628,6 @@
   "created": "2026-12-17T15:16:15.343Z",
   "link": "https://www.ycombinator.com/companies/novig/jobs/dxlxSLa-recruiter",
   "snippet": "### **Recruiter**  _$70k - $90k • meaningful equity_  ### **About Novig**  Novig is building America's #1 sports prediction market. Our mission is to financiali..."
- },
- {
-  "id": 131455,
-  "company": "Halluminate",
-  "title": "Member of Technical Staff - Security Engineer",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 8,
-  "team": 5,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-17T15:16:09.445Z",
-  "link": "https://www.ycombinator.com/companies/halluminate/jobs/s8YTBSY-member-of-technical-staff-security-engineer",
-  "snippet": "🚀 **Company Description:**  &nbsp;  Halluminate is a data research lab building benchmarks and RL environments to push the frontier of AI in knowledge work.  &n..."
  },
  {
   "id": 131454,
@@ -478,21 +703,6 @@
   "created": "2026-12-16T22:37:51.863Z",
   "link": "https://www.ycombinator.com/companies/gradon/jobs/CBASFiB-founding-forward-deployed-engineer",
   "snippet": "Gradon is the all-in-one AI platform for engineering, architecture and construction firms.  Every engineer at a firm becomes 10 to 20x faster, so the firm can t..."
- },
- {
-  "id": 131293,
-  "company": "Phonely",
-  "title": "Director of Marketing, Demand Generation",
-  "role": "marketing",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 3,
-  "team": 10,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-16T22:18:40.360Z",
-  "link": "https://www.ycombinator.com/companies/phonely/jobs/D4kA8Dr-director-of-marketing-demand-generation",
-  "snippet": "### **About the Role**  We're hiring our first marketing leader to build Phonely's inbound engine from scratch. You will own demand generation end to end: decid..."
  },
  {
   "id": 131292,
@@ -765,21 +975,6 @@
   "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
  },
  {
-  "id": 131131,
-  "company": "Astranis",
-  "title": "Supplier Quality Engineer,  PCB/PCBA",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 500,
-  "sector": "Industrials",
-  "created": "2026-12-16T15:18:21.416Z",
-  "link": "https://www.ycombinator.com/companies/astranis/jobs/BvDN1Bj-supplier-quality-engineer-pcb-pcba",
-  "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
- },
- {
   "id": 131129,
   "company": "Astranis",
   "title": "Legal Systems Manager ",
@@ -870,21 +1065,6 @@
   "snippet": "### **Why AssemblyAI**  AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power..."
  },
  {
-  "id": 131123,
-  "company": "Postscript",
-  "title": "Senior Fullstack Engineer, Growth / AI ",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 6,
-  "team": 180,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-16T15:16:22.715Z",
-  "link": "https://www.ycombinator.com/companies/postscript/jobs/nDKXvkt-senior-fullstack-engineer-growth-ai",
-  "snippet": "Postscript is the AI-powered, all-in-one retention platform trusted by 20,000+ Shopify brands, including Brooklinen, Ruggable, True Classic, and Dr. Squatch.  O..."
- },
- {
   "id": 131101,
   "company": "Material Depot",
   "title": "SDE3 Backend",
@@ -913,21 +1093,6 @@
   "created": "2026-12-16T12:36:32.881Z",
   "link": "https://www.ycombinator.com/companies/material-depot/jobs/32MFon5-content-creation-intern",
   "snippet": "**About the Role**  We're looking for a creative and enthusiastic Social Media Intern to help grow our social media presence through content creation and influe..."
- },
- {
-  "id": 131099,
-  "company": "GetCrux",
-  "title": "Senior Founding Engineer (Backend / Competitor Analysis) - 5+ years",
-  "role": "eng",
-  "eng_type": "be",
-  "remote": "no",
-  "visa": "none",
-  "exp": 6,
-  "team": 9,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-16T11:58:40.253Z",
-  "link": "https://www.ycombinator.com/companies/getcrux/jobs/7YCyBcA-senior-founding-engineer-backend-competitor-analysis-5-years",
-  "snippet": "We’re building the **AI Creative Strategist for ads**.  Not dashboards. Not copilots.\\ A system that **actually generates winning creatives** 🎯  We’ve crossed *..."
  },
  {
   "id": 131092,
@@ -1230,21 +1395,6 @@
   "snippet": "**About the Company**  [AtoB](https://atob.com/) is building Stripe for Transportation - modernizing the payments infrastructure for trucking and logistics. Sup..."
  },
  {
-  "id": 130872,
-  "company": "Whatnot",
-  "title": "Senior 3D Illustrator",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 5,
-  "team": 1500,
-  "sector": "Consumer",
-  "created": "2026-12-15T15:18:28.928Z",
-  "link": "https://www.ycombinator.com/companies/whatnot/jobs/MtSB6cB-senior-3d-illustrator",
-  "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
- },
- {
   "id": 130871,
   "company": "Curri",
   "title": "Outside Sales Representative (Atlanta, GA) ",
@@ -1318,21 +1468,6 @@
   "created": "2026-12-15T15:16:30.618Z",
   "link": "https://www.ycombinator.com/companies/mach9/jobs/jlMN9fh-senior-full-cycle-recruiter-product-engineering",
   "snippet": "# **Senior Full Cycle Recruiter, Product & Engineering**  **San Francisco, CA (onsite, SoMa) · Full-time · $155,000 - $190,000 base**  ## **The role**  Mach9 is..."
- },
- {
-  "id": 130866,
-  "company": "Encord",
-  "title": "Country Launch Lead",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 5,
-  "team": 150,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-15T15:16:30.051Z",
-  "link": "https://www.ycombinator.com/companies/encord/jobs/Rrwoak1-country-launch-lead",
-  "snippet": "## **About us**  We're solving AI's hardest problem: alignment.  &nbsp;  Encord is the data layer for Physical AI and enterprise, serving as core infrastructure..."
  },
  {
   "id": 130865,
@@ -1438,21 +1573,6 @@
   "created": "2026-12-15T14:40:39.792Z",
   "link": "https://www.ycombinator.com/companies/gojiberry-ai/jobs/8CXQg6W-inbound-sales-development-representative-sdr-english-speaking",
   "snippet": "### About GojiberryAI  GojiberryAI helps businesses identify and engage with their next customers through AI-powered prospecting and sales intelligence.  ### Th..."
- },
- {
-  "id": 130793,
-  "company": "Codingal",
-  "title": "Business Development Assocaite (Renewals)",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 100,
-  "sector": "Education",
-  "created": "2026-12-15T11:04:10.083Z",
-  "link": "https://www.ycombinator.com/companies/codingal/jobs/wJflfyq-business-development-assocaite-renewals",
-  "snippet": "**About the company:**  **_Codingal ([www.codingal.com](http://www.codingal.com)) is the global leader in online AI &amp; coding education for kids and teens. W..."
  },
  {
   "id": 130727,
@@ -1965,21 +2085,6 @@
   "snippet": "# **The role**  Our revenue engine has three moving parts: Finance, Sales, and Growth & Marketing. Each moves quickly, each sees part of the picture, and today ..."
  },
  {
-  "id": 130034,
-  "company": "Invopop",
-  "title": "Product Designer",
-  "role": "design",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 7,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-12T15:18:06.968Z",
-  "link": "https://www.ycombinator.com/companies/invopop/jobs/ZhBvlNK-product-designer",
-  "snippet": "## TL;DR  - **Company:** Invopop, the eInvoicing and eReporting platform used by Fever, DeepL, SumUp and Payhawk.  - **Growth:** 10× ARR growth in 2025, on trac..."
- },
- {
   "id": 129973,
   "company": "Flagright",
   "title": "Senior Account Executive - Santa Clara, US",
@@ -2220,6 +2325,21 @@
   "snippet": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help..."
  },
  {
+  "id": 129838,
+  "company": "Invopop",
+  "title": "Product Designer",
+  "role": "design",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "none",
+  "exp": 6,
+  "team": 7,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-11T17:47:08.530Z",
+  "link": "https://www.ycombinator.com/companies/invopop/jobs/0RcN3o3-product-designer",
+  "snippet": "## TL;DR  * 🧠 **eInvoicing  and eReporting engine platform for global companies** used by Fever, DeepL, SumUp and Payhawk * 🚀 10×'ed ARR in 2025, on track for 3..."
+ },
+ {
   "id": 129837,
   "company": "Stepful",
   "title": "Senior Engagement Manager, Solution Architecture",
@@ -2278,21 +2398,6 @@
   "created": "2026-12-11T15:17:40.248Z",
   "link": "https://www.ycombinator.com/companies/nox-metals/jobs/BxgAu98-material-handler-weekday-second-shift",
   "snippet": "**Material Handler - Weekday Second Shift   Nox Metals   Livonia, MI**  &nbsp;  **About Nox Metals.** American factories deserve a supply chain that moves as fa..."
- },
- {
-  "id": 129777,
-  "company": "Clipboard",
-  "title": "SDR Manager",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 5,
-  "team": 1000,
-  "sector": "Consumer",
-  "created": "2026-12-11T15:17:30.345Z",
-  "link": "https://www.ycombinator.com/companies/clipboard/jobs/UmYA83J-sdr-manager",
-  "snippet": "# About Clipboard  Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals..."
  },
  {
   "id": 129774,
@@ -2458,21 +2563,6 @@
   "created": "2026-12-10T17:43:18.587Z",
   "link": "https://www.ycombinator.com/companies/silmaril/jobs/tljM7sE-founding-engineer",
   "snippet": "## **Silmaril**: Security for agents that self-improves.  ## The Opportunity  Silmaril brings research and production engineering into the same loop.  You will ..."
- },
- {
-  "id": 129506,
-  "company": "Numeral",
-  "title": "GTM Systems Engineer",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 3,
-  "team": 130,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-10T17:25:12.864Z",
-  "link": "https://www.ycombinator.com/companies/numeral/jobs/wCLpqFE-gtm-systems-engineer",
-  "snippet": "## **About Numeral:**  At Numeral, we're building the future of tax by bringing together AI agents, human expertise, and global compliance.  We’re the largest a..."
  },
  {
   "id": 129479,
@@ -2955,21 +3045,6 @@
   "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
  },
  {
-  "id": 129061,
-  "company": "Whatnot",
-  "title": "Engineering Manager, Applied AI",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 5,
-  "team": 1500,
-  "sector": "Consumer",
-  "created": "2026-12-09T15:18:48.763Z",
-  "link": "https://www.ycombinator.com/companies/whatnot/jobs/kse2YVv-engineering-manager-applied-ai",
-  "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
- },
- {
   "id": 129059,
   "company": "PointOne",
   "title": "Growth Marketing Manager, Paid ",
@@ -3163,6 +3238,21 @@
   "created": "2026-12-09T00:44:28.835Z",
   "link": "https://www.ycombinator.com/companies/yn/jobs/ySvgoUC-creative-writer",
   "snippet": "# About Y/n  Y/n is creating a new form of entertainment: interactive stories.  On Y/n, you play as the main character in your favorite stories: solving crimes ..."
+ },
+ {
+  "id": 128846,
+  "company": "Loops",
+  "title": "Head of Growth",
+  "role": "marketing",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 3,
+  "team": 10,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-08T21:23:38.727Z",
+  "link": "https://www.ycombinator.com/companies/loops/jobs/t9eOkZd-head-of-growth",
+  "snippet": "Loops is the email platform for software companies. Teams like Framer, Linear, Perplexity, and Granola use it to send product, marketing, and transactional emai..."
  },
  {
   "id": 128783,
@@ -3478,21 +3568,6 @@
   "created": "2026-12-07T17:40:34.012Z",
   "link": "https://www.ycombinator.com/companies/prolific/jobs/1Pd5bIN-strategic-account-executive",
   "snippet": "Prolific is not just another player in the AI space-we are the architects of the human data infrastructure that's reshaping the landscape of AI development. In ..."
- },
- {
-  "id": 128483,
-  "company": "Bravi",
-  "title": "Bravi (YC F25) - Founding Forward Deployed Engineer - Paris",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "none",
-  "exp": 0,
-  "team": 8,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-07T17:27:51.870Z",
-  "link": "https://www.ycombinator.com/companies/bravi/jobs/6vLjrks-bravi-yc-f25-founding-forward-deployed-engineer-paris",
-  "snippet": "## Role details  - **Location:** Paris 🇫🇷 (possibility to spend time in NY 🇺🇸), ~3 days a week in person - **Start date:** February / March 2027 - **Base salary..."
  },
  {
   "id": 128463,
@@ -4138,21 +4213,6 @@
   "created": "2026-12-04T15:17:08.156Z",
   "link": "https://www.ycombinator.com/companies/kobalt-labs/jobs/h3qcKDQ-head-of-sales",
   "snippet": "**About Kobalt Labs**  Kobalt is the AI-native risk and compliance operating system for financial institutions (FIs) and enterprise. Compliance is critical for ..."
- },
- {
-  "id": 127891,
-  "company": "Fondo",
-  "title": "Tax Manager (Remote)",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 5,
-  "team": 80,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-04T15:17:05.819Z",
-  "link": "https://www.ycombinator.com/companies/fondo/jobs/hjCL5Gg-tax-manager-remote",
-  "snippet": "**About Us**      Fondo is an all-in-one accounting platform built for startups, automating bookkeeping, taxes, and tax credits for 2,000+ high-growth companies..."
  },
  {
   "id": 127890,
@@ -5115,21 +5175,6 @@
   "snippet": "**About FirstWork**  FirstWork is an applied AI company building the next generation of workforce operations technology.  We work with companies across staffing..."
  },
  {
-  "id": 127023,
-  "company": "AssemblyAI",
-  "title": "Forward Deployed Engineer, Onboarding",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 65,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-02T15:16:26.764Z",
-  "link": "https://www.ycombinator.com/companies/assemblyai/jobs/dhmCY6t-forward-deployed-engineer-onboarding",
-  "snippet": "### **Why AssemblyAI**  AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power..."
- },
- {
   "id": 127006,
   "company": "Fondo",
   "title": "Sales Development Representative (SF)",
@@ -5288,7 +5333,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 3,
-  "team": 2,
+  "team": 3,
   "sector": "Industrials",
   "created": "2026-12-02T01:25:07.859Z",
   "link": "https://www.ycombinator.com/companies/mantle-machines/jobs/10Kd37P-founding-product-engineer",
@@ -6825,6 +6870,21 @@
   "snippet": "## **About Charge Robotics**  We are a Series A startup building robots that build solar farms.  Demand for new solar projects is booming (one-fifth of all the ..."
  },
  {
+  "id": 124888,
+  "company": "Postscript",
+  "title": "Sales Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "yes",
+  "visa": "yes",
+  "exp": 0,
+  "team": 180,
+  "sector": "B2B Software and Services",
+  "created": "2026-11-24T15:17:36.959Z",
+  "link": "https://www.ycombinator.com/companies/postscript/jobs/ivgSczZ-sales-engineer",
+  "snippet": "Postscript is the AI-powered, all-in-one retention platform trusted by 20,000+ Shopify brands, including Brooklinen, Ruggable, True Classic, and Dr. Squatch.  O..."
+ },
+ {
   "id": 124887,
   "company": "Pirouette Pharma",
   "title": "Pirouette Academy - Manufacturing Associate",
@@ -7572,21 +7632,6 @@
   "sector": "Financial Technology and Services",
   "created": "2026-11-20T00:18:41.219Z",
   "link": "https://www.ycombinator.com/companies/forage-2/jobs/TaEYJ5K-account-executive-consumer",
-  "snippet": "## **About Us:**      Forage’s mission is to expand financial access for low-income families.      According to recent studies, the cost of groceries is the num..."
- },
- {
-  "id": 123903,
-  "company": "Forage",
-  "title": "Brand Designer (Contract)",
-  "role": "design",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 0,
-  "team": 66,
-  "sector": "Financial Technology and Services",
-  "created": "2026-11-20T00:18:40.371Z",
-  "link": "https://www.ycombinator.com/companies/forage-2/jobs/HpDFvg7-brand-designer-contract",
   "snippet": "## **About Us:**      Forage’s mission is to expand financial access for low-income families.      According to recent studies, the cost of groceries is the num..."
  },
  {
@@ -8925,21 +8970,6 @@
   "snippet": "Yarn is the video product for agentic GTM teams. Growth teams at teams like Clay and Faire have gone from a couple of videos a month to generating 100’s of vide..."
  },
  {
-  "id": 122610,
-  "company": "GhostEye",
-  "title": "Founding Account Executive",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 6,
-  "sector": "B2B Software and Services",
-  "created": "2026-11-13T18:41:38.319Z",
-  "link": "https://www.ycombinator.com/companies/ghosteye/jobs/qU59B0p-founding-account-executive",
-  "snippet": "An annual phishing report cannot tell a CISO whether an impersonated caller could get an MFA reset approved, or what access might follow. GhostEye runs authoriz..."
- },
- {
   "id": 122609,
   "company": "AgentPhone",
   "title": "Founding GTM Engineer",
@@ -9930,21 +9960,6 @@
   "snippet": "### **Why AssemblyAI**  AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power..."
  },
  {
-  "id": 121143,
-  "company": "PostHog",
-  "title": "Animator & Motion Graphics Designer",
-  "role": "design",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 0,
-  "team": 150,
-  "sector": "B2B Software and Services",
-  "created": "2026-11-07T15:16:23.934Z",
-  "link": "https://www.ycombinator.com/companies/posthog/jobs/5wOTs4p-animator-motion-graphics-designer",
-  "snippet": "## About PostHog  PostHog is your product’s context layer. It ingests and stores your analytics, errors, replays, and business data so you and your agents can q..."
- },
- {
   "id": 121142,
   "company": "AIOS",
   "title": "Product Manager - Engagement  - Remote, $150k-300k/yr inc equity",
@@ -10018,21 +10033,6 @@
   "created": "2026-11-07T15:16:17.219Z",
   "link": "https://www.ycombinator.com/companies/artos/jobs/8g1DlKA-sr-devops-engineer",
   "snippet": "### **About Artos:**  At Artos, we build tools that help biopharma companies create and manage their R&D documentation in a fraction of the time. If you’re look..."
- },
- {
-  "id": 121129,
-  "company": "PostHog",
-  "title": "Technical Customer Success Manager - EMEA",
-  "role": "support",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 5,
-  "team": 150,
-  "sector": "B2B Software and Services",
-  "created": "2026-11-07T15:16:15.085Z",
-  "link": "https://www.ycombinator.com/companies/posthog/jobs/NA7yB74-technical-customer-success-manager-emea",
-  "snippet": "## About PostHog  PostHog is your product’s context layer. It ingests and stores your analytics, errors, replays, and business data so you and your agents can q..."
  },
  {
   "id": 121125,
@@ -11010,21 +11010,6 @@
   "snippet": "[Beam](https://beam.cloud) is building the fastest cloud runtime for AI. Our serverless runtime launches GPU-backed containers in under a second, powering apps ..."
  },
  {
-  "id": 119675,
-  "company": "Asendia AI",
-  "title": "Product Engineer",
-  "role": "eng",
-  "eng_type": "ml",
-  "remote": "no",
-  "visa": "possible",
-  "exp": 3,
-  "team": 10,
-  "sector": "B2B Software and Services",
-  "created": "2026-10-31T03:39:57.371Z",
-  "link": "https://www.ycombinator.com/companies/asendia-ai/jobs/euK3IzX-product-engineer",
-  "snippet": "**About Us**  Asendia AI is rebuilding how the world hires. The global staffing industry is $600B+ and still runs on manual phone calls and gut feelings. We bui..."
- },
- {
   "id": 119640,
   "company": "Sixtyfour",
   "title": "Member of Technical Staff",
@@ -11790,9 +11775,9 @@
   "snippet": "**About the role**  You will build the software systems that enable robots to learn dexterous manipulation skills from human data. You will work with dexterous ..."
  },
  {
-  "id": 118967,
+  "id": 118966,
   "company": "Oneleet",
-  "title": "Vendor Supply Chain Analyst",
+  "title": "Penetration Testing Coordinator",
   "role": "operations",
   "eng_type": "",
   "remote": "only",
@@ -11800,8 +11785,8 @@
   "exp": 3,
   "team": 75,
   "sector": "B2B Software and Services",
-  "created": "2026-10-26T23:11:05.853Z",
-  "link": "https://www.ycombinator.com/companies/oneleet/jobs/VWiinwr-vendor-supply-chain-analyst",
+  "created": "2026-10-26T23:08:07.248Z",
+  "link": "https://www.ycombinator.com/companies/oneleet/jobs/wJhckTh-penetration-testing-coordinator",
   "snippet": "# **About Oneleet**  Oneleet is one of the fastest-growing security and compliance platforms in history. We are on a mission to change the compliance and securi..."
  },
  {
@@ -11895,21 +11880,6 @@
   "snippet": "We build the most realistic voice models in the world. Our English model, Freya TTS Adam V1, ranks #1 among AI models on Design Arena's Audio Realism Bench, beh..."
  },
  {
-  "id": 118821,
-  "company": "GhostEye",
-  "title": "Software Engineer - Backend / Platform",
-  "role": "eng",
-  "eng_type": "be",
-  "remote": "no",
-  "visa": "possible",
-  "exp": 3,
-  "team": 6,
-  "sector": "B2B Software and Services",
-  "created": "2026-10-26T13:01:43.467Z",
-  "link": "https://www.ycombinator.com/companies/ghosteye/jobs/uvJj5bl-software-engineer-backend-platform",
-  "snippet": "### Why GhostEye  GhostEye is building an automated social engineer that tests how attackers could deceive employees and gain access to company systems. Our cus..."
- },
- {
   "id": 118718,
   "company": "Inflection Space Systems",
   "title": "Electrical Engineer",
@@ -11953,21 +11923,6 @@
   "created": "2026-10-25T19:59:16.267Z",
   "link": "https://www.ycombinator.com/companies/strac/jobs/hh3yBCu-forward-deployed-engineer",
   "snippet": "**About Strac**  Strac is data security for the AI era. We stop sensitive data (PII, PHI, secrets, confidential files) from leaking through the tools employees ..."
- },
- {
-  "id": 118649,
-  "company": "Mederva",
-  "title": "Head of Marketing & Growth",
-  "role": "marketing",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 3,
-  "team": 13,
-  "sector": "Healthcare",
-  "created": "2026-10-25T03:34:28.024Z",
-  "link": "https://www.ycombinator.com/companies/mederva/jobs/Gz3PDld-head-of-marketing-growth",
-  "snippet": "Mederva is an AI longevity lab on a mission to add healthy years to everyone's life. We help people halt, and even reverse, the progression of chronic disease a..."
  },
  {
   "id": 118616,
@@ -13365,21 +13320,6 @@
   "snippet": "**Location:** Remote (US or Canada)\\ **Experience:** 2-4 years preferred\\ **Type:** Full-time  ## About Zudo  At Zudo, we're building AI workers for the extende..."
  },
  {
-  "id": 116349,
-  "company": "Molagri",
-  "title": "Scientist / Senior Scientist, Molecular Display and Binder Discovery",
-  "role": "science",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "none",
-  "exp": 3,
-  "team": 4,
-  "sector": "Industrials",
-  "created": "2026-10-14T02:03:27.375Z",
-  "link": "https://www.ycombinator.com/companies/molagri/jobs/qHL3N9N-scientist-senior-scientist-molecular-display-and-binder-discovery",
-  "snippet": "_We are seeking a hands-on scientist to build phage and yeast-display workflows for discovering binders that target insect receptors._  You will develop molecul..."
- },
- {
   "id": 116346,
   "company": "Nango",
   "title": "Growth & Marketing Lead (Founding)",
@@ -14505,6 +14445,21 @@
   "snippet": "# **About Eventual**  From humanoid robots to autonomous vehicles, every Physical AI model is trained on petabytes of video, lidar, radar, and sensor data. Toda..."
  },
  {
+  "id": 114689,
+  "company": "Molagri",
+  "title": "Scientist / Senior Scientist, Insect Biology and Bioassays",
+  "role": "science",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "none",
+  "exp": 3,
+  "team": 4,
+  "sector": "Industrials",
+  "created": "2026-10-06T21:15:27.243Z",
+  "link": "https://www.ycombinator.com/companies/molagri/jobs/zvbnS35-scientist-senior-scientist-insect-biology-and-bioassays",
+  "snippet": "_We are seeking an insect biologist to develop cell-based and whole-insect assays for VLP delivery, payload expression, and bioinsecticidal activity in pest ins..."
+ },
+ {
   "id": 114505,
   "company": "Whatnot",
   "title": "Lead Brand Designer",
@@ -15180,21 +15135,6 @@
   "snippet": "**AI Transformation for Enterprise Finance**\r \r Rex builds AI agents for enterprise finance, starting with order to cash. Our customers delegate a process to us..."
  },
  {
-  "id": 113078,
-  "company": "Blacksmith",
-  "title": "Executive Assistant (to the CEO)",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 0,
-  "team": 3,
-  "sector": "B2B Software and Services",
-  "created": "2026-09-30T14:16:35.615Z",
-  "link": "https://www.ycombinator.com/companies/blacksmith/jobs/ks7LrAV-executive-assistant-to-the-ceo",
-  "snippet": "## **About Blacksmith**  - We started by building infrastructure to run CI workloads really fast. Our first product helps companies run GitHub Actions substanti..."
- },
- {
   "id": 113075,
   "company": "AiPrise",
   "title": "Senior Manager, Revenue Partnerships",
@@ -15840,21 +15780,6 @@
   "snippet": "### **About Topkey**  Topkey is building the AI-native ERP for property management and hospitality companies. Our mission is to automate the entire financial li..."
  },
  {
-  "id": 111719,
-  "company": "SiPhox Health",
-  "title": "System Integration & Test Engineer",
-  "role": "eng",
-  "eng_type": "hw",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 63,
-  "sector": "Healthcare",
-  "created": "2026-09-23T22:10:15.418Z",
-  "link": "https://www.ycombinator.com/companies/siphox-health/jobs/cKtyUtt-system-integration-test-engineer",
-  "snippet": "# **About us**  SiPhox Health is building a first-of-its-kind consumer diagnostics platform that brings complex biochemical analyses into the home through integ..."
- },
- {
   "id": 111655,
   "company": "GroundControl",
   "title": "Account Executive",
@@ -16048,6 +15973,21 @@
   "created": "2026-09-22T15:10:04.866Z",
   "link": "https://www.ycombinator.com/companies/popl/jobs/Rxav0Tr-senior-digital-marketing-manager",
   "snippet": "# **Who We Are**  Popl is defining a new category we call In-Person Go-To-Market.  We help revenue teams turn real-world interactions - trade shows, conferences..."
+ },
+ {
+  "id": 111398,
+  "company": "Fernstone",
+  "title": "Founding Sales Development Representative",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 7,
+  "sector": "Financial Technology and Services",
+  "created": "2026-09-22T14:54:10.282Z",
+  "link": "https://www.ycombinator.com/companies/fernstone/jobs/HNZMqpH-founding-sales-development-representative",
+  "snippet": "**About Fernstone:**  Fernstone is building a new kind of insurance company: we combine AI with expert advisors to place insurance faster and at better terms. I..."
  },
  {
   "id": 111393,
@@ -16325,7 +16265,7 @@
   "title": "Customer Success Manager",
   "role": "support",
   "eng_type": "",
-  "remote": "yes",
+  "remote": "no",
   "visa": "yes",
   "exp": 6,
   "team": 35,
@@ -16395,21 +16335,6 @@
   "snippet": "## About us  Multiplier makes an AI platform for professional stockpickers. We tell friends and investors about the grand vision-making AI that complements huma..."
  },
  {
-  "id": 110663,
-  "company": "Asendia AI",
-  "title": "Staffing Intern - Recruiting & Talent",
-  "role": "recruiting",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": null,
-  "team": 10,
-  "sector": "B2B Software and Services",
-  "created": "2026-09-18T01:45:13.801Z",
-  "link": "https://www.ycombinator.com/companies/asendia-ai/jobs/mRTyX0b-staffing-intern-recruiting-talent",
-  "snippet": "Asendia AI is an AI-powered recruiting platform that helps staffing firms find, engage, and place candidates more efficiently. We’re one of the fastest-growing ..."
- },
- {
   "id": 110600,
   "company": "Camber",
   "title": "Enterprise Sales Development Representative",
@@ -16423,21 +16348,6 @@
   "created": "2026-09-17T18:21:38.557Z",
   "link": "https://www.ycombinator.com/companies/camber-2/jobs/LV8ROly-enterprise-sales-development-representative",
   "snippet": "# About Us:  Camber builds software to improve the quality and accessibility of healthcare. We streamline and replace manual work so clinicians can focus on wha..."
- },
- {
-  "id": 110574,
-  "company": "RevenueCat",
-  "title": "Senior Product Manager, Ad Monetization",
-  "role": "product",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 5,
-  "team": 160,
-  "sector": "B2B Software and Services",
-  "created": "2026-09-17T14:20:46.626Z",
-  "link": "https://www.ycombinator.com/companies/revenuecat/jobs/PlzYJg8-senior-product-manager-ad-monetization",
-  "snippet": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown in..."
  },
  {
   "id": 110541,
@@ -16770,18 +16680,18 @@
   "snippet": "Nash is the autonomic logistics platform. Self-optimizing, self-healing AI Agents unify decisioning and execution across fleets, carriers, and fulfillment netwo..."
  },
  {
-  "id": 109951,
+  "id": 109950,
   "company": "QuestDB",
-  "title": "Pre-Sales Engineer, North America",
+  "title": "Sales Pioneer, North America",
   "role": "sales",
-  "eng_type": "fs",
+  "eng_type": "",
   "remote": "yes",
   "visa": "yes",
-  "exp": 3,
+  "exp": 6,
   "team": null,
   "sector": "B2B Software and Services",
-  "created": "2026-09-15T07:47:46.201Z",
-  "link": "https://www.ycombinator.com/companies/questdb/jobs/IPyIzny-pre-sales-engineer-north-america",
+  "created": "2026-09-15T07:47:45.540Z",
+  "link": "https://www.ycombinator.com/companies/questdb/jobs/Te2LfsV-sales-pioneer-north-america",
   "snippet": "## About QuestDB  QuestDB is the low-latency time-series database on open formats. It ingests millions of events per second, computes on live data in millisecon..."
  },
  {
@@ -19123,21 +19033,6 @@
   "created": "2026-08-26T22:39:10.258Z",
   "link": "https://www.ycombinator.com/companies/idler/jobs/D473KZp-research-engineer",
   "snippet": "**About idler**  idler is a frontier data research lab. We build the evals and environments that the world's leading frontier labs use to measure and train thei..."
- },
- {
-  "id": 106665,
-  "company": "Asendia AI",
-  "title": "Marketing Intern - Creative Role",
-  "role": "marketing",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": null,
-  "team": 10,
-  "sector": "B2B Software and Services",
-  "created": "2026-08-26T20:52:19.866Z",
-  "link": "https://www.ycombinator.com/companies/asendia-ai/jobs/NGm0Ico-marketing-intern-creative-role",
-  "snippet": "Asendia AI is an AI-powered recruiting platform that helps staffing firms find, engage, and place candidates more efficiently. We’re one of the best-performing ..."
  },
  {
   "id": 106662,
@@ -23325,21 +23220,6 @@
   "snippet": "Send us cool projects you’ve built!  Passion with game development is a plus :)"
  },
  {
-  "id": 98297,
-  "company": "Scout",
-  "title": "Founding Customer Operations Lead",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 3,
-  "team": 3,
-  "sector": "B2B Software and Services",
-  "created": "2026-07-06T04:15:11.077Z",
-  "link": "https://www.ycombinator.com/companies/cpgscout/jobs/xJbcqnF-founding-customer-operations-lead",
-  "snippet": "## The Role  We’re hiring a Customer Operations Lead to own the operating layer between customers, product, and engineering.  This is not a passive customer suc..."
- },
- {
   "id": 98294,
   "company": "Locke",
   "title": "Member of Technical Staff",
@@ -23805,9 +23685,9 @@
   "snippet": "### **About CTGT &amp; The Mission**  Despite massive investment in commercial AI, organizations often find that demonstrated value is elusive, primarily due to..."
  },
  {
-  "id": 97511,
+  "id": 97510,
   "company": "Oneleet",
-  "title": "Application Security Engineer",
+  "title": "Fullstack Engineer, AI Implementation",
   "role": "eng",
   "eng_type": "fs",
   "remote": "only",
@@ -23815,8 +23695,8 @@
   "exp": 3,
   "team": 75,
   "sector": "B2B Software and Services",
-  "created": "2026-06-26T18:55:02.561Z",
-  "link": "https://www.ycombinator.com/companies/oneleet/jobs/qKwsUvP-application-security-engineer",
+  "created": "2026-06-26T18:55:01.599Z",
+  "link": "https://www.ycombinator.com/companies/oneleet/jobs/LIybTCA-fullstack-engineer-ai-implementation",
   "snippet": "# **About Oneleet**  Oneleet is one of the fastest-growing security and compliance platforms in history. We are on a mission to change the compliance and securi..."
  },
  {
@@ -24043,6 +23923,21 @@
   "created": "2026-06-23T05:19:39.908Z",
   "link": "https://www.ycombinator.com/companies/careforce/jobs/ZJ28Tzb-technical-program-delivery-lead",
   "snippet": "## About Careforce  At Careforce, our mission is to expand the world's capacity to care by 3x and break the 40-year interoperability barrier by eliminating the ..."
+ },
+ {
+  "id": 97298,
+  "company": "Asendia AI",
+  "title": "Product Engineer",
+  "role": "eng",
+  "eng_type": "ml",
+  "remote": "no",
+  "visa": "possible",
+  "exp": 3,
+  "team": 10,
+  "sector": "B2B Software and Services",
+  "created": "2026-06-22T13:17:59.586Z",
+  "link": "https://www.ycombinator.com/companies/asendia-ai/jobs/sZsNfP4-product-engineer",
+  "snippet": "**About Us**  Asendia AI is rebuilding how the world hires. The global staffing industry is $600B+ and still runs on manual phone calls and gut feelings. We bui..."
  },
  {
   "id": 97235,
@@ -31830,21 +31725,6 @@
   "snippet": "### **You’re customer-obsessed:** You want to live close to real users and real problems. You get energy from turning “this is painful” into “this is fixed.”  *..."
  },
  {
-  "id": 88703,
-  "company": "Clinikally",
-  "title": "Senior Social Media Manager ",
-  "role": "marketing",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "none",
-  "exp": 3,
-  "team": 125,
-  "sector": "Healthcare",
-  "created": "2026-01-16T05:57:52.111Z",
-  "link": "https://www.ycombinator.com/companies/clinikally/jobs/PI5Z614-senior-social-media-manager",
-  "snippet": "Clinikally is seeking a **Senior Social Media Manager** to lead a specialized digital engine for a high-impact healthcare awareness initiative. You won't just b..."
- },
- {
   "id": 88696,
   "company": "Sonatoria",
   "title": "UGC Social Media Content Creator",
@@ -32063,7 +31943,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 1,
-  "team": 8,
+  "team": 10,
   "sector": "Industrials",
   "created": "2026-01-12T17:19:51.553Z",
   "link": "https://www.ycombinator.com/companies/pivot-robotics/jobs/IDlqU83-software-engineer",
@@ -35443,21 +35323,6 @@
   "created": "2025-09-02T05:18:38.498Z",
   "link": "https://www.ycombinator.com/companies/furtherai/jobs/rVO1Ds6-founding-product-designer",
   "snippet": "### **Role Details**  **Location:** San Francisco, CA. This role is based out of our San Francisco HQ and is not eligible for full-time remote work.  **Compensa..."
- },
- {
-  "id": 80896,
-  "company": "Scout",
-  "title": "Sales Development",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 1,
-  "team": 3,
-  "sector": "B2B Software and Services",
-  "created": "2025-09-01T21:41:25.982Z",
-  "link": "https://www.ycombinator.com/companies/cpgscout/jobs/fNTqzW0-sales-development",
-  "snippet": "Intercept is building the future of commerce at the edge of acceleration and automation. We’re shortening the cycle from product conception to delivery. As the ..."
  },
  {
   "id": 80796,
@@ -39645,21 +39510,6 @@
   "snippet": "# **To apply:**  [Click here to start your application](https://jobs.ashbyhq.com/anima/785441b7-54ea-4840-bf27-b5e8bf71430c).  **IMPORTANT: you must complete ou..."
  },
  {
-  "id": 68076,
-  "company": "Scout",
-  "title": "Growth & Operations Intern",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": null,
-  "team": 3,
-  "sector": "B2B Software and Services",
-  "created": "2024-07-22T23:56:54.010Z",
-  "link": "https://www.ycombinator.com/companies/cpgscout/jobs/FhiEgsO-growth-operations-intern",
-  "snippet": "We are looking for a Growth &amp; Operations Intern to help Scout across customer operations, content, research, and marketing execution. This is a hands-on rol..."
- },
- {
   "id": 68052,
   "company": "Ankr Health",
   "title": "Senior Sales Development Representative -Atlanta",
@@ -41791,7 +41641,7 @@
  },
  {
   "id": 59767,
-  "company": "Shape (ShapeScale)",
+  "company": "ShapeScale",
   "title": "Senior iOS Developer",
   "role": "eng",
   "eng_type": "ios",
@@ -41801,7 +41651,7 @@
   "team": 7,
   "sector": "Consumer",
   "created": "2023-02-23T01:51:57.468Z",
-  "link": "https://www.ycombinator.com/companies/shape-shapescale/jobs/JnctVH9-senior-ios-developer",
+  "link": "https://www.ycombinator.com/companies/shapescale/jobs/JnctVH9-senior-ios-developer",
   "snippet": "We are looking for an experienced and motivated Senior iOS Engineer / Developer to join our team at Shape (www.shapescale.com). ShapeScale, is the first photore..."
  },
  {
