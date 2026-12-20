@@ -1,5 +1,200 @@
 [
  {
+  "id": 131982,
+  "company": "Prana",
+  "title": "Head of Engineering",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 3,
+  "team": 7,
+  "sector": "Healthcare",
+  "created": "2026-12-19T22:36:52.997Z",
+  "link": "https://www.ycombinator.com/companies/prana-health/jobs/6ogJG28-head-of-engineering",
+  "snippet": "Own Prana’s engineering function, technical roadmap and core product-shipping for real patients and physicians from day one.  **Job type:** Full-time (in-office..."
+ },
+ {
+  "id": 131948,
+  "company": "Assembly HOA",
+  "title": "Head of Engineering",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 12,
+  "sector": "Real Estate and Construction",
+  "created": "2026-12-19T18:11:20.577Z",
+  "link": "https://www.ycombinator.com/companies/assembly-hoa/jobs/7iL4VLc-head-of-engineering",
+  "snippet": "**About Assembly**  Assembly (YC S24) is an AI-native HOA management company. We don't sell software to property managers: we are the property manager. We run 1..."
+ },
+ {
+  "id": 131929,
+  "company": "Astranis",
+  "title": "Senior IT Systems Administrator",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 500,
+  "sector": "Industrials",
+  "created": "2026-12-19T15:20:30.409Z",
+  "link": "https://www.ycombinator.com/companies/astranis/jobs/JYzvZco-senior-it-systems-administrator",
+  "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
+ },
+ {
+  "id": 131928,
+  "company": "Astranis",
+  "title": "RF/Communication Systems Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 500,
+  "sector": "Industrials",
+  "created": "2026-12-19T15:20:29.608Z",
+  "link": "https://www.ycombinator.com/companies/astranis/jobs/b1uS8Eo-rf-communication-systems-engineer",
+  "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
+ },
+ {
+  "id": 131927,
+  "company": "Astranis",
+  "title": "IT Support Technician Associate (Summer 2027)",
+  "role": "support",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 1,
+  "team": 500,
+  "sector": "Industrials",
+  "created": "2026-12-19T15:20:28.815Z",
+  "link": "https://www.ycombinator.com/companies/astranis/jobs/mtxi9GR-it-support-technician-associate-summer-2027",
+  "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
+ },
+ {
+  "id": 131926,
+  "company": "Whatnot",
+  "title": "Sales Development Representative ",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "yes",
+  "visa": "yes",
+  "exp": 0,
+  "team": 1500,
+  "sector": "Consumer",
+  "created": "2026-12-19T15:20:02.526Z",
+  "link": "https://www.ycombinator.com/companies/whatnot/jobs/aekFrjb-sales-development-representative",
+  "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
+ },
+ {
+  "id": 131925,
+  "company": "Outset",
+  "title": "Office Manager ",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 120,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-19T15:19:07.263Z",
+  "link": "https://www.ycombinator.com/companies/outset/jobs/7I9pOf7-office-manager",
+  "snippet": "Outset pioneered AI-moderated interviews, so teams can hear from hundreds of people in depth instead of a handful. Today that technology powers a platform for c..."
+ },
+ {
+  "id": 131924,
+  "company": "Curri",
+  "title": "Driver Experience Manager",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 5,
+  "team": 300,
+  "sector": "Real Estate and Construction",
+  "created": "2026-12-19T15:18:52.803Z",
+  "link": "https://www.ycombinator.com/companies/curri/jobs/M3EXYBY-driver-experience-manager",
+  "snippet": "**About the role:**  Generational marketplaces are won on the supply side, and drivers are the face of Curri. As Curri’s first Driver Experience Manager, you wi..."
+ },
+ {
+  "id": 131923,
+  "company": "Quindar",
+  "title": "Database Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 91,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-19T15:18:34.405Z",
+  "link": "https://www.ycombinator.com/companies/quindar/jobs/NqB9RUm-database-engineer",
+  "snippet": "## ABOUT QUINDAR  Quindar builds modern, cloud-native satellite mission operations software with a simple mission: to operate satellites like servers. Our platf..."
+ },
+ {
+  "id": 131922,
+  "company": "Kombo",
+  "title": "Manager, BDRs (EMEA)",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 77,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-19T15:18:28.537Z",
+  "link": "https://www.ycombinator.com/companies/kombo/jobs/jeIGYab-manager-bdrs-emea",
+  "snippet": "## **TL;DR**  Hey, I'm [Taylor](https://www.linkedin.com/in/taylor-j-peck/), Business Development Lead (US) at Kombo. We're growing our Berlin sales team and lo..."
+ },
+ {
+  "id": 131921,
+  "company": "Hedge",
+  "title": "Software Engineer, New Grad",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 2,
+  "sector": "Financial Technology and Services",
+  "created": "2026-12-19T15:17:52.623Z",
+  "link": "https://www.ycombinator.com/companies/hedge/jobs/3vyrsTr-software-engineer-new-grad",
+  "snippet": "## The opportunity  Hedge is hiring a new graduate to build software that helps insurance brokers get quotes for hard-to-place businesses. You’ll work alongside..."
+ },
+ {
+  "id": 131920,
+  "company": "Hedge",
+  "title": "Business Development Representative (BDR/SDR), May to June 2027 Graduates",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 2,
+  "sector": "Financial Technology and Services",
+  "created": "2026-12-19T15:17:51.780Z",
+  "link": "https://www.ycombinator.com/companies/hedge/jobs/hlW1daM-business-development-representative-bdr-sdr-may-to-june-2027-graduates",
+  "snippet": "## **THE OPPORTUNITY**  **Graduating in May or June 2027?** We’re hiring new grads for our San Francisco sales team. When you apply, tell us about a time you wo..."
+ },
+ {
+  "id": 131918,
+  "company": "RevenueCat",
+  "title": "Director of Data Science",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 5,
+  "team": 160,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-19T15:17:33.329Z",
+  "link": "https://www.ycombinator.com/companies/revenuecat/jobs/O1M47fg-director-of-data-science",
+  "snippet": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown in..."
+ },
+ {
   "id": 131882,
   "company": "Topkey",
   "title": "Accounting Manager",
@@ -43,21 +238,6 @@
   "created": "2026-12-18T21:07:40.303Z",
   "link": "https://www.ycombinator.com/companies/brickwise/jobs/JUCQdCT-sales-development-representative-sdr-40k-50k-base-70k-uncapped-ote",
   "snippet": "Join Brickwise as our Sales Development Representative (SDR) and help us bring \"Alice\" to property managers across the UK and beyond. Target earnings (OTE) rang..."
- },
- {
-  "id": 131762,
-  "company": "Astranis",
-  "title": "PCBA Associate Manufacturing Engineer (Winter 2027)",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 500,
-  "sector": "Industrials",
-  "created": "2026-12-18T15:22:22.521Z",
-  "link": "https://www.ycombinator.com/companies/astranis/jobs/HqydHNT-pcba-associate-manufacturing-engineer-winter-2027",
-  "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
  },
  {
   "id": 131761,
@@ -732,7 +912,7 @@
   "sector": "Healthcare",
   "created": "2026-12-16T21:49:30.916Z",
   "link": "https://www.ycombinator.com/companies/prana-health/jobs/z8prnvt-product-manager-patient-experience",
-  "snippet": "Help patients act on a physician’s plan after they close the app. Find out where they get stuck and own the fix.  Job type: Full-time Schedule: Monday-Saturday,..."
+  "snippet": "Help patients act on a physician’s plan after they close the app. Find out where they get stuck and own the fix.  Job type: Full-time   Schedule: Monday-Saturda..."
  },
  {
   "id": 131290,
@@ -747,22 +927,7 @@
   "sector": "Healthcare",
   "created": "2026-12-16T21:49:03.853Z",
   "link": "https://www.ycombinator.com/companies/prana-health/jobs/QxRDKFQ-clinical-operations-specialist",
-  "snippet": "Build the clinical operations that make Prana’s care fast, reliable and ready to scale.  Job type: Full-time Focus: Clinical operations and patient experience S..."
- },
- {
-  "id": 131289,
-  "company": "Prana",
-  "title": "Founding Engineer",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 3,
-  "team": 7,
-  "sector": "Healthcare",
-  "created": "2026-12-16T21:48:29.042Z",
-  "link": "https://www.ycombinator.com/companies/prana-health/jobs/ZWH5kA3-founding-engineer",
-  "snippet": "Architect the core of AI-native primary care. Own it end to end and ship it to real patients from day one.  Job type: Full-time Schedule: Monday-Saturday, start..."
+  "snippet": "Build the clinical operations that make Prana’s care fast, reliable and ready to scale.  Job type: Full-time   Focus: Clinical operations and patient experience..."
  },
  {
   "id": 131288,
@@ -777,7 +942,7 @@
   "sector": "Healthcare",
   "created": "2026-12-16T21:47:30.901Z",
   "link": "https://www.ycombinator.com/companies/prana-health/jobs/haWszEV-founding-gtm-lead",
-  "snippet": "Own how people find Prana: the channels, the message and the numbers that show what’s working.  Job type: Full-time Schedule: Monday-Saturday, startup hours Foc..."
+  "snippet": "Own how people find Prana: the channels, the message and the numbers that show what’s working.  Job type: Full-time   Schedule: Monday-Saturday, startup hours  ..."
  },
  {
   "id": 131279,
@@ -792,21 +957,6 @@
   "sector": "B2B Software and Services",
   "created": "2026-12-16T20:40:08.973Z",
   "link": "https://www.ycombinator.com/companies/outset/jobs/OkAoLw8-technical-product-support-specialist",
-  "snippet": "Outset pioneered AI-moderated interviews, so teams can hear from hundreds of people in depth instead of a handful. Today that technology powers a platform for c..."
- },
- {
-  "id": 131277,
-  "company": "Outset",
-  "title": "Director - Growth & Demand Generation ",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 5,
-  "team": 120,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-16T20:40:05.479Z",
-  "link": "https://www.ycombinator.com/companies/outset/jobs/NPhBEzV-director-growth-demand-generation",
   "snippet": "Outset pioneered AI-moderated interviews, so teams can hear from hundreds of people in depth instead of a handful. Today that technology powers a platform for c..."
  },
  {
@@ -973,21 +1123,6 @@
   "created": "2026-12-16T15:19:02.768Z",
   "link": "https://www.ycombinator.com/companies/zip/jobs/tpWdvT8-business-development-representative",
   "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
- },
- {
-  "id": 131129,
-  "company": "Astranis",
-  "title": "Legal Systems Manager ",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 500,
-  "sector": "Industrials",
-  "created": "2026-12-16T15:18:19.547Z",
-  "link": "https://www.ycombinator.com/companies/astranis/jobs/1E2RIwz-legal-systems-manager",
-  "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
  },
  {
   "id": 131128,
@@ -1545,21 +1680,6 @@
   "snippet": "## **About Charge Robotics**  We are a Series A startup building robots that build solar farms.  Demand for new solar projects is booming (one-fifth of all the ..."
  },
  {
-  "id": 130860,
-  "company": "RevenueCat",
-  "title": "Customer Growth Advisory Lead",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 5,
-  "team": 160,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-15T15:16:13.214Z",
-  "link": "https://www.ycombinator.com/companies/revenuecat/jobs/zKEoxht-customer-growth-advisory-lead",
-  "snippet": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown in..."
- },
- {
   "id": 130859,
   "company": "Gojiberry AI",
   "title": "Inbound Sales Development Representative (SDR) ENGLISH SPEAKING ",
@@ -1647,7 +1767,7 @@
   "sector": "B2B Software and Services",
   "created": "2026-12-15T00:39:31.670Z",
   "link": "https://www.ycombinator.com/companies/letterdrop/jobs/1bCgoQ8-account-executive",
-  "snippet": "$170K-$240K OTE   Second AE role at startup with great traction, training, and compensation/career potential.  # **What we do**  [Letterdrop](https://letterdrop..."
+  "snippet": "$170K-$240K OTE  Second AE role at startup with great traction, training, and compensation/career potential.  # **What we do**  [Letterdrop](https://letterdrop...."
  },
  {
   "id": 130664,
@@ -1948,21 +2068,6 @@
   "created": "2026-12-14T07:10:54.489Z",
   "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
   "snippet": "**About Us**  CollectWise is a fast-growing and well-funded Y Combinator-backed startup. We’re using generative AI to automate debt collection, a $35B market in..."
- },
- {
-  "id": 130298,
-  "company": "Lance",
-  "title": "GTM",
-  "role": "marketing",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 10,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-14T00:42:01.264Z",
-  "link": "https://www.ycombinator.com/companies/lance/jobs/pRynh67-gtm",
-  "snippet": "### Company Description  Lance is building the world’s first AI workforce for hospitality, enabling hotel teams to combine human judgment with intelligent agent..."
  },
  {
   "id": 130232,
@@ -3060,21 +3165,6 @@
   "snippet": "## About PointOne  The most valuable knowledge in a firm is in how its people work, and almost none of it is written down. PointOne builds the record of that wo..."
  },
  {
-  "id": 129058,
-  "company": "Quindar",
-  "title": "Senior Software Engineer, Flight + Plan",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 5,
-  "team": 91,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-09T15:17:01.953Z",
-  "link": "https://www.ycombinator.com/companies/quindar/jobs/d3lJ6xr-senior-software-engineer-flight-plan",
-  "snippet": "# **Quindar**  Quindar builds modern, cloud-native satellite mission operations software with a simple mission: to operate satellites like servers. Our platform..."
- },
- {
   "id": 129051,
   "company": "Encord",
   "title": "Regional Sales Director, EMEA",
@@ -3375,24 +3465,9 @@
   "snippet": "## **Trellis builds and deploys self-improving agents to get patients access to life-saving medicine.**  **Our AI agents process billions of dollars worth of th..."
  },
  {
-  "id": 128720,
-  "company": "Kombo",
-  "title": "Finance Operations Manager (Berlin)",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 5,
-  "team": 77,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-08T15:16:44.409Z",
-  "link": "https://www.ycombinator.com/companies/kombo/jobs/MtsLGHA-finance-operations-manager-berlin",
-  "snippet": "## **About Kombo**  Kombo is on a mission to power the world's people data, from hire to retire. We're the unified API for HR, payroll, and recruiting systems: ..."
- },
- {
-  "id": 128719,
+  "id": 128718,
   "company": "Topline Pro",
-  "title": "Business Development Representative - Brooklyn, NY - February 2027",
+  "title": "Business Development Representative - Nashville, TN - January Class ",
   "role": "sales",
   "eng_type": "",
   "remote": "no",
@@ -3400,8 +3475,8 @@
   "exp": 0,
   "team": 28,
   "sector": "B2B Software and Services",
-  "created": "2026-12-08T15:16:43.050Z",
-  "link": "https://www.ycombinator.com/companies/topline-pro/jobs/w6tFlXg-business-development-representative-brooklyn-ny-february-2027",
+  "created": "2026-12-08T15:16:41.949Z",
+  "link": "https://www.ycombinator.com/companies/topline-pro/jobs/tsRFfwE-business-development-representative-nashville-tn-january-class",
   "snippet": "# **📣 Launch Your Sales Career at Topline Pro**  We don't think a sales job should just teach you how to hit a number. It should teach you how to become great a..."
  },
  {
@@ -3675,21 +3750,6 @@
   "snippet": "## **About Kombo**  Kombo is on a mission to power the world's people data, from hire to retire. We're the unified API for HR, payroll, and recruiting systems: ..."
  },
  {
-  "id": 128417,
-  "company": "FrontPage",
-  "title": "Founding Product Manager: AI-Native Equity Research",
-  "role": "product",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "none",
-  "exp": 1,
-  "team": 5,
-  "sector": "Financial Technology and Services",
-  "created": "2026-12-07T11:05:52.570Z",
-  "link": "https://www.ycombinator.com/companies/frontpage/jobs/St80Yoq-founding-product-manager-ai-native-equity-research",
-  "snippet": "* **Location:** Bangalore (On-site; HSR Layout, BLR) * **Experience:** 2-5 years * **Reports to:** Founder  ---  ### Context  * Deep equity research has always ..."
- },
- {
   "id": 128386,
   "company": "SyntheticFi",
   "title": "Head of Strategic Initiatives",
@@ -3868,21 +3928,6 @@
   "created": "2026-12-05T15:20:44.328Z",
   "link": "https://www.ycombinator.com/companies/whatnot/jobs/8sXHzR5-creator-marketing-manager-uk",
   "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
- },
- {
-  "id": 128226,
-  "company": "Curri",
-  "title": "Paralegal, Corporate & Compliance",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 0,
-  "team": 300,
-  "sector": "Real Estate and Construction",
-  "created": "2026-12-05T15:18:36.995Z",
-  "link": "https://www.ycombinator.com/companies/curri/jobs/EP0ek1R-paralegal-corporate-compliance",
-  "snippet": "**About the role:**  Curri is seeking a Paralegal, Corporate and Compliance to own the company's corporate governance, equity and compliance administration, and..."
  },
  {
   "id": 128224,
@@ -8818,6 +8863,21 @@
   "created": "2026-11-15T01:38:06.458Z",
   "link": "https://www.ycombinator.com/companies/litmus-hiring/jobs/mcex8lC-founding-mts",
   "snippet": "We're building a founding engineering team with complementary strengths across infrastructure, product engineering, and AI research. Depending on your expertise..."
+ },
+ {
+  "id": 122841,
+  "company": "Lance",
+  "title": "Product Marketing Manager",
+  "role": "marketing",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 3,
+  "team": 10,
+  "sector": "B2B Software and Services",
+  "created": "2026-11-14T22:14:07.493Z",
+  "link": "https://www.ycombinator.com/companies/lance/jobs/4H6CbZm-product-marketing-manager",
+  "snippet": "About Lance  Lance is revolutionizing the hospitality industry with autonomous AI agents that answer calls, close sales, and manage hotel operations, allowing h..."
  },
  {
   "id": 122840,
@@ -14640,21 +14700,6 @@
   "snippet": "### **About Tandem**  Tandem is an AI-native office leasing platform.  Office leasing is one of the last professional services that still runs almost entirely o..."
  },
  {
-  "id": 114298,
-  "company": "Astranis",
-  "title": "Director, Civil Space Sales ",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 5,
-  "team": 500,
-  "sector": "Industrials",
-  "created": "2026-10-05T14:18:07.643Z",
-  "link": "https://www.ycombinator.com/companies/astranis/jobs/uUSm2SP-director-civil-space-sales",
-  "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
- },
- {
   "id": 114260,
   "company": "Beam",
   "title": "GPU Cluster Infrastructure Engineer",
@@ -15525,21 +15570,6 @@
   "snippet": "# About Us:  Camber builds software to improve the quality and accessibility of healthcare. We streamline and replace manual work so clinicians can focus on wha..."
  },
  {
-  "id": 112066,
-  "company": "Astranis",
-  "title": "IT Support Technician Associate (Winter 2027)",
-  "role": "support",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 500,
-  "sector": "Industrials",
-  "created": "2026-09-25T14:19:11.239Z",
-  "link": "https://www.ycombinator.com/companies/astranis/jobs/zaE5VKU-it-support-technician-associate-winter-2027",
-  "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
- },
- {
   "id": 112057,
   "company": "AiPrise",
   "title": "Performance Marketing Manager",
@@ -16395,21 +16425,6 @@
   "snippet": "**About the role**  You'll be our first thermal engineer and the person responsible for the thermal architecture of Spark-1, a 150 kg reentry vehicle that hosts..."
  },
  {
-  "id": 110352,
-  "company": "Whatnot",
-  "title": "Sales Manager ",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 5,
-  "team": 1500,
-  "sector": "Consumer",
-  "created": "2026-09-16T18:25:11.311Z",
-  "link": "https://www.ycombinator.com/companies/whatnot/jobs/h3n5e8W-sales-manager",
-  "snippet": "## **🚀 Join the Future of Commerce with Whatnot!**  Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the thi..."
- },
- {
   "id": 110344,
   "company": "Whatnot",
   "title": "Product Designer",
@@ -16583,7 +16598,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 1,
-  "team": 3,
+  "team": 4,
   "sector": "B2B Software and Services",
   "created": "2026-09-16T05:58:01.922Z",
   "link": "https://www.ycombinator.com/companies/joinmarble/jobs/1V1GfLm-founding-operations-lead",
@@ -16768,6 +16783,21 @@
   "created": "2026-09-14T22:23:45.067Z",
   "link": "https://www.ycombinator.com/companies/kinro/jobs/X8IIJLV-insurance-producer",
   "snippet": "**Company Description**  Kinro (YC P26) is an autonomous insurance brokerage focused on helping small business owners find the right coverage for their unique n..."
+ },
+ {
+  "id": 109864,
+  "company": "Astranis",
+  "title": "Sales Director - International Government ",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 500,
+  "sector": "Industrials",
+  "created": "2026-09-14T20:50:21.982Z",
+  "link": "https://www.ycombinator.com/companies/astranis/jobs/bzEKsKm-sales-director-international-government",
+  "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure netwo..."
  },
  {
   "id": 109824,
@@ -17003,7 +17033,7 @@
   "remote": "no",
   "visa": "yes",
   "exp": 1,
-  "team": 3,
+  "team": 4,
   "sector": "B2B Software and Services",
   "created": "2026-09-13T05:09:49.979Z",
   "link": "https://www.ycombinator.com/companies/joinmarble/jobs/JIr3duM-founding-engineer",
@@ -18778,36 +18808,6 @@
   "created": "2026-08-27T20:49:42.036Z",
   "link": "https://www.ycombinator.com/companies/tavus/jobs/D3tKARq-enterprise-account-executive",
   "snippet": "## **About Tavus**  Tavus is the human computing company. We build AI humans, real-time conversational video agents that can see, hear, understand, and respond ..."
- },
- {
-  "id": 106795,
-  "company": "Hedge",
-  "title": "Founding Engineer",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 2,
-  "sector": "Financial Technology and Services",
-  "created": "2026-08-27T20:48:40.539Z",
-  "link": "https://www.ycombinator.com/companies/hedge/jobs/Ne6tWKy-founding-engineer",
-  "snippet": "## **The opportunity**  Hedge is hiring a founding engineer to build the agents that run an insurance company and the infrastructure that lets them scale. You’l..."
- },
- {
-  "id": 106793,
-  "company": "Hedge",
-  "title": "Business Development Representative",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 2,
-  "sector": "Financial Technology and Services",
-  "created": "2026-08-27T20:48:38.953Z",
-  "link": "https://www.ycombinator.com/companies/hedge/jobs/Tke1Rmp-business-development-representative",
-  "snippet": "## **THE OPPORTUNITY**  Hedge is building an AI-native specialty insurance company. We help independent retail insurance agencies place difficult commercial ris..."
  },
  {
   "id": 106790,
@@ -20953,6 +20953,21 @@
   "created": "2026-08-03T22:02:38.964Z",
   "link": "https://www.ycombinator.com/companies/salient/jobs/uBIgKib-ai-deployment-lead",
   "snippet": "## About Us  Salient builds AI agents for regulated financial services. Our agents automate loan servicing, compliance, collections, recovery, insurance claims,..."
+ },
+ {
+  "id": 102678,
+  "company": "Santé",
+  "title": "Customer Experience Manager",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 20,
+  "sector": "B2B Software and Services",
+  "created": "2026-08-03T19:53:46.335Z",
+  "link": "https://www.ycombinator.com/companies/sante/jobs/hZPgZ7E-customer-experience-manager",
+  "snippet": "### About Santé  Santé is the #1 operating system for local retailers.  Our platform runs the entire store, including point of sale, integrated payments, eComme..."
  },
  {
   "id": 102613,
@@ -39058,21 +39073,6 @@
   "created": "2024-10-11T02:46:25.965Z",
   "link": "https://www.ycombinator.com/companies/hamming-ai/jobs/gxWsyHb-backend-infra-engineer",
   "snippet": "**Location: San Francisco, CA**  **Employment Type: Full-time (no contractors)**  **Department: Engineering**  ### **About Hamming AI**  Hamming automates QA fo..."
- },
- {
-  "id": 69860,
-  "company": "Assembly HOA",
-  "title": "Founding Engineer (Full-Stack) ",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 3,
-  "team": 12,
-  "sector": "Real Estate and Construction",
-  "created": "2024-10-09T04:24:54.072Z",
-  "link": "https://www.ycombinator.com/companies/assembly-hoa/jobs/9R7bAZy-founding-engineer-full-stack",
-  "snippet": "**About Assembly**  Assembly (YC S24) is an AI-native HOA management company. We don't sell software to property managers: we are the property manager. We run 1..."
  },
  {
   "id": 69825,
