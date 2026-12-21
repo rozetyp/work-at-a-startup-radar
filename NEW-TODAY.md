@@ -1,21 +1,9 @@
-# New today (2026-12-20)
+# New today (2026-12-21)
 
-**+17 new**, **-17 gone** since last run.
+**+5 new**, **-5 gone** since last run.
 
-- **Prana** - Head of Engineering (fs, remote:no, visa:yes, team:7) [link](https://www.ycombinator.com/companies/prana-health/jobs/6ogJG28-head-of-engineering)
-- **Assembly HOA** - Head of Engineering (fs, remote:no, visa:yes, team:12) [link](https://www.ycombinator.com/companies/assembly-hoa/jobs/7iL4VLc-head-of-engineering)
-- **Astranis** - Senior IT Systems Administrator (operations, remote:no, visa:yes, team:500) [link](https://www.ycombinator.com/companies/astranis/jobs/JYzvZco-senior-it-systems-administrator)
-- **Astranis** - RF/Communication Systems Engineer (fs, remote:no, visa:yes, team:500) [link](https://www.ycombinator.com/companies/astranis/jobs/b1uS8Eo-rf-communication-systems-engineer)
-- **Astranis** - IT Support Technician Associate (Summer 2027) (support, remote:no, visa:yes, team:500) [link](https://www.ycombinator.com/companies/astranis/jobs/mtxi9GR-it-support-technician-associate-summer-2027)
-- **Whatnot** - Sales Development Representative  (sales, remote:yes, visa:yes, team:1500) [link](https://www.ycombinator.com/companies/whatnot/jobs/aekFrjb-sales-development-representative)
-- **Outset** - Office Manager  (operations, remote:no, visa:yes, team:120) [link](https://www.ycombinator.com/companies/outset/jobs/7I9pOf7-office-manager)
-- **Curri** - Driver Experience Manager (operations, remote:only, visa:yes, team:300) [link](https://www.ycombinator.com/companies/curri/jobs/M3EXYBY-driver-experience-manager)
-- **Quindar** - Database Engineer (fs, remote:no, visa:yes, team:91) [link](https://www.ycombinator.com/companies/quindar/jobs/NqB9RUm-database-engineer)
-- **Kombo** - Manager, BDRs (EMEA) (operations, remote:no, visa:yes, team:77) [link](https://www.ycombinator.com/companies/kombo/jobs/jeIGYab-manager-bdrs-emea)
-- **Hedge** - Software Engineer, New Grad (fs, remote:no, visa:yes, team:2) [link](https://www.ycombinator.com/companies/hedge/jobs/3vyrsTr-software-engineer-new-grad)
-- **Hedge** - Business Development Representative (BDR/SDR), May to June 2027 Graduates (sales, remote:no, visa:yes, team:2) [link](https://www.ycombinator.com/companies/hedge/jobs/hlW1daM-business-development-representative-bdr-sdr-may-to-june-2027-graduates)
-- **RevenueCat** - Director of Data Science (operations, remote:only, visa:yes, team:160) [link](https://www.ycombinator.com/companies/revenuecat/jobs/O1M47fg-director-of-data-science)
-- **Topline Pro** - Business Development Representative - Nashville, TN - January Class  (sales, remote:no, visa:yes, team:28) [link](https://www.ycombinator.com/companies/topline-pro/jobs/tsRFfwE-business-development-representative-nashville-tn-january-class)
-- **Lance** - Product Marketing Manager (marketing, remote:no, visa:yes, team:10) [link](https://www.ycombinator.com/companies/lance/jobs/4H6CbZm-product-marketing-manager)
-- **Astranis** - Sales Director - International Government  (sales, remote:no, visa:yes, team:500) [link](https://www.ycombinator.com/companies/astranis/jobs/bzEKsKm-sales-director-international-government)
-- **Santé** - Customer Experience Manager (operations, remote:no, visa:yes, team:20) [link](https://www.ycombinator.com/companies/sante/jobs/hZPgZ7E-customer-experience-manager)
+- **Epsilab** - Subject Matter Expert (General) (operations, remote:only, visa:none, team:4) [link](https://www.ycombinator.com/companies/epsilab-com/jobs/BDe4VGJ-subject-matter-expert-general)
+- **Phone Harness** - Founding Engineer (be, remote:no, visa:yes, team:1) [link](https://www.ycombinator.com/companies/phone-harness/jobs/hG1KpMB-founding-engineer)
+- **Healia** - Sales Development Representative Manager (sales, remote:no, visa:yes, team:50) [link](https://www.ycombinator.com/companies/healia/jobs/A11er4d-sales-development-representative-manager)
+- **Fernstone** - Growth & Operations Analyst (operations, remote:no, visa:yes, team:7) [link](https://www.ycombinator.com/companies/fernstone/jobs/1YekzVV-growth-operations-analyst)
+- **JustAI** - Senior Platform Engineer (be, remote:no, visa:yes, team:15) [link](https://www.ycombinator.com/companies/justai/jobs/ZfzMDXJ-senior-platform-engineer)
