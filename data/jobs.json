@@ -1,5 +1,20 @@
 [
  {
+  "id": 132971,
+  "company": "Zip",
+  "title": "Staff Software Engineer, Contract Orchestration",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 8,
+  "team": 500,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-25T15:18:38.529Z",
+  "link": "https://www.ycombinator.com/companies/zip/jobs/YdwODQD-staff-software-engineer-contract-orchestration",
+  "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
+ },
+ {
   "id": 132939,
   "company": "Nowadays",
   "title": "Strategy & AI Operations Lead",
@@ -315,21 +330,6 @@
   "snippet": "**About Checkr**   Checkr is building the data platform to power safe and fair decisions. Over 140,000 companies and millions of people rely on Checkr for AI ve..."
  },
  {
-  "id": 132687,
-  "company": "Zip",
-  "title": "Staff Software Engineer, Accounts Payable (AP) Automation",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 8,
-  "team": 500,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-23T15:20:13.945Z",
-  "link": "https://www.ycombinator.com/companies/zip/jobs/OvMKjT3-staff-software-engineer-accounts-payable-ap-automation",
-  "snippet": "# **About Zip**  Zip is the AI platform for enterprise procurement - built for humans and agents working together. By orchestrating procurement across teams, to..."
- },
- {
   "id": 132686,
   "company": "Zip",
   "title": "GTM Recruiter",
@@ -426,7 +426,7 @@
   "role": "operations",
   "eng_type": "",
   "remote": "no",
-  "visa": "yes",
+  "visa": "none",
   "exp": 0,
   "team": 100,
   "sector": "Healthcare",
@@ -478,6 +478,21 @@
   "created": "2026-12-23T15:16:34.501Z",
   "link": "https://www.ycombinator.com/companies/ultra/jobs/90SRXe2-mechatronics-engineer-r-d",
   "snippet": "# About Ultra  Ultra builds industrial AI robots that are working in the real world today. Our robots automate mission-critical warehouse labor end-to-end, star..."
+ },
+ {
+  "id": 132675,
+  "company": "Gauss",
+  "title": "Credit Lead - Consumer Lending",
+  "role": "finance",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 6,
+  "team": 16,
+  "sector": "Financial Technology and Services",
+  "created": "2026-12-23T14:00:16.837Z",
+  "link": "https://www.ycombinator.com/companies/gauss/jobs/bnBE6Pu-credit-lead-consumer-lending",
+  "snippet": "_“Which borrowers can we assess more accurately than our competitors and offer better terms as a result? Can we keep that advantage as origination volume grows ..."
  },
  {
   "id": 132674,
@@ -10007,7 +10022,7 @@
  {
   "id": 122054,
   "company": "AIOS",
-  "title": "Senior Security Engineer at AIOS - Remote, $150k-$250k/yr inc equity",
+  "title": "Senior Security Engineer",
   "role": "eng",
   "eng_type": "fs",
   "remote": "only",
@@ -10016,13 +10031,13 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-11T15:16:36.638Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer-at-aios-remote-150k-250k-yr-inc-equity",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving 200k..."
  },
  {
   "id": 122053,
   "company": "AIOS",
-  "title": "Web Designer at AIOS - Remote, $100k-$200k/yr (including equity)",
+  "title": "Web Designer at AIOS - Remote, $75k-$150k/yr (including equity)",
   "role": "design",
   "eng_type": "",
   "remote": "only",
@@ -10031,7 +10046,7 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-11T15:16:35.036Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/FaOuc14-web-designer-at-aios-remote-100k-200k-yr-including-equity",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/FaOuc14-web-designer-at-aios-remote-75k-150k-yr-including-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving \\>20..."
  },
  {
@@ -10547,7 +10562,7 @@
  {
   "id": 121155,
   "company": "AIOS",
-  "title": "Software Engineer at AIOS - Hybrid, €60k-€120k /yr + equity",
+  "title": "Software Engineer at AIOS - Hybrid, €60k-€120k /yr inc equity",
   "role": "eng",
   "eng_type": "fs",
   "remote": "no",
@@ -10556,7 +10571,7 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-07T15:16:32.606Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-equity",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-inc-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving \\>20..."
  },
  {
@@ -15420,33 +15435,18 @@
   "snippet": "### **About BlueCargo**  **BlueCargo** is a fast-growing, VC-backed technology company transforming the logistics and supply chain industry. As the leader in co..."
  },
  {
-  "id": 113100,
+  "id": 113099,
   "company": "Adalat AI",
-  "title": "Product Analyst  - Data & Analytics",
+  "title": "Head of Data and Analytics",
   "role": "product",
   "eng_type": "ml",
   "remote": "only",
   "visa": "yes",
-  "exp": 1,
+  "exp": 6,
   "team": 80,
   "sector": "Government",
-  "created": "2026-09-30T17:49:31.755Z",
-  "link": "https://www.ycombinator.com/companies/adalat-ai/jobs/8AB20s3-product-analyst-data-analytics",
-  "snippet": "### About the Company  Adalat AI is building an end-to-end justice tech stack that automates manual and clerical pain points in courtrooms, giving judges back t..."
- },
- {
-  "id": 113098,
-  "company": "Adalat AI",
-  "title": "Associate, CTO's Office",
-  "role": "support",
-  "eng_type": "ml",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 1,
-  "team": 80,
-  "sector": "Government",
-  "created": "2026-09-30T16:34:22.875Z",
-  "link": "https://www.ycombinator.com/companies/adalat-ai/jobs/BjSLF4N-associate-cto-s-office",
+  "created": "2026-09-30T17:40:45.403Z",
+  "link": "https://www.ycombinator.com/companies/adalat-ai/jobs/zZ74trp-head-of-data-and-analytics",
   "snippet": "### About the Company  Adalat AI is building an end-to-end justice tech stack that automates manual and clerical pain points in courtrooms, giving judges back t..."
  },
  {
@@ -17383,21 +17383,6 @@
   "created": "2026-09-13T03:35:06.707Z",
   "link": "https://www.ycombinator.com/companies/cua/jobs/1IWEKVH-founding-technical-gtm-lead",
   "snippet": "![uploaded image](/media/?key=user_uploads/1644303/4985676c-c74b-486d-9651-004dd16b938e)  ## About Cua  **Cua** is building the infrastructure and agent product..."
- },
- {
-  "id": 109607,
-  "company": "Paradev (formerly Superset)",
-  "title": "Founding Design Engineer",
-  "role": "eng",
-  "eng_type": "fe",
-  "remote": "no",
-  "visa": "none",
-  "exp": 0,
-  "team": 4,
-  "sector": "B2B Software and Services",
-  "created": "2026-09-13T01:11:02.454Z",
-  "link": "https://www.ycombinator.com/companies/paradev/jobs/rp22UiM-founding-design-engineer",
-  "snippet": "## About Superset  Superset is building self-improving software. It starts with giving engineers the best tools that adapt to their needs over time. Today, tens..."
  },
  {
   "id": 109580,
@@ -22827,7 +22812,7 @@
   "sector": "B2B Software and Services",
   "created": "2026-07-13T20:17:59.210Z",
   "link": "https://www.ycombinator.com/companies/solve-intelligence/jobs/CPXHE82-customer-support-specialist",
-  "snippet": "## **💡 About Solve Intelligence**    Solve Intelligence is one of the fastest-growing startups transforming the IP landscape. Solve’s AI platform helps legal pr..."
+  "snippet": "## **🚀 About Solve Intelligence**    Solve Intelligence is one of the fastest-growing startups transforming the IP landscape. Solve’s AI platform helps legal pr..."
  },
  {
   "id": 99318,
@@ -28920,6 +28905,21 @@
   "snippet": "**DISCLAIMER - AI Generated messages will automatically lead to your profile not being considered. Talk to us like how you would talk if we met over coffee.**  ..."
  },
  {
+  "id": 92582,
+  "company": "Kita",
+  "title": "Founding AI Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 3,
+  "sector": "Financial Technology and Services",
+  "created": "2026-03-30T19:38:43.894Z",
+  "link": "https://www.ycombinator.com/companies/kita/jobs/HMP6S26-founding-ai-engineer",
+  "snippet": "## The role  Credit is the difference between a business that grows and one that doesn't, a family that absorbs a shock and one that doesn't. Kita decides who g..."
+ },
+ {
   "id": 92574,
   "company": "Fieldguide",
   "title": "Advisory SME, AI Agents",
@@ -29685,21 +29685,6 @@
   "snippet": "# **Nautilus is the AI native all-in-one platform for the car wash industry.**  We're the fastest-growing and most advanced tech company in car wash. The bar in..."
  },
  {
-  "id": 91601,
-  "company": "Corgea",
-  "title": "Founding DevOps Engineer - Jordan",
-  "role": "eng",
-  "eng_type": "devops",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 3,
-  "team": 6,
-  "sector": "B2B Software and Services",
-  "created": "2026-03-07T15:48:13.923Z",
-  "link": "https://www.ycombinator.com/companies/corgea/jobs/AxEYjCf-founding-devops-engineer-jordan",
-  "snippet": "We’re hiring a **DevOps Engineer** to help us build and scale secure, reliable, and cost-efficient infrastructure for a fast-moving startup.  This is a hands-on..."
- },
- {
   "id": 91600,
   "company": "Terra API",
   "title": "Forward Deployed Engineer",
@@ -29713,21 +29698,6 @@
   "created": "2026-03-07T15:46:44.249Z",
   "link": "https://www.ycombinator.com/companies/terra-api/jobs/R0hx4lm-forward-deployed-engineer",
   "snippet": "**The Role**  You are the technical bridge between Terra's platform and our highest-value customers. You embed directly with their engineering and product teams..."
- },
- {
-  "id": 91598,
-  "company": "Corgea",
-  "title": "Founding DevOps Engineer - California",
-  "role": "eng",
-  "eng_type": "devops",
-  "remote": "yes",
-  "visa": "none",
-  "exp": 3,
-  "team": 6,
-  "sector": "B2B Software and Services",
-  "created": "2026-03-07T15:25:04.740Z",
-  "link": "https://www.ycombinator.com/companies/corgea/jobs/5adGCih-founding-devops-engineer-california",
-  "snippet": "We’re hiring a **Founding** **DevOps Engineer** to help us build and scale secure, reliable, and cost-efficient infrastructure for a fast-moving startup.  This ..."
  },
  {
   "id": 91597,
@@ -29788,6 +29758,21 @@
   "created": "2026-03-05T23:04:27.072Z",
   "link": "https://www.ycombinator.com/companies/magic/jobs/R53M6Gp-account-executive-global-remote",
   "snippet": "### **About Magic**  Magic is a leading modern outsourcing platform that connects SMBs to high-quality remote workers, from SDRs to virtual assistants and more...."
+ },
+ {
+  "id": 91489,
+  "company": "Paradev (formerly Superset)",
+  "title": "Founding Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "possible",
+  "exp": 2,
+  "team": 4,
+  "sector": "B2B Software and Services",
+  "created": "2026-03-05T19:17:16.783Z",
+  "link": "https://www.ycombinator.com/companies/paradev/jobs/Nd9luiP-founding-engineer",
+  "snippet": "Superset is building self-improving software. It starts with giving engineers the best tools that adapt to their needs over time. Today, tens of thousands of en..."
  },
  {
   "id": 91487,

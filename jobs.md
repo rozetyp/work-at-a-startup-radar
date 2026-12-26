@@ -1,9 +1,10 @@
-# YC Work at a Startup - job radar (2026-12-25)
+# YC Work at a Startup - job radar (2026-12-26)
 
-2940 open roles. Metadata and a short snippet only; full descriptions live on the linked source page. Unofficial, links back to each posting.
+2939 open roles. Metadata and a short snippet only; full descriptions live on the linked source page. Unofficial, links back to each posting.
 
 | company | role | eng | remote | visa | exp | team | sector | link |
 |--|--|--|--|--|--|--|--|--|
+| Zip | Staff Software Engineer, Contract Orchestration | fs | no | yes | 8 | 500 | B2B Software and Services | [link](https://www.ycombinator.com/companies/zip/jobs/YdwODQD-staff-software-engineer-contract-orchestration) |
 | Nowadays | Strategy & AI Operations Lead |  | no | yes | 3 | 12 | B2B Software and Services | [link](https://www.ycombinator.com/companies/nowadays/jobs/5iIh9dr-strategy-ai-operations-lead) |
 | Kinter | Chief of Staff |  | no | yes | 3 | 30 | B2B Software and Services | [link](https://www.ycombinator.com/companies/kinter/jobs/e6Cn9fc-chief-of-staff) |
 | Kinter | BDR Manager |  | no | yes | 6 | 30 | B2B Software and Services | [link](https://www.ycombinator.com/companies/kinter/jobs/0BvdJwE-bdr-manager) |
@@ -25,17 +26,17 @@
 | Checkr | Staff Product Manager, Client Activation & Onboarding (Truv Government) |  | yes | yes | 8 | 800 | B2B Software and Services | [link](https://www.ycombinator.com/companies/checkr/jobs/yT0vde1-staff-product-manager-client-activation-onboarding-truv-government) |
 | Checkr | Staff Database Reliability Engineer | fs | yes | yes | 8 | 800 | B2B Software and Services | [link](https://www.ycombinator.com/companies/checkr/jobs/16hNQUo-staff-database-reliability-engineer) |
 | Checkr | Director, Customer Success, Government |  | yes | yes | 5 | 800 | B2B Software and Services | [link](https://www.ycombinator.com/companies/checkr/jobs/N7ziVws-director-customer-success-government) |
-| Zip | Staff Software Engineer, Accounts Payable (AP) Automation | fs | no | yes | 8 | 500 | B2B Software and Services | [link](https://www.ycombinator.com/companies/zip/jobs/OvMKjT3-staff-software-engineer-accounts-payable-ap-automation) |
 | Zip | GTM Recruiter |  | only | yes | 0 | 500 | B2B Software and Services | [link](https://www.ycombinator.com/companies/zip/jobs/MYwvkyX-gtm-recruiter) |
 | Astranis | Avionics Intern (Spring 2027) |  | no | yes | 0 | 500 | Industrials | [link](https://www.ycombinator.com/companies/astranis/jobs/ZZReiXL-avionics-intern-spring-2027) |
 | Astranis | Avionics Associate Engineer (Spring 2027) | fs | no | yes | 1 | 500 | Industrials | [link](https://www.ycombinator.com/companies/astranis/jobs/ZhxLOuR-avionics-associate-engineer-spring-2027) |
 | Whatnot | Fraud Agent  |  | no | yes | 0 | 1500 | Consumer | [link](https://www.ycombinator.com/companies/whatnot/jobs/F0njGPS-fraud-agent) |
 | Curri | Customer Service Operations Representative (Miami, FL)  |  | no | yes | 0 | 300 | Real Estate and Construction | [link](https://www.ycombinator.com/companies/curri/jobs/Xb5RO8T-customer-service-operations-representative-miami-fl) |
 | Quindar | Proposal Manager |  | no | yes | 5 | 91 | B2B Software and Services | [link](https://www.ycombinator.com/companies/quindar/jobs/zp3A0P4-proposal-manager) |
-| AIOS | Responsible Pharmacist (Verantwoordelijk Apotheker) at AIOS - On-site Hengelo NL, €150k-€215k/yr inc equity |  | no | yes | 0 | 100 | Healthcare | [link](https://www.ycombinator.com/companies/aios/jobs/UnGeg3Y-responsible-pharmacist-verantwoordelijk-apotheker-at-aios-on-site-hengelo-nl-150k-215k-yr-inc-equity) |
+| AIOS | Responsible Pharmacist (Verantwoordelijk Apotheker) at AIOS - On-site Hengelo NL, €150k-€215k/yr inc equity |  | no | none | 0 | 100 | Healthcare | [link](https://www.ycombinator.com/companies/aios/jobs/UnGeg3Y-responsible-pharmacist-verantwoordelijk-apotheker-at-aios-on-site-hengelo-nl-150k-215k-yr-inc-equity) |
 | Solve Intelligence | Legal Counsel (AI, Data and Security) |  | no | yes | 0 | 70 | B2B Software and Services | [link](https://www.ycombinator.com/companies/solve-intelligence/jobs/redUFuE-legal-counsel-ai-data-and-security) |
 | Ooak Data | Head of Product |  | no | none | 6 | 27 | B2B Software and Services | [link](https://www.ycombinator.com/companies/ooak-data/jobs/1AQXaBv-head-of-product) |
 | Ultra | Mechatronics Engineer - R&D | fs | no | yes | 0 | 4 | Industrials | [link](https://www.ycombinator.com/companies/ultra/jobs/90SRXe2-mechatronics-engineer-r-d) |
+| Gauss | Credit Lead - Consumer Lending |  | only | yes | 6 | 16 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/gauss/jobs/bnBE6Pu-credit-lead-consumer-lending) |
 | Anakin | Founder’s Office - Growth & GTM |  | no | none | 1 | 70 | B2B Software and Services | [link](https://www.ycombinator.com/companies/anakin/jobs/Is18BKy-founder-s-office-growth-gtm) |
 | Axross Pte Ltd | Field Service Engineer - HVAC | mechanical | no | yes | 3 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/axross-pte-ltd/jobs/jN6ZUzk-field-service-engineer-hvac) |
 | Nowadays | Winter Marketing & Growth Co-op |  | no | yes | None | 12 | B2B Software and Services | [link](https://www.ycombinator.com/companies/nowadays/jobs/G3N2CFi-winter-marketing-growth-co-op) |
@@ -671,8 +672,8 @@
 | AiPrise | HR Manager - Bangalore |  | no | yes | 5 | 65 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/aiprise/jobs/B7Rm4SK-hr-manager-bangalore) |
 | AiPrise | Software Engineer I, Frontend (Bangalore, India) | fs | no | yes | 0 | 65 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/aiprise/jobs/YS8oLHI-software-engineer-i-frontend-bangalore-india) |
 | AiPrise | Senior Events & Community Manager |  | no | yes | 5 | 65 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/aiprise/jobs/PXd0RaE-senior-events-community-manager) |
-| AIOS | Senior Security Engineer at AIOS - Remote, $150k-$250k/yr inc equity | fs | only | none | 5 | 100 | Healthcare | [link](https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer-at-aios-remote-150k-250k-yr-inc-equity) |
-| AIOS | Web Designer at AIOS - Remote, $100k-$200k/yr (including equity) |  | only | none | 0 | 100 | Healthcare | [link](https://www.ycombinator.com/companies/aios/jobs/FaOuc14-web-designer-at-aios-remote-100k-200k-yr-including-equity) |
+| AIOS | Senior Security Engineer | fs | only | none | 5 | 100 | Healthcare | [link](https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer) |
+| AIOS | Web Designer at AIOS - Remote, $75k-$150k/yr (including equity) |  | only | none | 0 | 100 | Healthcare | [link](https://www.ycombinator.com/companies/aios/jobs/FaOuc14-web-designer-at-aios-remote-75k-150k-yr-including-equity) |
 | Pump.co | Business Development Representative |  | no | yes | 0 | 75 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/pump-co/jobs/J5gWUk1-business-development-representative) |
 | Novig | Head of Business Development |  | no | yes | 5 | 55 | Consumer | [link](https://www.ycombinator.com/companies/novig/jobs/s0e2yg1-head-of-business-development) |
 | Novig | Head of Product Marketing |  | no | yes | 5 | 55 | Consumer | [link](https://www.ycombinator.com/companies/novig/jobs/i20Z5Ql-head-of-product-marketing) |
@@ -707,7 +708,7 @@
 | Epsilab | Technical Strategic Projects Lead | fs | yes | possible | 1 | 4 | B2B Software and Services | [link](https://www.ycombinator.com/companies/epsilab-com/jobs/wfebrDH-technical-strategic-projects-lead) |
 | Entangl | Design Engineer |  | yes | yes | 3 | 22 | B2B Software and Services | [link](https://www.ycombinator.com/companies/entangl/jobs/pMYplGG-design-engineer) |
 | MorphoAI | GTM / Go to Market |  | no | none | 1 | 12 | Industrials | [link](https://www.ycombinator.com/companies/morphoai/jobs/B5c3j5a-gtm-go-to-market) |
-| AIOS | Software Engineer at AIOS - Hybrid, €60k-€120k /yr + equity | fs | no | none | 0 | 100 | Healthcare | [link](https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-equity) |
+| AIOS | Software Engineer at AIOS - Hybrid, €60k-€120k /yr inc equity | fs | no | none | 0 | 100 | Healthcare | [link](https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-inc-equity) |
 | AssemblyAI | Product Marketing Manager |  | no | yes | 5 | 65 | B2B Software and Services | [link](https://www.ycombinator.com/companies/assemblyai/jobs/axNbutE-product-marketing-manager) |
 | AIOS | Product Manager - Engagement  - Remote, $150k-300k/yr inc equity |  | only | none | 5 | 100 | Healthcare | [link](https://www.ycombinator.com/companies/aios/jobs/XzKysan-product-manager-engagement-remote-150k-300k-yr-inc-equity) |
 | David AI | Head of Marketing |  | no | yes | 5 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/david-ai/jobs/UvxV0j2-head-of-marketing) |
@@ -1032,8 +1033,7 @@
 | Emergent | Talent Acquisition Lead - Sales/ GTM |  | no | yes | 0 | None | Consumer | [link](https://www.ycombinator.com/companies/emergent/jobs/4TJXDF9-talent-acquisition-lead-sales-gtm) |
 | Freebuff | Founding Advertiser Success Manager |  | yes | none | 1 | 12 | B2B Software and Services | [link](https://www.ycombinator.com/companies/freebuff/jobs/5YPVgDs-founding-advertiser-success-manager) |
 | BlueCargo | AI Engineer | ai | yes | yes | 6 | 35 | B2B Software and Services | [link](https://www.ycombinator.com/companies/bluecargo/jobs/QYYIKhR-ai-engineer) |
-| Adalat AI | Product Analyst  - Data & Analytics | ml | only | yes | 1 | 80 | Government | [link](https://www.ycombinator.com/companies/adalat-ai/jobs/8AB20s3-product-analyst-data-analytics) |
-| Adalat AI | Associate, CTO's Office | ml | only | yes | 1 | 80 | Government | [link](https://www.ycombinator.com/companies/adalat-ai/jobs/BjSLF4N-associate-cto-s-office) |
+| Adalat AI | Head of Data and Analytics | ml | only | yes | 6 | 80 | Government | [link](https://www.ycombinator.com/companies/adalat-ai/jobs/zZ74trp-head-of-data-and-analytics) |
 | Rex | Finance Operator in Residence (Order-to-cash) |  | no | none | 1 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/rex-inc/jobs/87h0X9A-finance-operator-in-residence-order-to-cash) |
 | Corgi | Accounting Lead |  | no | yes | 1 | 600 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/corgi/jobs/7KDq91y-accounting-lead) |
 | Rex | Founding AI Engineer (Enterprise Finance Operations) | ai | no | none | 1 | 2 | B2B Software and Services | [link](https://www.ycombinator.com/companies/rex-inc/jobs/z3eroAv-founding-ai-engineer-enterprise-finance-operations) |
@@ -1163,7 +1163,6 @@
 | Forge | Founding GTM |  | no | yes | 0 | 10 | B2B Software and Services | [link](https://www.ycombinator.com/companies/forge/jobs/jz3xNXt-founding-gtm) |
 | Marble | Founding Engineer | fs | no | yes | 1 | 4 | B2B Software and Services | [link](https://www.ycombinator.com/companies/joinmarble/jobs/JIr3duM-founding-engineer) |
 | Cua | Founding Technical GTM Lead |  | yes | yes | 3 | 3 | B2B Software and Services | [link](https://www.ycombinator.com/companies/cua/jobs/1IWEKVH-founding-technical-gtm-lead) |
-| Paradev (formerly Superset) | Founding Design Engineer | fe | no | none | 0 | 4 | B2B Software and Services | [link](https://www.ycombinator.com/companies/paradev/jobs/rp22UiM-founding-design-engineer) |
 | Jarmin | Founding Sales - Account Executive |  | yes | yes | 6 | 5 | B2B Software and Services | [link](https://www.ycombinator.com/companies/jarmin/jobs/jl80fR1-founding-sales-account-executive) |
 | Artisan | Staff AI Engineer - Agent Architecture & Behavior | ml | no | possible | 3 | 50 | B2B Software and Services | [link](https://www.ycombinator.com/companies/artisan/jobs/RckyIGW-staff-ai-engineer-agent-architecture-behavior) |
 | LemonLime | Growth |  | no | yes | 0 | 5 | B2B Software and Services | [link](https://www.ycombinator.com/companies/lemonlime/jobs/qeSCOOz-growth) |
@@ -1932,6 +1931,7 @@
 | RamAIn | Founding AI/ML Research Engineer | fs | no | yes | 1 | 7 | B2B Software and Services | [link](https://www.ycombinator.com/companies/ramain/jobs/jezgwo5-founding-ai-ml-research-engineer) |
 | Parameter | Member of Technical Staff | fs | no | yes | 0 | 14 | B2B Software and Services | [link](https://www.ycombinator.com/companies/parameter/jobs/t56j82p-member-of-technical-staff) |
 | GoSats | Principal Officer |  | yes | none | 3 | 26 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/gosats/jobs/6I7WwsO-principal-officer) |
+| Kita | Founding AI Engineer | fs | no | yes | 0 | 3 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/kita/jobs/HMP6S26-founding-ai-engineer) |
 | Fieldguide | Advisory SME, AI Agents |  | yes | yes | 3 | 250 | B2B Software and Services | [link](https://www.ycombinator.com/companies/fieldguide/jobs/iFpeN9G-advisory-sme-ai-agents) |
 | GovernGPT | Backend Engineer, Thinking Systems | be | no | none | 1 | 7 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/governgpt/jobs/hRyltS0-backend-engineer-thinking-systems) |
 | Veritus | Full Stack Engineer | fs | no | yes | 0 | 10 | Financial Technology and Services | [link](https://www.ycombinator.com/companies/veritus/jobs/pfkev5c-full-stack-engineer) |
@@ -1983,13 +1983,12 @@
 | AfterQuery | Senior Software Engineer, Infrastructure & Platform | fs | no | yes | 6 | 30 | B2B Software and Services | [link](https://www.ycombinator.com/companies/afterquery/jobs/TU2SAvz-senior-software-engineer-infrastructure-platform) |
 | Truewind | Accounting Agents Solutions |  | no | yes | 3 | 30 | B2B Software and Services | [link](https://www.ycombinator.com/companies/truewind/jobs/94tBEoc-accounting-agents-solutions) |
 | Nautilus | Full-Stack Engineer | fs | no | yes | 1 | 7 | B2B Software and Services | [link](https://www.ycombinator.com/companies/nautilus/jobs/7eCs9m3-full-stack-engineer) |
-| Corgea | Founding DevOps Engineer - Jordan | devops | only | yes | 3 | 6 | B2B Software and Services | [link](https://www.ycombinator.com/companies/corgea/jobs/AxEYjCf-founding-devops-engineer-jordan) |
 | Terra API | Forward Deployed Engineer | fs | yes | yes | 3 | 25 | B2B Software and Services | [link](https://www.ycombinator.com/companies/terra-api/jobs/R0hx4lm-forward-deployed-engineer) |
-| Corgea | Founding DevOps Engineer - California | devops | yes | none | 3 | 6 | B2B Software and Services | [link](https://www.ycombinator.com/companies/corgea/jobs/5adGCih-founding-devops-engineer-california) |
 | Giga | HR Generalist / People Operations |  | no | yes | 3 | 30 | B2B Software and Services | [link](https://www.ycombinator.com/companies/giga/jobs/enhDXgk-hr-generalist-people-operations) |
 | Fieldguide | Business Development Representative |  | yes | yes | 1 | 250 | B2B Software and Services | [link](https://www.ycombinator.com/companies/fieldguide/jobs/5IGAfL0-business-development-representative) |
 | Metriport | Account Executive |  | no | yes | 6 | 29 | Healthcare | [link](https://www.ycombinator.com/companies/metriport/jobs/pKiYGAg-account-executive) |
 | Magic | Account Executive - Global, Remote |  | only | none | 3 | 350 | B2B Software and Services | [link](https://www.ycombinator.com/companies/magic/jobs/R53M6Gp-account-executive-global-remote) |
+| Paradev (formerly Superset) | Founding Engineer | fs | no | possible | 2 | 4 | B2B Software and Services | [link](https://www.ycombinator.com/companies/paradev/jobs/Nd9luiP-founding-engineer) |
 | Aurelian | Founding Product Manager |  | no | possible | 3 | 45 | B2B Software and Services | [link](https://www.ycombinator.com/companies/aurelian/jobs/Hzna1vE-founding-product-manager) |
 | Model ML | GTM Lead |  | no | possible | 3 | 180 | B2B Software and Services | [link](https://www.ycombinator.com/companies/model-ml/jobs/HcBixzE-gtm-lead) |
 | Fieldguide | Staff AI Engineer | fs | yes | yes | 6 | 250 | B2B Software and Services | [link](https://www.ycombinator.com/companies/fieldguide/jobs/om5dLIJ-staff-ai-engineer) |
