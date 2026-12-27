@@ -1,5 +1,20 @@
 [
  {
+  "id": 133037,
+  "company": "HarnessRouter",
+  "title": "Founding Growth Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 3,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-26T00:22:36.704Z",
+  "link": "https://www.ycombinator.com/companies/harnessrouter/jobs/fUpvLfa-founding-growth-engineer",
+  "snippet": "# Founding Growth Engineer  **HarnessRouter (YC S23)**   San Francisco, CA · Full-time · In-person  ## About HarnessRouter  HarnessRouter is building the infras..."
+ },
+ {
   "id": 132971,
   "company": "Zip",
   "title": "Staff Software Engineer, Contract Orchestration",
@@ -4530,21 +4545,6 @@
   "snippet": "Prolific is not just another player in the AI space-we are the architects of the human data infrastructure that's reshaping the landscape of AI development. In ..."
  },
  {
-  "id": 128463,
-  "company": "Zaymo",
-  "title": "Customer Success Manager",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 20,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-07T16:24:43.990Z",
-  "link": "https://www.ycombinator.com/companies/zaymo/jobs/BEEvxgZ-customer-success-manager",
-  "snippet": "\\*This role is in-office in Lehi, UT. Do not apply if you are not willing to work in person in Lehi, UT  ### **TLDR**  * Own a book of ecommerce brands at a fas..."
- },
- {
   "id": 128462,
   "company": "Confido",
   "title": "Solution Engineer, Partners & Alliances ",
@@ -6720,21 +6720,6 @@
   "snippet": "## **About CopyCat AI**  CopyCat AI ([**runcopycat.com**](http://runcopycat.com)) is the AI workspace for insurance agencies. There are more than 40,000 indepen..."
  },
  {
-  "id": 125754,
-  "company": "SigNoz",
-  "title": "Growth Engineer, Open Source",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 0,
-  "team": 38,
-  "sector": "B2B Software and Services",
-  "created": "2026-11-28T15:17:20.109Z",
-  "link": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source",
-  "snippet": "## Why this role exists  SigNoz is an open source observability platform built on OpenTelemetry: logs, metrics and traces in one tool. It's designed for an era ..."
- },
- {
   "id": 125753,
   "company": "SigNoz",
   "title": "Product Manager, Open Source Growth",
@@ -6762,21 +6747,6 @@
   "sector": "B2B Software and Services",
   "created": "2026-11-28T15:17:17.270Z",
   "link": "https://www.ycombinator.com/companies/signoz/jobs/UxvJIo0-head-of-finance",
-  "snippet": "## About SigNoz  SigNoz is an open-source observability platform that helps modern engineering teams monitor, debug, and optimize their applications with deep v..."
- },
- {
-  "id": 125751,
-  "company": "SigNoz",
-  "title": "Sr Backend Engineer - AI",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 5,
-  "team": 38,
-  "sector": "B2B Software and Services",
-  "created": "2026-11-28T15:17:15.848Z",
-  "link": "https://www.ycombinator.com/companies/signoz/jobs/jfXgFpg-sr-backend-engineer-ai",
   "snippet": "## About SigNoz  SigNoz is an open-source observability platform that helps modern engineering teams monitor, debug, and optimize their applications with deep v..."
  },
  {
@@ -7890,9 +7860,9 @@
   "snippet": "At Healia, we're building a future where healthcare is simple, puts people back in control, and finally makes economic sense for employers and families alike. A..."
  },
  {
-  "id": 124466,
+  "id": 124465,
   "company": "Reason",
-  "title": "Videographer",
+  "title": "Go to market (Member of Creative Staff)",
   "role": "marketing",
   "eng_type": "",
   "remote": "no",
@@ -7900,14 +7870,14 @@
   "exp": 1,
   "team": 2,
   "sector": "B2B Software and Services",
-  "created": "2026-11-23T01:52:41.324Z",
-  "link": "https://www.ycombinator.com/companies/reason/jobs/jBm4diJ-videographer",
-  "snippet": "Reason Machines (YC F26) builds **Reason**, a frontier coding and operational agent harness where developers and teams run Claude Code, Codex, Cursor, Grok Bot,..."
+  "created": "2026-11-23T01:52:04.533Z",
+  "link": "https://www.ycombinator.com/companies/reason/jobs/Sd6rTgj-go-to-market-member-of-creative-staff",
+  "snippet": "Make millions of people stop, watch and want in. Then show what every post was worth.  San Francisco, in person at 1099 Folsom. Full-time.  You will build the m..."
  },
  {
   "id": 124464,
   "company": "Reason",
-  "title": "Member of Technical Staff, Evals",
+  "title": "Harness hillclimber (Member of Technical Staff)",
   "role": "eng",
   "eng_type": "ml",
   "remote": "no",
@@ -7916,8 +7886,8 @@
   "team": 2,
   "sector": "B2B Software and Services",
   "created": "2026-11-23T01:49:50.275Z",
-  "link": "https://www.ycombinator.com/companies/reason/jobs/Q8WpYMp-member-of-technical-staff-evals",
-  "snippet": "Reason Machines (YC F26) builds **Reason**, a frontier coding and operational agent harness where developers and teams run Claude Code, Codex, Cursor, Grok Bot,..."
+  "link": "https://www.ycombinator.com/companies/reason/jobs/Q8WpYMp-harness-hillclimber-member-of-technical-staff",
+  "snippet": "Make our agent harness the best in the world, and prove it with a number.  San Francisco, in person at 1099 Folsom. Full-time.  Every week you find where the ag..."
  },
  {
   "id": 124462,
@@ -10022,7 +9992,7 @@
  {
   "id": 122054,
   "company": "AIOS",
-  "title": "Senior Security Engineer",
+  "title": "Senior Security Engineer at AIOS - Remote, $150k-$250k/yr inc equity",
   "role": "eng",
   "eng_type": "fs",
   "remote": "only",
@@ -10031,13 +10001,13 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-11T15:16:36.638Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer-at-aios-remote-150k-250k-yr-inc-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving 200k..."
  },
  {
   "id": 122053,
   "company": "AIOS",
-  "title": "Web Designer at AIOS - Remote, $75k-$150k/yr (including equity)",
+  "title": "Web Designer at AIOS - Remote, $100k-$200k/yr (including equity)",
   "role": "design",
   "eng_type": "",
   "remote": "only",
@@ -10046,7 +10016,7 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-11T15:16:35.036Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/FaOuc14-web-designer-at-aios-remote-75k-150k-yr-including-equity",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/FaOuc14-web-designer-at-aios-remote-100k-200k-yr-including-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving \\>20..."
  },
  {
@@ -10562,7 +10532,7 @@
  {
   "id": 121155,
   "company": "AIOS",
-  "title": "Software Engineer at AIOS - Hybrid, €60k-€120k /yr inc equity",
+  "title": "Software Engineer at AIOS - Hybrid, €60k-€120k /yr + equity",
   "role": "eng",
   "eng_type": "fs",
   "remote": "no",
@@ -10571,7 +10541,7 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-07T15:16:32.606Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-inc-equity",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving \\>20..."
  },
  {
@@ -15298,21 +15268,6 @@
   "created": "2026-10-02T00:55:47.920Z",
   "link": "https://www.ycombinator.com/companies/edviro/jobs/xuWBSdL-founding-gtm",
   "snippet": "### The work  * **GTM.** Find the right operators, energy partners, and buyers. Run targeted outreach through email, LinkedIn, and introductions. * **Top Of Fun..."
- },
- {
-  "id": 113408,
-  "company": "Ventura",
-  "title": "Chief of Staff",
-  "role": "sales",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 7,
-  "sector": "Industrials",
-  "created": "2026-10-02T00:34:45.936Z",
-  "link": "https://www.ycombinator.com/companies/ventura/jobs/RRUsMtc-chief-of-staff",
-  "snippet": "Technology is no longer the limiting factor for automating knowledge work. Deployment is. A frontier lab ships a capability, and 18 months later a handful of Fo..."
  },
  {
   "id": 113407,
@@ -20773,6 +20728,21 @@
   "created": "2026-08-08T16:56:10.552Z",
   "link": "https://www.ycombinator.com/companies/meticulous/jobs/z7lJd1E-gtm-operator",
   "snippet": "# What we do  We’re building the last piece of the puzzle to help companies unlock AI code generation - the part that makes it actually safe to ship.  AI is ena..."
+ },
+ {
+  "id": 103442,
+  "company": "Ventura",
+  "title": "Founding GTM",
+  "role": "sales",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 7,
+  "sector": "Industrials",
+  "created": "2026-08-08T06:48:50.244Z",
+  "link": "https://www.ycombinator.com/companies/ventura/jobs/JBaMOkO-founding-gtm",
+  "snippet": "Technology is no longer the limiting factor for automating knowledge work. Deployment is. A frontier lab ships a capability, and 18 months later a handful of Fo..."
  },
  {
   "id": 103441,
