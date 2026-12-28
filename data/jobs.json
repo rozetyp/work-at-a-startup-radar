@@ -1,5 +1,65 @@
 [
  {
+  "id": 133176,
+  "company": "Entangl",
+  "title": "Singapore Full Stack Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "none",
+  "exp": 0,
+  "team": 22,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T00:41:34.119Z",
+  "link": "https://www.ycombinator.com/companies/entangl/jobs/FEnqNdJ-singapore-full-stack-engineer",
+  "snippet": "### About the Role  The AI boom depends on data centers coming online and staying online. At **Entangl**, we’re building the AI operating layer that helps make ..."
+ },
+ {
+  "id": 133174,
+  "company": "Zorba",
+  "title": "Full-Stack Engineer, AI-Native",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "only",
+  "visa": "none",
+  "exp": 1,
+  "team": null,
+  "sector": "Real Estate and Construction",
+  "created": "2026-12-27T20:48:04.698Z",
+  "link": "https://www.ycombinator.com/companies/zorba/jobs/w2sqNnd-full-stack-engineer-ai-native",
+  "snippet": "Full-time, remote, US Eastern Time hours.  ## About Zorba  Hey, we're Zorba, and we're building the AI-native marketplace for off-market real estate.  We work b..."
+ },
+ {
+  "id": 133173,
+  "company": "Zorba",
+  "title": "Lead Software Engineer, AI-Native Development, On-site NYC",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 3,
+  "team": null,
+  "sector": "Real Estate and Construction",
+  "created": "2026-12-27T20:35:19.093Z",
+  "link": "https://www.ycombinator.com/companies/zorba/jobs/3ffcfNN-lead-software-engineer-ai-native-development-on-site-nyc",
+  "snippet": "Full-time, on-site in NYC. You must already be allowed to work in the US. We do not sponsor visas.  ## About Zorba  Hey, we're Zorba, and we're building the AI-..."
+ },
+ {
+  "id": 133136,
+  "company": "Ventura",
+  "title": "Founding Account Executive",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 1,
+  "team": 7,
+  "sector": "Industrials",
+  "created": "2026-12-27T10:15:21.693Z",
+  "link": "https://www.ycombinator.com/companies/ventura/jobs/TpfRBqT-founding-account-executive",
+  "snippet": "Sell AI to the companies that supply America's homes, factories and infrastructure.  Their teams still spend hours a day retyping emails, PDFs and handwritten l..."
+ },
+ {
   "id": 133037,
   "company": "HarnessRouter",
   "title": "Founding Growth Engineer",
@@ -1021,7 +1081,7 @@
  },
  {
   "id": 132416,
-  "company": "Topos",
+  "company": "Swarmageddon",
   "title": "Founding Member of Technical Staff",
   "role": "eng",
   "eng_type": "ai",
@@ -1031,7 +1091,7 @@
   "team": 2,
   "sector": "B2B Software and Services",
   "created": "2026-12-21T22:49:09.350Z",
-  "link": "https://www.ycombinator.com/companies/topos/jobs/rlqUq0p-founding-member-of-technical-staff",
+  "link": "https://www.ycombinator.com/companies/swarmageddon/jobs/rlqUq0p-founding-member-of-technical-staff",
   "snippet": "Leading research"
  },
  {
@@ -2353,21 +2413,6 @@
   "created": "2026-12-16T08:15:55.198Z",
   "link": "https://www.ycombinator.com/companies/finku/jobs/Mq7SXZr-financial-advisor-cfp",
   "snippet": "**What You'll Be Doing:**  * Conduct personalized 1-on-1 financial consultations through Finku’s FinExpert service. * Assess clients’ financial health, goals, a..."
- },
- {
-  "id": 131057,
-  "company": "Entangl",
-  "title": "Full Stack Engineer - Singapore",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "none",
-  "exp": 0,
-  "team": 22,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-16T08:03:02.933Z",
-  "link": "https://www.ycombinator.com/companies/entangl/jobs/r7ad2cB-full-stack-engineer-singapore",
-  "snippet": "### About the Role  The AI boom depends on data centers coming online and staying online. At **Entangl**, we’re building the AI operating layer that helps make ..."
  },
  {
   "id": 131029,
@@ -7872,7 +7917,7 @@
   "sector": "B2B Software and Services",
   "created": "2026-11-23T01:52:04.533Z",
   "link": "https://www.ycombinator.com/companies/reason/jobs/Sd6rTgj-go-to-market-member-of-creative-staff",
-  "snippet": "Make millions of people stop, watch and want in. Then show what every post was worth.  San Francisco, in person at 1099 Folsom. Full-time.  You will build the m..."
+  "snippet": "Make millions of people stop, watch and want in. Then show what every post was worth.  San Francisco, in person. Full-time.  You will build the machine that get..."
  },
  {
   "id": 124464,
@@ -7882,12 +7927,12 @@
   "eng_type": "ml",
   "remote": "no",
   "visa": "yes",
-  "exp": 3,
+  "exp": 0,
   "team": 2,
   "sector": "B2B Software and Services",
   "created": "2026-11-23T01:49:50.275Z",
   "link": "https://www.ycombinator.com/companies/reason/jobs/Q8WpYMp-harness-hillclimber-member-of-technical-staff",
-  "snippet": "Make our agent harness the best in the world, and prove it with a number.  San Francisco, in person at 1099 Folsom. Full-time.  Every week you find where the ag..."
+  "snippet": "Make our agent harness the best in the world, and prove it with a number.  San Francisco, in person. Full-time.  Every week you find where the agent loses, fix ..."
  },
  {
   "id": 124462,
@@ -20730,21 +20775,6 @@
   "snippet": "# What we do  We’re building the last piece of the puzzle to help companies unlock AI code generation - the part that makes it actually safe to ship.  AI is ena..."
  },
  {
-  "id": 103442,
-  "company": "Ventura",
-  "title": "Founding GTM",
-  "role": "sales",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 7,
-  "sector": "Industrials",
-  "created": "2026-08-08T06:48:50.244Z",
-  "link": "https://www.ycombinator.com/companies/ventura/jobs/JBaMOkO-founding-gtm",
-  "snippet": "Technology is no longer the limiting factor for automating knowledge work. Deployment is. A frontier lab ships a capability, and 18 months later a handful of Fo..."
- },
- {
   "id": 103441,
   "company": "Cozmo AI",
   "title": "Applied ML Engineer",
@@ -26627,7 +26657,7 @@
  {
   "id": 94630,
   "company": "Unusual",
-  "title": "Agent Marketing Consultant",
+  "title": "Agent Marketing Strategist",
   "role": "operations",
   "eng_type": "",
   "remote": "no",
@@ -26636,7 +26666,7 @@
   "team": 6,
   "sector": "B2B Software and Services",
   "created": "2026-05-12T22:23:02.745Z",
-  "link": "https://www.ycombinator.com/companies/unusual/jobs/JhH2Fdo-agent-marketing-consultant",
+  "link": "https://www.ycombinator.com/companies/unusual/jobs/JhH2Fdo-agent-marketing-strategist",
   "snippet": "**The Future of Agentic Buying**  People are increasingly trusting AI to help them buy things. First AI agents were information aggregators, trusted to search a..."
  },
  {
@@ -28080,6 +28110,21 @@
   "snippet": "We’re looking for a forward deployed engineer to bring Avent into the real world.  You’ll work directly with customers, understand how their business actually r..."
  },
  {
+  "id": 93156,
+  "company": "Kita",
+  "title": "AI Engineer Intern",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "possible",
+  "exp": null,
+  "team": 3,
+  "sector": "Financial Technology and Services",
+  "created": "2026-04-14T23:13:23.466Z",
+  "link": "https://www.ycombinator.com/companies/kita/jobs/WuJVj18-ai-engineer-intern",
+  "snippet": "Summer 2027 · San Francisco, in person at 575 Market Street  ## The role  Credit is the difference between a business that grows and one that doesn't, a family ..."
+ },
+ {
   "id": 93126,
   "company": "Adaptional",
   "title": "Founding Engineer",
@@ -28873,21 +28918,6 @@
   "created": "2026-03-31T00:03:51.136Z",
   "link": "https://www.ycombinator.com/companies/gosats/jobs/6I7WwsO-principal-officer",
   "snippet": "**DISCLAIMER - AI Generated messages will automatically lead to your profile not being considered. Talk to us like how you would talk if we met over coffee.**  ..."
- },
- {
-  "id": 92582,
-  "company": "Kita",
-  "title": "Founding AI Engineer",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 3,
-  "sector": "Financial Technology and Services",
-  "created": "2026-03-30T19:38:43.894Z",
-  "link": "https://www.ycombinator.com/companies/kita/jobs/HMP6S26-founding-ai-engineer",
-  "snippet": "## The role  Credit is the difference between a business that grows and one that doesn't, a family that absorbs a shock and one that doesn't. Kita decides who g..."
  },
  {
   "id": 92574,
@@ -32173,21 +32203,6 @@
   "created": "2026-01-06T22:25:03.612Z",
   "link": "https://www.ycombinator.com/companies/brighterway/jobs/vJvWxbO-senior-software-engineer",
   "snippet": "**Brighterway** is a VC-backed startup (YC S24) building AI-powered medical record review tools for the workers’ compensation ecosystem. We process 10M+ pages o..."
- },
- {
-  "id": 88063,
-  "company": "Macadamia",
-  "title": "Founding GTM Lead ",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "possible",
-  "exp": 3,
-  "team": 2,
-  "sector": "B2B Software and Services",
-  "created": "2026-01-06T08:17:21.097Z",
-  "link": "https://www.ycombinator.com/companies/macadamia/jobs/0FN5u8j-founding-gtm-lead",
-  "snippet": "### About Macadamia  Macadamia helps industrial engineers automate repetitive engineering work with AI, starting with industrial EPC teams.\\ Our goal is to buil..."
  },
  {
   "id": 88062,
@@ -35668,21 +35683,6 @@
   "created": "2025-08-13T17:19:39.262Z",
   "link": "https://www.ycombinator.com/companies/reframe/jobs/skb8iOG-ios-engineer",
   "snippet": "**About Reframe**\r \r Reframe is the world’s leading alcohol reduction app, empowering millions of people to take control of their relationship with alcohol and ..."
- },
- {
-  "id": 79875,
-  "company": "Macadamia",
-  "title": "Founding Engineer (Full-Stack)",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "no",
-  "visa": "possible",
-  "exp": 0,
-  "team": 2,
-  "sector": "B2B Software and Services",
-  "created": "2025-08-13T09:54:29.422Z",
-  "link": "https://www.ycombinator.com/companies/macadamia/jobs/JhBLKe5-founding-engineer-full-stack",
-  "snippet": "As a Founding Engineer you’ll have responsibility over:\r \r * Building generalizable AI agents that can work inside of the Macadamia Platform.\r * Developing and ..."
  },
  {
   "id": 79776,
