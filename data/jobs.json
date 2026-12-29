@@ -1,5 +1,230 @@
 [
  {
+  "id": 133400,
+  "company": "DeepReach Inc.",
+  "title": "Founding Head of Marketing",
+  "role": "marketing",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 3,
+  "team": 6,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T22:19:40.068Z",
+  "link": "https://www.ycombinator.com/companies/deepreach-inc/jobs/cWXwxrM-founding-head-of-marketing",
+  "snippet": "**DeepReach (YC S26) · Full-time · In person in South Park, San Francisco**  Watch a skilled technician work for ten minutes. Which ten seconds would you put in..."
+ },
+ {
+  "id": 133372,
+  "company": "Verdant",
+  "title": "Member of Operational Staff, Growth",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 2,
+  "sector": "Government",
+  "created": "2026-12-28T18:59:53.171Z",
+  "link": "https://www.ycombinator.com/companies/verdant/jobs/izSFfEA-member-of-operational-staff-growth",
+  "snippet": "### **About Verdant**  **Verdant is building the intelligence layer for local government decision making.** We're starting with planning and permitting, where m..."
+ },
+ {
+  "id": 133371,
+  "company": "Piris Labs",
+  "title": "Founding GTM Lead (Post-Training & Inference)",
+  "role": "marketing",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "possible",
+  "exp": 1,
+  "team": 8,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T18:17:52.530Z",
+  "link": "https://www.ycombinator.com/companies/pirislabs/jobs/P2WLKwl-founding-gtm-lead-post-training-inference",
+  "snippet": "### About Piris Labs  Up to 80% of the world’s most advanced AI compute sits idle waiting on slow networking and the memory wall. Piris Labs is rebuilding the n..."
+ },
+ {
+  "id": 133370,
+  "company": "Stilta",
+  "title": "Design Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 4,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T17:51:04.704Z",
+  "link": "https://www.ycombinator.com/companies/stilta/jobs/YAn3RQF-design-engineer",
+  "snippet": "We're working on one of the most important problems there is: protecting the world's innovation. That protection depends on finding evidence buried in millions ..."
+ },
+ {
+  "id": 133369,
+  "company": "Array Labs",
+  "title": "IT Systems Engineer",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 30,
+  "sector": "Industrials",
+  "created": "2026-12-28T17:38:56.370Z",
+  "link": "https://www.ycombinator.com/companies/array-labs/jobs/OTQmEfz-it-systems-engineer",
+  "snippet": "**About Us**  Array Labs builds advanced radar systems to help humanity understand and respond to changes across the physical world.&nbsp;  &nbsp;  We're launch..."
+ },
+ {
+  "id": 133367,
+  "company": "Array Labs",
+  "title": "Business Operations Manager",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 5,
+  "team": 30,
+  "sector": "Industrials",
+  "created": "2026-12-28T17:38:53.688Z",
+  "link": "https://www.ycombinator.com/companies/array-labs/jobs/54cfZyr-business-operations-manager",
+  "snippet": "**About Us**  Array Labs builds advanced radar systems to help humanity understand and respond to changes across the physical world.&nbsp;  &nbsp;  We're launch..."
+ },
+ {
+  "id": 133304,
+  "company": "Hub Labs",
+  "title": "Senior Robotics Engineer (Toulouse, France)",
+  "role": "eng",
+  "eng_type": "robotics",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 1,
+  "team": 50,
+  "sector": "Industrials",
+  "created": "2026-12-28T15:05:13.356Z",
+  "link": "https://www.ycombinator.com/companies/hub-labs/jobs/uNORAan-senior-robotics-engineer-toulouse-france",
+  "snippet": "### **About Hub**  Hub is the fastest-growing YC company, advancing physical AI across real-world data, robot deployment, and frontier research.  Most robot pol..."
+ },
+ {
+  "id": 133302,
+  "company": "Uplane",
+  "title": "AI Marketing Strategist Intern - Berlin (German Speaking)",
+  "role": "marketing",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "none",
+  "exp": null,
+  "team": 26,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T13:57:20.251Z",
+  "link": "https://www.ycombinator.com/companies/uplane/jobs/cmdqTuV-ai-marketing-strategist-intern-berlin-german-speaking",
+  "snippet": "### **About Uplane**  Companies waste billions on bad ads, mismatched landing pages, and poor budget allocation. Uplane fixes this by building the AI technology..."
+ },
+ {
+  "id": 133269,
+  "company": "Emerge Career",
+  "title": "Founding Government Affairs",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "yes",
+  "visa": "possible",
+  "exp": 6,
+  "team": 8,
+  "sector": "Education",
+  "created": "2026-12-28T12:58:46.028Z",
+  "link": "https://www.ycombinator.com/companies/emerge-career/jobs/7GLWlVj-founding-government-affairs",
+  "snippet": "To date, all of our contracts have been a founder-led effort. Our growth is now at a point where we need to scale this function, and we're looking for a talent ..."
+ },
+ {
+  "id": 133248,
+  "company": "Moritz",
+  "title": "Product Operations Lead",
+  "role": "operations",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 1,
+  "team": 10,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T10:21:02.339Z",
+  "link": "https://www.ycombinator.com/companies/moritz/jobs/hxJTNri-product-operations-lead",
+  "snippet": "Compensation: $140K-$180K base + equity (0.05%-0.10%) ## About the Role You are the link between what our engineers build and how our attorneys, sales team and ..."
+ },
+ {
+  "id": 133247,
+  "company": "Moritz",
+  "title": "Support & Triage Paralegal",
+  "role": "legal",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 3,
+  "team": 10,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T10:20:02.565Z",
+  "link": "https://www.ycombinator.com/companies/moritz/jobs/uIVUEgK-support-triage-paralegal",
+  "snippet": "Compensation: $85K-$110K base + equity (0.015%-0.03%) ## About the Role You are the first point of contact for every client matter and support request that come..."
+ },
+ {
+  "id": 133246,
+  "company": "Moritz",
+  "title": "Growth & Marketing Associate",
+  "role": "marketing",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 1,
+  "team": 10,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T10:19:34.538Z",
+  "link": "https://www.ycombinator.com/companies/moritz/jobs/ZOG8lPX-growth-marketing-associate",
+  "snippet": "Compensation: $80K-$105K base + equity (0.02%-0.04%) ## About the Role You run the day-to-day of Moritz’s growth work: the campaigns, events and content that pu..."
+ },
+ {
+  "id": 133245,
+  "company": "Moritz",
+  "title": "Account Executive",
+  "role": "sales",
+  "eng_type": "",
+  "remote": "yes",
+  "visa": "yes",
+  "exp": 1,
+  "team": 10,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T10:18:57.825Z",
+  "link": "https://www.ycombinator.com/companies/moritz/jobs/XxifwH9-account-executive",
+  "snippet": "Compensation: $100K-$130K base + commission ($200K-$260K OTE) + equity (0.05%-0.10%) ## About the Role You own the full sales cycle for Moritz with in-house leg..."
+ },
+ {
+  "id": 133244,
+  "company": "Moritz",
+  "title": "Senior Associate, Corporate M&A (London)",
+  "role": "legal",
+  "eng_type": "",
+  "remote": "yes",
+  "visa": "yes",
+  "exp": 3,
+  "team": 10,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T10:16:14.854Z",
+  "link": "https://www.ycombinator.com/companies/moritz/jobs/LUvuMup-senior-associate-corporate-m-a-london",
+  "snippet": "Compensation: $200K-$300K base (about £150,000-£225,000) + bonus + equity (0.075%-0.20%)  ## About the Role  You run corporate and M&A matters under English law..."
+ },
+ {
+  "id": 133243,
+  "company": "Moritz",
+  "title": "Cybersecurity Counsel (US)",
+  "role": "legal",
+  "eng_type": "",
+  "remote": "only",
+  "visa": "yes",
+  "exp": 3,
+  "team": 10,
+  "sector": "B2B Software and Services",
+  "created": "2026-12-28T10:15:27.125Z",
+  "link": "https://www.ycombinator.com/companies/moritz/jobs/yyAdKwO-cybersecurity-counsel-us",
+  "snippet": "Compensation: $200K-$300K base + bonus + equity (0.075%-0.20%)  ## About the Role  You lead cybersecurity matters for Moritz clients: incident response, the sec..."
+ },
+ {
   "id": 133176,
   "company": "Entangl",
   "title": "Singapore Full Stack Engineer",
@@ -1275,6 +1500,21 @@
   "snippet": "RamAIn is building the CUA layer where people and AI employees work together on long-horizon processes in some of the most regulated industries in the world. Th..."
  },
  {
+  "id": 132113,
+  "company": "Archean Sciences",
+  "title": "Hardware Engineer",
+  "role": "eng",
+  "eng_type": "hw",
+  "remote": "no",
+  "visa": "possible",
+  "exp": 0,
+  "team": 3,
+  "sector": "Healthcare",
+  "created": "2026-12-21T02:42:00.892Z",
+  "link": "https://www.ycombinator.com/companies/archean-sciences/jobs/uPrFMAB-hardware-engineer",
+  "snippet": "Want to build the hardware that makes living neural tissue programmable? As a Hardware Engineer at Archean, you will own the biological interface hardware from ..."
+ },
+ {
   "id": 132080,
   "company": "Epsilab",
   "title": "Subject Matter Expert (General)",
@@ -1543,6 +1783,21 @@
   "created": "2026-12-18T15:20:38.418Z",
   "link": "https://www.ycombinator.com/companies/halluminate/jobs/GNwPmBj-member-of-technical-staff-it-engineer",
   "snippet": "🚀 **Company Description:**  &nbsp;  Halluminate is a data research lab building benchmarks and RL environments to push the frontier of AI in knowledge work.  &n..."
+ },
+ {
+  "id": 131750,
+  "company": "Gauss",
+  "title": "Engineering Lead",
+  "role": "eng",
+  "eng_type": "eng_mgmt",
+  "remote": "yes",
+  "visa": "yes",
+  "exp": 3,
+  "team": 16,
+  "sector": "Financial Technology and Services",
+  "created": "2026-12-18T15:16:25.044Z",
+  "link": "https://www.ycombinator.com/companies/gauss/jobs/u3t4llK-engineering-lead",
+  "snippet": "## About Gauss  We’re building autonomous consumer credit. Our goal is to give people proactive intelligence that lowers the cost of their debt.  We aim to intr..."
  },
  {
   "id": 131717,
@@ -1937,7 +2192,7 @@
  {
   "id": 131389,
   "company": "Hub Labs",
-  "title": "SDR - Physical AI GTM (SF)",
+  "title": "Business Development Representative - Physical AI GTM (SF)",
   "role": "sales",
   "eng_type": "",
   "remote": "no",
@@ -1946,7 +2201,7 @@
   "team": 50,
   "sector": "Industrials",
   "created": "2026-12-17T04:10:35.686Z",
-  "link": "https://www.ycombinator.com/companies/hub-labs/jobs/k1k5GkG-sdr-physical-ai-gtm-sf",
+  "link": "https://www.ycombinator.com/companies/hub-labs/jobs/k1k5GkG-business-development-representative-physical-ai-gtm-sf",
   "snippet": "## About Hub  Hub is the fastest-growing YC company, advancing physical AI across **real-world data, robot deployment, and frontier research**.  Most robot poli..."
  },
  {
@@ -2895,21 +3150,6 @@
   "snippet": "CoLoop is hiring one marketer to build its marketing function from the ground up. This is a builder's role for someone who has seen what a well-run SaaS marketi..."
  },
  {
-  "id": 130596,
-  "company": "Docket",
-  "title": "Founding Software Engineer, Agents & Infrastructure",
-  "role": "eng",
-  "eng_type": "ai",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 1,
-  "team": 1,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-14T22:31:57.640Z",
-  "link": "https://www.ycombinator.com/companies/docket-2/jobs/UhyHk0e-founding-software-engineer-agents-infrastructure",
-  "snippet": "## About Docket  We're building an operating system for law firms where agents proactively get work done and lawyers review and approve the output.  We're an ea..."
- },
- {
   "id": 130595,
   "company": "Rollstack",
   "title": "Product Designer, BR",
@@ -3013,21 +3253,6 @@
   "created": "2026-12-14T19:12:55.794Z",
   "link": "https://www.ycombinator.com/companies/beyond-reach-labs/jobs/l9brUMX-solar-array-engineer",
   "snippet": "They say the best deployable is no deployable, but we believe large deployable mechanisms are the future for large infrastructure in space.  At Beyond Reach Lab..."
- },
- {
-  "id": 130529,
-  "company": "Emerge Career",
-  "title": "Founding Government Affairs",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 6,
-  "team": 8,
-  "sector": "Education",
-  "created": "2026-12-14T19:09:16.816Z",
-  "link": "https://www.ycombinator.com/companies/emerge-career/jobs/yJRv8D6-founding-government-affairs",
-  "snippet": "To date, all of our contracts have been a founder-led effort. Our growth is now at a point where we need to scale this function, and we're looking for a talent ..."
  },
  {
   "id": 130496,
@@ -4875,21 +5100,6 @@
   "snippet": "## **About David AI**  At David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world's leading AI comp..."
  },
  {
-  "id": 128222,
-  "company": "FirstWork",
-  "title": "Product Manager, Communications",
-  "role": "product",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 5,
-  "team": 9,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-05T15:17:57.872Z",
-  "link": "https://www.ycombinator.com/companies/firstwork/jobs/BL0JX0C-product-manager-communications",
-  "snippet": "**About FirstWork**  FirstWork is an applied AI company building the next generation of workforce operations technology.  We work with companies across staffing..."
- },
- {
   "id": 128221,
   "company": "Numeral",
   "title": "Director, Implementation",
@@ -4971,7 +5181,7 @@
   "role": "eng",
   "eng_type": "fs",
   "remote": "no",
-  "visa": "possible",
+  "visa": "yes",
   "exp": 0,
   "team": null,
   "sector": "Industrials",
@@ -7815,21 +8025,6 @@
   "snippet": "## Solo is Closing the Justice Gap  Solo helps people resolve debt. So far, we’ve helped Americans respond to over $2 billion in debt lawsuits, and this is the ..."
  },
  {
-  "id": 124590,
-  "company": "Y Combinator",
-  "title": "Director of Early Access",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 11,
-  "team": 100,
-  "sector": "Financial Technology and Services",
-  "created": "2026-11-23T17:34:59.008Z",
-  "link": "https://www.ycombinator.com/companies/y-combinator/jobs/dANkdUE-director-of-early-access",
-  "snippet": "Y Combinator is hiring a Director of Early Access to help YC founders win customers and help established companies discover and adopt new AI products.  **About ..."
- },
- {
   "id": 124589,
   "company": "Corgi",
   "title": "Design Engineer",
@@ -8415,21 +8610,6 @@
   "snippet": "We’re hiring our first Director of People Operations, and this is a role that will shape what it feels like to work at Kivo for years to come. You’ll report dir..."
  },
  {
-  "id": 123899,
-  "company": "Array Labs",
-  "title": "PCB Layout Engineer ",
-  "role": "eng",
-  "eng_type": "hw",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 3,
-  "team": 30,
-  "sector": "Industrials",
-  "created": "2026-11-19T23:18:13.588Z",
-  "link": "https://www.ycombinator.com/companies/array-labs/jobs/VZtvSkZ-pcb-layout-engineer",
-  "snippet": "**About Us**\\ Array Labs builds advanced radar systems to help humanity understand and respond to changes across the physical world.    We're launching a coordi..."
- },
- {
   "id": 123897,
   "company": "Reflex",
   "title": "Founding Sales Development Representative (SDR)",
@@ -8683,6 +8863,21 @@
   "created": "2026-11-19T08:58:06.844Z",
   "link": "https://www.ycombinator.com/companies/agentmail/jobs/TNJEpiP-founding-strategy-operations-lead",
   "snippet": "AgentMail is building the identity and communication infrastructure for AI agents, starting with email. We're a category-defining company and are looking for a ..."
+ },
+ {
+  "id": 123766,
+  "company": "Verdant",
+  "title": "Member of Technical Staff, Product & Growth",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 0,
+  "team": 2,
+  "sector": "Government",
+  "created": "2026-11-19T05:10:51.140Z",
+  "link": "https://www.ycombinator.com/companies/verdant/jobs/LxDV9Op-member-of-technical-staff-product-growth",
+  "snippet": "### About Verdant  **Verdant is building the intelligence layer for local government decision making.** We're starting with planning and permitting, where much ..."
  },
  {
   "id": 123765,
@@ -10037,7 +10232,7 @@
  {
   "id": 122054,
   "company": "AIOS",
-  "title": "Senior Security Engineer at AIOS - Remote, $150k-$250k/yr inc equity",
+  "title": "Senior Security Engineer",
   "role": "eng",
   "eng_type": "fs",
   "remote": "only",
@@ -10046,13 +10241,13 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-11T15:16:36.638Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer-at-aios-remote-150k-250k-yr-inc-equity",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/ljHFOTF-senior-security-engineer",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving 200k..."
  },
  {
   "id": 122053,
   "company": "AIOS",
-  "title": "Web Designer at AIOS - Remote, $100k-$200k/yr (including equity)",
+  "title": "Web Designer at AIOS - Remote, $75k-$150k/yr (including equity)",
   "role": "design",
   "eng_type": "",
   "remote": "only",
@@ -10061,7 +10256,7 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-11T15:16:35.036Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/FaOuc14-web-designer-at-aios-remote-100k-200k-yr-including-equity",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/FaOuc14-web-designer-at-aios-remote-75k-150k-yr-including-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving \\>20..."
  },
  {
@@ -10577,7 +10772,7 @@
  {
   "id": 121155,
   "company": "AIOS",
-  "title": "Software Engineer at AIOS - Hybrid, €60k-€120k /yr + equity",
+  "title": "Software Engineer at AIOS - Hybrid, €60k-€120k /yr inc equity",
   "role": "eng",
   "eng_type": "fs",
   "remote": "no",
@@ -10586,7 +10781,7 @@
   "team": 100,
   "sector": "Healthcare",
   "created": "2026-11-07T15:16:32.606Z",
-  "link": "https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-equity",
+  "link": "https://www.ycombinator.com/companies/aios/jobs/cZWmKXO-software-engineer-at-aios-hybrid-60k-120k-yr-inc-equity",
   "snippet": "# About AIOS  **AIOS is building the world’s first full-stack AI doctor.**  We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving \\>20..."
  },
  {
@@ -10903,21 +11098,6 @@
   "created": "2026-11-05T05:51:59.902Z",
   "link": "https://www.ycombinator.com/companies/entangl/jobs/4SrK17Q-bill-mcdermott-account-executive",
   "snippet": "**Role Description**  Entangl is on the hunt for the next Bill McDermott. You know, the kind of person who:  * Bought a deli at 16 because nobody would give the..."
- },
- {
-  "id": 120596,
-  "company": "Hub Labs",
-  "title": "Robot Learning Engineer (SF)",
-  "role": "eng",
-  "eng_type": "ml",
-  "remote": "no",
-  "visa": "possible",
-  "exp": 3,
-  "team": 50,
-  "sector": "Industrials",
-  "created": "2026-11-05T02:24:18.226Z",
-  "link": "https://www.ycombinator.com/companies/hub-labs/jobs/mvV5vWF-robot-learning-engineer-sf",
-  "snippet": "## About Hub  Hub is the fastest-growing YC company, advancing physical AI across **real-world data, robot deployment, and frontier research**.  Most robot poli..."
  },
  {
   "id": 120563,
@@ -12763,21 +12943,6 @@
   "created": "2026-10-22T04:48:00.238Z",
   "link": "https://www.ycombinator.com/companies/peakflo/jobs/rM3Fpak-marketing-intern-paid-india-remote",
   "snippet": "### **🚀 Who we are &amp; What we’re building**  [**Peakflo**](https://peakflo.co/) is a rapidly growing Agentic AI company. We are revolutionizing the way globa..."
- },
- {
-  "id": 118089,
-  "company": "Array Labs",
-  "title": "Executive Assistant",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 3,
-  "team": 30,
-  "sector": "Industrials",
-  "created": "2026-10-21T22:01:34.584Z",
-  "link": "https://www.ycombinator.com/companies/array-labs/jobs/9mtKYZY-executive-assistant",
-  "snippet": "**About Array Labs**  Array Labs builds advanced radar systems to help humanity understand and respond to changes across the physical world.  We are deploying a..."
  },
  {
   "id": 118088,
@@ -16905,21 +17070,6 @@
   "snippet": "**Your role**  As a Security Engineer, you will own the security of the systems financial institutions trust with sensitive client data and regulated financial ..."
  },
  {
-  "id": 110168,
-  "company": "Salus",
-  "title": "Founding SWE / MLE",
-  "role": "eng",
-  "eng_type": "ml",
-  "remote": "yes",
-  "visa": "possible",
-  "exp": 1,
-  "team": 2,
-  "sector": "B2B Software and Services",
-  "created": "2026-09-16T08:25:15.721Z",
-  "link": "https://www.ycombinator.com/companies/salus/jobs/6xN06s6-founding-swe-mle",
-  "snippet": "Salus is the runtime enforcement layer for AI agents. We sit between an agent and its tools, intercept every action before it executes, and check it against dec..."
- },
- {
   "id": 110135,
   "company": "Marble",
   "title": "Founding Operations Lead",
@@ -18463,21 +18613,6 @@
   "created": "2026-09-02T01:39:12.972Z",
   "link": "https://www.ycombinator.com/companies/pocket/jobs/IPLsX7h-visual-designer-design-generalist",
   "snippet": "### About the role  Pocket is looking for a talented **Visual Designer / Design Generalist** with a strong eye for aesthetics, detail, and high-quality executio..."
- },
- {
-  "id": 107561,
-  "company": "Soraban",
-  "title": "Lead Software Engineer - Connect",
-  "role": "eng",
-  "eng_type": "be",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 6,
-  "team": 50,
-  "sector": "B2B Software and Services",
-  "created": "2026-09-02T01:02:04.938Z",
-  "link": "https://www.ycombinator.com/companies/soraban/jobs/f1MenTw-lead-software-engineer-connect",
-  "snippet": "### **About Soraban**  Soraban builds AI software for accounting firms. Firms use us to collect, chase, and extract client tax documents - and then to get that ..."
  },
  {
   "id": 107528,
@@ -20340,6 +20475,21 @@
   "snippet": "We're looking for an gtm intern who is technically strong, learns fast, and wants to help grow the business. This isn't a \"shadow someone for 12 weeks\" internsh..."
  },
  {
+  "id": 104501,
+  "company": "Soraban",
+  "title": "Full-Stack Software Engineer - Readiness",
+  "role": "eng",
+  "eng_type": "fs",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 6,
+  "team": 50,
+  "sector": "B2B Software and Services",
+  "created": "2026-08-14T17:42:22.916Z",
+  "link": "https://www.ycombinator.com/companies/soraban/jobs/Rvx0c9Y-full-stack-software-engineer-readiness",
+  "snippet": "**Full-Stack Readiness Software Engineer - Build AI products that are ready to scale!**  Soraban is a Series A company building the AI operating layer for tax p..."
+ },
+ {
   "id": 104497,
   "company": "Saturn",
   "title": "Partner",
@@ -21630,6 +21780,21 @@
   "snippet": "### About Servo7  We’re a small team, building robots to automate how the world's goods are moved. We build AI-powered robots for the hardest, most demanding jo..."
  },
  {
+  "id": 101819,
+  "company": "Recall.ai",
+  "title": "Growth marketer for Tier 1 accounts, aka. Whale hunter [In Person, SF]",
+  "role": "marketing",
+  "eng_type": "",
+  "remote": "no",
+  "visa": "yes",
+  "exp": 3,
+  "team": 30,
+  "sector": "B2B Software and Services",
+  "created": "2026-07-28T01:34:56.955Z",
+  "link": "https://www.ycombinator.com/companies/recall-ai/jobs/zxJClNg-growth-marketer-for-tier-1-accounts-aka-whale-hunter-in-person-sf",
+  "snippet": "58% of the Tier 1 accounts we pursue end up scheduling a serious commercial meeting with us.  We do this through obsessive research and creative angles, aimed a..."
+ },
+ {
   "id": 101786,
   "company": "Bluejay",
   "title": "Member of Technical Staff",
@@ -21748,21 +21913,6 @@
   "created": "2026-07-27T13:30:08.448Z",
   "link": "https://www.ycombinator.com/companies/tilt-fka-delphia/jobs/uX5Z3wu-principal-product-designer",
   "snippet": "## About Agora Intelligence (d.b.a. Tilt)  Agora Intelligence is building the audited methodology layer agents call before touching portfolios. Our product, **T..."
- },
- {
-  "id": 101258,
-  "company": "Moritz",
-  "title": "Founding Commercial Attorney",
-  "role": "legal",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 3,
-  "team": 10,
-  "sector": "B2B Software and Services",
-  "created": "2026-07-26T01:07:44.163Z",
-  "link": "https://www.ycombinator.com/companies/moritz/jobs/9vMaf2h-founding-commercial-attorney",
-  "snippet": "What you'll do  * Act as a lead for commercial work and shaping product strategy and go-to-market approach * Own commercial legal work end to end - drafting, re..."
  },
  {
   "id": 101225,
@@ -22485,21 +22635,6 @@
   "snippet": "We're looking for a Robot Perception Engineer to develop the systems that give our robots a real-time understanding of the parts and workcells in front of them...."
  },
  {
-  "id": 99956,
-  "company": "HillStar",
-  "title": "Chief of Staff-Part Time",
-  "role": "operations",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 3,
-  "team": 2,
-  "sector": "Industrials",
-  "created": "2026-07-17T04:01:14.634Z",
-  "link": "https://www.ycombinator.com/companies/hillstar/jobs/VxmdyNU-chief-of-staff-part-time",
-  "snippet": "This is a part-time position (approximately 20-25 hours per week) with the opportunity to transition into a full-time leadership role as HillStar continues to g..."
- },
- {
   "id": 99953,
   "company": "Avallon AI",
   "title": "Founding Account Executive",
@@ -22543,21 +22678,6 @@
   "created": "2026-07-16T20:40:47.246Z",
   "link": "https://www.ycombinator.com/companies/biorender/jobs/5wWd30A-product-builder-a-founder-track-role",
   "snippet": "BioRender is launching the Product Builder - a new kind of role designed for scientists and researchers who have been building with AI.   We're looking for scie..."
- },
- {
-  "id": 99906,
-  "company": "Emerge Career",
-  "title": "Founding Media Producer (Social Media)",
-  "role": "marketing",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 8,
-  "sector": "Education",
-  "created": "2026-07-16T17:47:23.511Z",
-  "link": "https://www.ycombinator.com/companies/emerge-career/jobs/QJ9SXwF-founding-media-producer-social-media",
-  "snippet": "We're looking for a founding media producer to scale our second-chance storytelling. Our students live some of the most powerful stories of upward mobility in t..."
  },
  {
   "id": 99872,
@@ -24885,21 +25005,6 @@
   "snippet": "We’re looking for a **Chief of Staff** to join us in **San Francisco**.  ### What you’ll do  You’ll be working directly with the CEO to drive the highest priori..."
  },
  {
-  "id": 96251,
-  "company": "Uplane",
-  "title": "AI Marketing Strategist - Berlin (German Speaking)",
-  "role": "marketing",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "none",
-  "exp": 1,
-  "team": 26,
-  "sector": "B2B Software and Services",
-  "created": "2026-06-10T10:02:40.622Z",
-  "link": "https://www.ycombinator.com/companies/uplane/jobs/lBJkLEw-ai-marketing-strategist-berlin-german-speaking",
-  "snippet": "**About Uplane**  Companies waste billions on bad ads, mismatched landing pages, and poor budget allocation. Uplane fixes this by building a self-improving AI s..."
- },
- {
   "id": 96238,
   "company": "Legion Health",
   "title": "Consumer Brand Leader (backed by Y Combinator, $5M+ ARR, $23M+ raised)",
@@ -25453,21 +25558,6 @@
   "created": "2026-06-01T23:13:32.725Z",
   "link": "https://www.ycombinator.com/companies/vulcan-technologies/jobs/vW21mUl-sdr-bdr",
   "snippet": "GTM · Austin, TX  Vulcan is hiring an SDR/BDR to build the outbound engine for enterprise legal, regulatory, and policy teams. You will chase enterprise logos, ..."
- },
- {
-  "id": 95662,
-  "company": "Salus",
-  "title": "Founding GTM / BDR - AI Agent Infrastructure",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 0,
-  "team": 2,
-  "sector": "B2B Software and Services",
-  "created": "2026-06-01T22:53:28.543Z",
-  "link": "https://www.ycombinator.com/companies/salus/jobs/S2nl2Hx-founding-gtm-bdr-ai-agent-infrastructure",
-  "snippet": "**Salus (YC W26)** is building the runtime control plane for AI agents. We intercept and enforce policy on agent actions before they execute. We're early, growi..."
  },
  {
   "id": 95654,
@@ -26856,7 +26946,7 @@
   "role": "eng",
   "eng_type": "fs",
   "remote": "no",
-  "visa": "none",
+  "visa": "yes",
   "exp": 1,
   "team": 0,
   "sector": "B2B Software and Services",
@@ -27330,21 +27420,6 @@
   "snippet": "Weave (YC W25) is building the definitive platform for understanding and improving how engineering teams work. We believe the way engineering output is measured..."
  },
  {
-  "id": 94012,
-  "company": "Bretton AI",
-  "title": "Solutions Engineer",
-  "role": "eng",
-  "eng_type": "fs",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 0,
-  "team": 55,
-  "sector": "Financial Technology and Services",
-  "created": "2026-04-30T22:25:45.822Z",
-  "link": "https://www.ycombinator.com/companies/bretton-ai/jobs/J6AykVR-solutions-engineer",
-  "snippet": "# **About Bretton AI**  Bretton AI is the leading AI agent platform for financial services. Companies like Robinhood, Mercury, and Gusto trust us to automate mi..."
- },
- {
   "id": 94009,
   "company": "Dover",
   "title": "Startup Counsel",
@@ -27467,7 +27542,7 @@
  {
   "id": 93808,
   "company": "Piris Labs",
-  "title": "Founding Engineer -- AI Inference Stack ",
+  "title": "Founding Engineer / AI Infra Stack ",
   "role": "eng",
   "eng_type": "be",
   "remote": "no",
@@ -27476,7 +27551,7 @@
   "team": 8,
   "sector": "B2B Software and Services",
   "created": "2026-04-28T21:58:15.077Z",
-  "link": "https://www.ycombinator.com/companies/pirislabs/jobs/r6mskwZ-founding-engineer-ai-inference-stack",
+  "link": "https://www.ycombinator.com/companies/pirislabs/jobs/r6mskwZ-founding-engineer-ai-infra-stack",
   "snippet": "**The Role:** We are looking for elite systems hackers who want to own the software layer of a new architecture. You will be writing kernels and orchestration l..."
  },
  {
@@ -38270,14 +38345,14 @@
   "title": "Enterprise Account Executive",
   "role": "sales",
   "eng_type": "",
-  "remote": "no",
+  "remote": "only",
   "visa": "yes",
-  "exp": 3,
+  "exp": 4,
   "team": 55,
   "sector": "Financial Technology and Services",
   "created": "2025-01-27T01:17:59.042Z",
   "link": "https://www.ycombinator.com/companies/bretton-ai/jobs/Dh7ku1P-enterprise-account-executive",
-  "snippet": "# **About Bretton AI**  Bretton runs AI-native operations for the financial back office. OCC, Fed and FDIC regulated banks use Bretton AI to run compliance, ris..."
+  "snippet": "**Remote in the US · Full time · Sales**  # **Why Bretton**  Bretton helps financial institutions own and deploy frontier intelligence. Our platform combines AI..."
  },
  {
   "id": 72361,
