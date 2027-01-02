@@ -1,5 +1,20 @@
 [
  {
+  "id": 134357,
+  "company": "Mayter",
+  "title": "Electrical Engineering Intern - Robotics",
+  "role": "eng",
+  "eng_type": "electrical",
+  "remote": "no",
+  "visa": "none",
+  "exp": null,
+  "team": 2,
+  "sector": "Industrials",
+  "created": "2027-01-01T23:55:20.223Z",
+  "link": "https://www.ycombinator.com/companies/mayter/jobs/4ciILJP-electrical-engineering-intern-robotics",
+  "snippet": "## About Mayter  Mayter is building robots that perform automotive maintenance. We're starting with routine services like oil changes and tire rotations, with t..."
+ },
+ {
   "id": 134264,
   "company": "Asha Health",
   "title": "Design & Product Lead, AI & Growth",
@@ -2790,21 +2805,6 @@
   "snippet": "We are hiring a software engineer to own and grow our existing manufacturing execution system (MES). \\ \\ Our MES is the backbone of our operation and controls w..."
  },
  {
-  "id": 131422,
-  "company": "Mayter",
-  "title": "Robotics Intern",
-  "role": "eng",
-  "eng_type": "robotics",
-  "remote": "no",
-  "visa": "none",
-  "exp": null,
-  "team": 2,
-  "sector": "Industrials",
-  "created": "2026-12-17T07:31:54.588Z",
-  "link": "https://www.ycombinator.com/companies/mayter/jobs/FxXiV34-robotics-intern",
-  "snippet": "We're looking for a robot learning intern to help turn our shop data into policies that let our robots do real jobs on their own.  You'll help build the pipelin..."
- },
- {
   "id": 131420,
   "company": "Mayter",
   "title": "Marketing Intern",
@@ -3478,21 +3478,6 @@
   "created": "2026-12-15T15:16:43.949Z",
   "link": "https://www.ycombinator.com/companies/signoz/jobs/JmlZsTg-senior-sdr-sales-dev-representative",
   "snippet": "## About SigNoz  SigNoz is an open source observability platform built on OpenTelemetry: logs, metrics and traces in one tool. It's designed for an era where ag..."
- },
- {
-  "id": 130869,
-  "company": "Greptile",
-  "title": "Sales Development Representative",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 0,
-  "team": 35,
-  "sector": "B2B Software and Services",
-  "created": "2026-12-15T15:16:38.312Z",
-  "link": "https://www.ycombinator.com/companies/greptile/jobs/SChzpjD-sales-development-representative",
-  "snippet": "Engineering teams are shipping more code than ever, and agents are writing it. The hard part now is validating that the code is right before it ships. Greptile ..."
  },
  {
   "id": 130868,
@@ -9420,21 +9405,6 @@
   "snippet": "# About Clipboard  Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals..."
  },
  {
-  "id": 123697,
-  "company": "Clipboard",
-  "title": "Sales Commission Analyst",
-  "role": "sales",
-  "eng_type": "",
-  "remote": "only",
-  "visa": "yes",
-  "exp": 0,
-  "team": 1000,
-  "sector": "Consumer",
-  "created": "2026-11-18T23:11:50.085Z",
-  "link": "https://www.ycombinator.com/companies/clipboard/jobs/DUXq4aW-sales-commission-analyst",
-  "snippet": "# About Clipboard  Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals..."
- },
- {
   "id": 123686,
   "company": "Curri",
   "title": "Outside Sales Representative (Central, CA) ",
@@ -12195,21 +12165,6 @@
   "snippet": "**THE ROLE**  Growth owns the systems that power our go-to-market motion: our CRM, connected to enrichment, sales engagement, outbound agents, lifecycle, routin..."
  },
  {
-  "id": 119477,
-  "company": "Wingman Law",
-  "title": "Litigation Attorney",
-  "role": "legal",
-  "eng_type": "",
-  "remote": "yes",
-  "visa": "yes",
-  "exp": 0,
-  "team": 2,
-  "sector": "B2B Software and Services",
-  "created": "2026-10-30T02:54:51.388Z",
-  "link": "https://www.ycombinator.com/companies/wingman-law/jobs/HG1RJ8R-litigation-attorney",
-  "snippet": "**Location:** Bay Area hybrid or remote **Employment:** Full-time **Compensation:** $101,000-$250,000 per year + equity + bonuses  We're Wingman Law, an AI-nati..."
- },
- {
   "id": 119475,
   "company": "LATO",
   "title": "Founding Commercial Lead",
@@ -14533,21 +14488,6 @@
   "created": "2026-10-13T13:46:42.041Z",
   "link": "https://www.ycombinator.com/companies/great-question/jobs/DcRlDKx-product-manager",
   "snippet": "## **About Great Question:**   Great Question is the all-in-one AI customer research platform for understanding your customers. Our platform enables teams to re..."
- },
- {
-  "id": 116207,
-  "company": "Sava Trust Company",
-  "title": "Founding Product Manager",
-  "role": "product",
-  "eng_type": "",
-  "remote": "no",
-  "visa": "yes",
-  "exp": 3,
-  "team": 8,
-  "sector": "Financial Technology and Services",
-  "created": "2026-10-13T13:34:45.135Z",
-  "link": "https://www.ycombinator.com/companies/sava-trust-company/jobs/mFu7om9-founding-product-manager",
-  "snippet": "# **Founding Product Manager at Sava**  ### **The problem**  More than $6.5 trillion sits in trusts, and the industry that administers it still runs on PDFs, em..."
  },
  {
   "id": 116174,
